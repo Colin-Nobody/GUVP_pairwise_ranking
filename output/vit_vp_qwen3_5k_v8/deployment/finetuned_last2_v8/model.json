@@ -1,0 +1,95 @@
+{
+  "model": "DINOv3 ViT-B/16 LVD-1689M; final two transformer blocks fine-tuned; patch-mean MLP head",
+  "label": "V8 Qwen/TrueSkill-derived visual_pollution_score_0_10; model-derived labels, not human ground truth",
+  "training_images": 5000,
+  "source_checkpoint": "models/checkpoints/dinov3_vitb.safetensors",
+  "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "feature_cache_edge": 512,
+  "preprocessing": "EXIF transpose, RGB, aspect-preserving resize to selected long edge; dimensions rounded to nearest multiple of 16; Pillow bicubic; ImageNet mean/std",
+  "pooling": "mean of final normalized image patch tokens excluding CLS and four register tokens",
+  "optimizer": "AdamW",
+  "backbone_learning_rate": 1e-05,
+  "head_learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "dropout": 0.5,
+  "epochs": 8,
+  "epoch_selection_rule": "modal edge and backbone LR from 15 nested outer-fold selections; median refit epoch from baseline output/vit_vp_10k_v8/finetune_last2/inner_selected_configs.csv",
+  "seed_ensemble": [
+    42,
+    137,
+    2026
+  ],
+  "prediction_rule": "arithmetic mean of the three seed-model predictions",
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128",
+  "transformers_version": "5.15.1",
+  "label_provenance": {
+    "teacher": "Qwen3-VL-8B-Instruct",
+    "prompt": "V8",
+    "aggregation": "TrueSkill",
+    "qwen_commit": "f93f5362f4cf806a6f717db2d86b1e4f53964e13",
+    "archive_commit": "7fffb86b34efa8dd3516e3847160b815c932b5bb",
+    "scores_sha256": "0781b4fec69ef98fef364f2f80bf9ffc34690b0e202c276b1788e13a7bf4d643",
+    "image_count": 5000,
+    "image_manifest_sha256": "004996da31779e751982b4079d7a833cd55f37609e182810bf8871b4f2203efa",
+    "image_integrity_sha256": "3262ed61680a7aec4f536232d8735b89291de7baf023ba705f8330bfa9be212d",
+    "hpc_10k_manifest_sha256": "ba8676b1ad3ee684d3f66840f495809e63cbfadff1310c69823b59cda29320dd",
+    "images_decoded_and_hash_verified": 5000,
+    "image_identity_basis": "Exact UUID match to HPC 10K manifest and verification of original bytes against its SHA-256. The 5K archive records filenames and pairs.",
+    "city_counts": {
+      "Amsterdam": 250,
+      "Barcelona": 250,
+      "Berlin": 250,
+      "Brussels": 250,
+      "Budapest": 250,
+      "Copenhagen": 250,
+      "Edinburgh": 250,
+      "Helsinki": 250,
+      "Krakow": 250,
+      "Madrid": 250,
+      "Munich": 250,
+      "Oslo": 250,
+      "Paris": 250,
+      "Prague": 250,
+      "Rome": 250,
+      "Stockholm": 250,
+      "Tallinn": 250,
+      "Warsaw": 250,
+      "Zagreb": 250,
+      "Zurich": 250
+    },
+    "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+    "cache": {
+      "provenance_sha256": "bec165666a854258cde044c0624cbb5f53797e4521941cdb2e03e2057285aac4",
+      "subset_index_sha256": "6d2ffdf0602b2ff63255b985b394dc25f3dfb6427eaaa2445ca5d80a20880131"
+    },
+    "baseline_selection_sha256": "be4539d6cf44e39d867ba702a3db9e005b9d52d08747d39ba028a1e06fad95aa"
+  },
+  "artifacts": [
+    {
+      "seed": 42,
+      "weights": "seed_42.safetensors",
+      "sha256": "7557ef8683dd6c9fa62e0097b7387287c82177c6358d67d23150055c0d696d27",
+      "bytes": 57107476,
+      "target_mean": 4.8995647016,
+      "target_std": 2.352752524259831
+    },
+    {
+      "seed": 137,
+      "weights": "seed_137.safetensors",
+      "sha256": "ef0fe5d338f2fa4952e032863f17e8e59a1c0b1f63a84970154f964701db8556",
+      "bytes": 57107476,
+      "target_mean": 4.8995647016,
+      "target_std": 2.352752524259831
+    },
+    {
+      "seed": 2026,
+      "weights": "seed_2026.safetensors",
+      "sha256": "2e5188aa63bbc6d0529a6a48d131027c930251f575b7a5584be15704ec4cb59d",
+      "bytes": 57107476,
+      "target_mean": 4.8995647016,
+      "target_std": 2.352752524259831
+    }
+  ],
+  "generalization_metrics": "This all-data fit is for deployment only."
+}

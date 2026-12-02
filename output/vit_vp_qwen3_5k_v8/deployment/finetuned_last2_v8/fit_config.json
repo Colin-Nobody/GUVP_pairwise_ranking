@@ -1,0 +1,42 @@
+{
+  "label_version": "V8 Qwen3/TrueSkill 5,000-image labels",
+  "training_images": 5000,
+  "training_cities": [
+    "Amsterdam",
+    "Barcelona",
+    "Berlin",
+    "Brussels",
+    "Budapest",
+    "Copenhagen",
+    "Edinburgh",
+    "Helsinki",
+    "Krakow",
+    "Madrid",
+    "Munich",
+    "Oslo",
+    "Paris",
+    "Prague",
+    "Rome",
+    "Stockholm",
+    "Tallinn",
+    "Warsaw",
+    "Zagreb",
+    "Zurich"
+  ],
+  "initialization": "original pretrained DINOv3 checkpoint for each seed; no V6/V9 fine-tuned weights",
+  "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "edge": 512,
+  "backbone_learning_rate": 1e-05,
+  "head_learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "dropout": 0.5,
+  "epochs": 8,
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "selection_rule": "modal edge and backbone LR from 15 nested outer-fold selections; median refit epoch from baseline output/vit_vp_10k_v8/finetune_last2/inner_selected_configs.csv",
+  "manifest_sha256": "004996da31779e751982b4079d7a833cd55f37609e182810bf8871b4f2203efa",
+  "cache_index_sha256": "6d2ffdf0602b2ff63255b985b394dc25f3dfb6427eaaa2445ca5d80a20880131"
+}
