@@ -9,6 +9,8 @@ from pathlib import Path
 import random
 import subprocess
 import unicodedata
+from urllib.request import urlopen
+import shutil
 from collections import Counter, defaultdict, deque
 
 ROOT = Path.cwd()
@@ -17,6 +19,8 @@ MODEL = ROOT / "output/vit_vp_qwen3_5k_v8/deployment/finetuned_last2_v8"
 CHECKPOINT = ROOT / "models/checkpoints/dinov3_vitb.safetensors"
 LABEL = "visual_pollution_score_0_10"
 EXPECTED_TRAINING_SCORE_SHA = "0781b4fec69ef98fef364f2f80bf9ffc34690b0e202c276b1788e13a7bf4d643"
+VIT_REF = "bf41bcdaad6abb0932e8f15992463d6d75fe2817"
+ARCHIVE = ROOT / "oecd_europe_50city_10000"
 CITIES = 20
 PER_CITY = 250
 SEED = 20261203
@@ -47,27 +51,43 @@ def city_key(value):
 def manifest_rows(path):
     records = read(path)
     groups = Counter(row["city"].strip() for row in records)
-    if len(groups) != 142 or set(groups.values()) != {1000} or "" in groups:
-        raise ValueError("Expected exact 142-city source cohort: {} cities, {} rows at {}".format(len(groups), len(records), path))
+    if len(groups) != 135 or set(groups.values()) != {1000} or "" in groups:
+        raise ValueError("Expected exact 135-city source cohort: {} cities, {} rows at {}".format(len(groups), len(records), path))
     return records
 
 def locate_manifest():
-    candidates = set()
-    for top in [ROOT, ROOT / "data", ROOT / "output", Path.home() / "Version1"]:
-        for pattern in ("*/*manifest*.csv", "*/*/images_manifest*.csv", "*142*/*.csv", "*/*142*/*manifest*.csv"):
-            candidates.update(top.glob(pattern))
-    matches = []
-    for path in sorted(candidates):
-        if path.stat().st_size < 1000000:
-            continue
-        try:
-            manifest_rows(path)
-        except (ValueError, KeyError, UnicodeError):
-            continue
-        matches.append(path)
-    if len(matches) != 1:
-        raise SystemExit("142-city source manifest unresolved. Matches: {}. Supply --manifest and --images for the exact cohort.".format(matches))
-    return matches[0]
+    return ARCHIVE / "images_manifest_expanded_1000.csv"
+
+def install_deployment():
+    relative = MODEL.relative_to(ROOT).as_posix()
+    metadata_payload = subprocess.check_output(["git", "show", VIT_REF + ":" + relative + "/model.json"])
+    metadata = json.loads(metadata_payload.decode())
+    MODEL.mkdir(parents=True, exist_ok=True)
+    meta = MODEL / "model.json"
+    if meta.exists() and meta.read_bytes() != metadata_payload:
+        raise ValueError("Existing deployment metadata differs from the pinned Qwen3 ensemble")
+    if not meta.exists():
+        tmp = meta.with_suffix(".download")
+        tmp.write_bytes(metadata_payload)
+        tmp.replace(meta)
+    for artifact in metadata["artifacts"]:
+        target = MODEL / artifact["weights"]
+        if target.exists():
+            if digest(target) == artifact["sha256"]:
+                continue
+            with target.open("rb") as handle:
+                pointer = handle.read(80)
+            if not pointer.startswith(b"version https://git-lfs.github.com/spec/v1"):
+                raise ValueError("Existing weight failed integrity check: " + str(target))
+        url = "https://media.githubusercontent.com/media/Colin-Nobody/GUVP_pairwise_ranking/{}/{}/{}".format(VIT_REF, relative, target.name)
+        temp = target.with_suffix(".download")
+        with urlopen(url, timeout=90) as response, temp.open("wb") as handle:
+            shutil.copyfileobj(response, handle)
+        if digest(temp) != artifact["sha256"]:
+            raise ValueError("Downloaded weight checksum mismatch: " + target.name)
+        temp.replace(target)
+        print("Verified deployment weight:", target.name, flush=True)
+    return metadata
 
 def pairs_for(names, rng):
     order = sorted(names)
@@ -84,7 +104,7 @@ def prepare(args):
     images = (args.images or manifest.parent / "images").resolve()
     if not images.is_dir():
         raise SystemExit("Original images directory absent: {}".format(images))
-    metadata = json.loads((MODEL / "model.json").read_text())
+    metadata = install_deployment()
     provenance = metadata["label_provenance"]
     if (provenance["teacher"] != "Qwen3-VL-8B-Instruct"
             or provenance["scores_sha256"] != EXPECTED_TRAINING_SCORE_SHA
@@ -139,6 +159,14 @@ def prepare(args):
     selected = []
     for city in chosen:
         selected.extend(rng.sample(sorted(grouped[city], key=lambda r: r["id"]), PER_CITY))
+    for row in selected:
+        path = Path(row["path"])
+        with path.open("rb") as handle:
+            if not handle.read(1):
+                raise ValueError("Empty image: " + str(path))
+        expected = row["sha256"].strip().lower()
+        if expected and digest(path) != expected:
+            raise ValueError("Image checksum mismatch: " + str(path))
     names = [r["id"] + Path(r["path"]).suffix.lower() for r in selected]
     graph = list(pairs_for(names, rng))
     rng.shuffle(graph)
