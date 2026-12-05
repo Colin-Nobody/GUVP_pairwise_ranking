@@ -1,0 +1,23 @@
+{
+  "image": {
+    "n": 5000,
+    "spearman": 0.8703867929914715,
+    "pearson": 0.8629168515802984,
+    "kendall": 0.6786069213842768,
+    "mae_raw": 1.1927993322013521,
+    "rmse_raw": 1.4880286376852045,
+    "vit_minus_vlm_mean": -0.801302791370004
+  },
+  "city_image_equal": {
+    "n": 20,
+    "spearman": 0.9639097744360902,
+    "pearson": 0.9812667930393073,
+    "kendall": 0.8842105263157894,
+    "mae_raw": 0.8013027913700042,
+    "rmse_raw": 0.835938376343024,
+    "vit_minus_vlm_mean": -0.8013027913700042
+  },
+  "valid_pairs": 32085,
+  "scheduled_pairs": 32500,
+  "scale_note": "MAE and RMSE compare independently normalized holdout teacher scores with uncalibrated ViT outputs on its training label scale."
+}
