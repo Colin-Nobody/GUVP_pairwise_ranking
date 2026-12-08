@@ -1,0 +1,61 @@
+Existing European image hashes loaded: 135000
+Guangzhou: 187 candidate sequences; existing valid=0
+Guangzhou: 24/1000 verified; 7036 attempted overall; free_gib=9.75
+Guangzhou: 48/1000 verified; 7060 attempted overall; free_gib=9.75
+Guangzhou: 72/1000 verified; 7084 attempted overall; free_gib=9.74
+Guangzhou: 95/1000 verified; 7108 attempted overall; free_gib=9.74
+Guangzhou: 118/1000 verified; 7132 attempted overall; free_gib=9.74
+Guangzhou: 142/1000 verified; 7156 attempted overall; free_gib=9.73
+Guangzhou: 166/1000 verified; 7180 attempted overall; free_gib=9.73
+Guangzhou: 185/1000 verified; 7199 attempted overall; free_gib=9.73
+Guangzhou: finished with 185/1000 verified images
+Shenzhen: 416 candidate sequences; existing valid=0
+Shenzhen: 24/1000 verified; 7223 attempted overall; free_gib=9.73
+Shenzhen: 47/1000 verified; 7247 attempted overall; free_gib=9.72
+Shenzhen: 69/1000 verified; 7271 attempted overall; free_gib=9.72
+Shenzhen: 93/1000 verified; 7295 attempted overall; free_gib=9.71
+Shenzhen: 117/1000 verified; 7319 attempted overall; free_gib=9.71
+Shenzhen: 141/1000 verified; 7343 attempted overall; free_gib=9.71
+Shenzhen: 165/1000 verified; 7367 attempted overall; free_gib=9.70
+Shenzhen: 189/1000 verified; 7391 attempted overall; free_gib=9.70
+Shenzhen: 213/1000 verified; 7415 attempted overall; free_gib=9.70
+Shenzhen: 237/1000 verified; 7439 attempted overall; free_gib=9.70
+Shenzhen: 261/1000 verified; 7463 attempted overall; free_gib=9.69
+Shenzhen: 285/1000 verified; 7487 attempted overall; free_gib=9.69
+Shenzhen: 309/1000 verified; 7511 attempted overall; free_gib=9.69
+Shenzhen: 333/1000 verified; 7535 attempted overall; free_gib=9.68
+Shenzhen: 357/1000 verified; 7559 attempted overall; free_gib=9.68
+Shenzhen: 381/1000 verified; 7583 attempted overall; free_gib=9.68
+Shenzhen: 405/1000 verified; 7607 attempted overall; free_gib=9.68
+Shenzhen: 413/1000 verified; 7615 attempted overall; free_gib=9.67
+Shenzhen: finished with 413/1000 verified images
+Chengdu: 118 candidate sequences; existing valid=0
+Chengdu: 24/1000 verified; 7639 attempted overall; free_gib=9.67
+Chengdu: 48/1000 verified; 7663 attempted overall; free_gib=9.67
+Chengdu: 72/1000 verified; 7687 attempted overall; free_gib=9.67
+Chengdu: 96/1000 verified; 7711 attempted overall; free_gib=9.66
+Chengdu: 118/1000 verified; 7733 attempted overall; free_gib=9.66
+Chengdu: finished with 118/1000 verified images
+Wuhan: 145 candidate sequences; existing valid=0
+Wuhan: 24/1000 verified; 7757 attempted overall; free_gib=9.66
+Wuhan: 48/1000 verified; 7781 attempted overall; free_gib=9.66
+Wuhan: 72/1000 verified; 7805 attempted overall; free_gib=9.65
+Wuhan: 96/1000 verified; 7829 attempted overall; free_gib=9.65
+Wuhan: 120/1000 verified; 7853 attempted overall; free_gib=9.65
+Wuhan: 144/1000 verified; 7877 attempted overall; free_gib=9.65
+Wuhan: 145/1000 verified; 7878 attempted overall; free_gib=9.65
+Wuhan: finished with 145/1000 verified images
+Hangzhou: 86 candidate sequences; existing valid=0
+Hangzhou: 24/1000 verified; 7902 attempted overall; free_gib=9.64
+Hangzhou: 48/1000 verified; 7926 attempted overall; free_gib=9.64
+Hangzhou: 72/1000 verified; 7950 attempted overall; free_gib=9.64
+Hangzhou: 86/1000 verified; 7964 attempted overall; free_gib=9.63
+Hangzhou: finished with 86/1000 verified images
+Nanjing: 101 candidate sequences; existing valid=0
+Nanjing: 24/1000 verified; 7988 attempted overall; free_gib=9.63
+Nanjing: 48/1000 verified; 8012 attempted overall; free_gib=9.63
+Nanjing: 72/1000 verified; 8036 attempted overall; free_gib=9.62
+Nanjing: 96/1000 verified; 8060 attempted overall; free_gib=9.62
+Nanjing: 99/1000 verified; 8065 attempted overall; free_gib=9.62
+Nanjing: finished with 99/1000 verified images
+Download audit: {"Guangzhou": [["downloaded", 185], ["duplicate_content", 2]], "Shenzhen": [["downloaded", 413], ["duplicate_content", 3]], "Chengdu": [["downloaded", 118]], "Wuhan": [["downloaded", 145]], "Hangzhou": [["downloaded", 86]], "Nanjing": [["downloaded", 99], ["duplicate_content", 2]]}

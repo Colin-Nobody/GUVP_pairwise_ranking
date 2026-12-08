@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 147, in <module>
+    main()
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 40, in main
+    assert train.sha256.eq(train.sha256_verified).all()
+                           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pandas/core/generic.py", line 6194, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'sha256_verified'

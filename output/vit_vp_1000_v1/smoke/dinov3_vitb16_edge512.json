@@ -1,0 +1,47 @@
+{
+  "model": "DINOv3 ViT-B/16 LVD-1689M",
+  "source_repo": "ZhengGuangze/dinov3",
+  "source_revision": "ec54a6b69c8ff6066571dec86ee2b7dd26836570",
+  "checkpoint": "/home/colin/GUVP_pairwise_ranking/models/checkpoints/dinov3_vitb.safetensors",
+  "checkpoint_bytes": 342662192,
+  "checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "architecture_load": "strict after adding the Transformers DINOv3ViTModel model. prefix to checkpoint layer.* keys",
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.15.1",
+  "max_edge": 512,
+  "resize": "EXIF transpose, RGB, preserve aspect ratio, longest edge target, dimensions rounded to nearest multiple of 16",
+  "interpolation": "Pillow bicubic",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "autocast": "bfloat16 on CUDA, float32 on CPU",
+  "pooling": "final normalized CLS token; mean of image patch tokens after CLS and four register tokens",
+  "image_count": 3,
+  "output_npz": "/home/colin/GUVP_pairwise_ranking/output/vit_vp_1000_v1/smoke/dinov3_vitb16_edge512.npz",
+  "elapsed_seconds": 0.351,
+  "peak_cuda_allocated_bytes": 374868480,
+  "feature_shapes": {
+    "cls": [
+      3,
+      768
+    ],
+    "patch_mean": [
+      3,
+      768
+    ],
+    "cls_patch": [
+      3,
+      1536
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+/home/colin/GUVP_pairwise_ranking/vit_vp/prepare_qwen3_5k.py:73: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  hpc = pd.read_csv(hpc_manifest, usecols=["uuid", "image_filename", "city", "sha256"]).set_index("uuid", verify_integrity=True)
+/home/colin/GUVP_pairwise_ranking/vit_vp/prepare_qwen3_5k.py:74: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  old_manifest = pd.read_csv(OLD / "image_manifest.csv").set_index("image_id", verify_integrity=True)
+/home/colin/GUVP_pairwise_ranking/vit_vp/prepare_qwen3_5k.py:75: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  integrity = pd.read_csv(OLD / "image_integrity.csv").set_index("image_id", verify_integrity=True)
+/home/colin/GUVP_pairwise_ranking/vit_vp/prepare_qwen3_5k.py:76: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  index = pd.read_csv(CACHE / "edge512/index.csv").set_index("image_id", verify_integrity=True)
+Verified images 1000/5000
+Verified images 2000/5000
+Verified images 3000/5000
+Verified images 4000/5000
+Verified images 5000/5000
+{
+  "teacher": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "prompt": "V8",
+  "aggregation": "TrueSkill",
+  "archive_commit": "7fffb86b34efa8dd3516e3847160b815c932b5bb",
+  "scores_sha256": "65eae0e4cf81bfd0a663a2af132989368cafe3d4f646b7fe84753a84879e9219",
+  "image_count": 5000,
+  "image_manifest_sha256": "de92c3886c5b2102c49478caf4b333e951ea1032e24e4e1215b5745149e326a8",
+  "image_integrity_sha256": "3262ed61680a7aec4f536232d8735b89291de7baf023ba705f8330bfa9be212d",
+  "hpc_10k_manifest_sha256": "ba8676b1ad3ee684d3f66840f495809e63cbfadff1310c69823b59cda29320dd",
+  "images_decoded_and_hash_verified": 5000,
+  "image_identity_basis": "Exact UUID match to HPC 10K manifest and verification of original bytes against its SHA-256. The 5K archive records filenames and pairs.",
+  "city_counts": {
+    "Amsterdam": 250,
+    "Barcelona": 250,
+    "Berlin": 250,
+    "Brussels": 250,
+    "Budapest": 250,
+    "Copenhagen": 250,
+    "Edinburgh": 250,
+    "Helsinki": 250,
+    "Krakow": 250,
+    "Madrid": 250,
+    "Munich": 250,
+    "Oslo": 250,
+    "Paris": 250,
+    "Prague": 250,
+    "Rome": 250,
+    "Stockholm": 250,
+    "Tallinn": 250,
+    "Warsaw": 250,
+    "Zagreb": 250,
+    "Zurich": 250
+  },
+  "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "cache": {
+    "source": "/media/colin/\u767d1/GUVP_storage/vit_prefix_qwen3_10k_edge512_20261116",
+    "provenance_sha256": "bec165666a854258cde044c0624cbb5f53797e4521941cdb2e03e2057285aac4",
+    "subset_index_sha256": "6d2ffdf0602b2ff63255b985b394dc25f3dfb6427eaaa2445ca5d80a20880131"
+  },
+  "baseline_selection_sha256": "be4539d6cf44e39d867ba702a3db9e005b9d52d08747d39ba028a1e06fad95aa",
+  "qwen_commit": "f93f5362f4cf806a6f717db2d86b1e4f53964e13"
+}

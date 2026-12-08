@@ -1,0 +1,22 @@
+GPU: NVIDIA GeForce RTX 5060 (compute capability 12.0); model compute dtype: bfloat16
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/home/colin/GUVP_pairwise_ranking/vlm_pairwise.py", line 768, in <module>
+    main()
+  File "/home/colin/GUVP_pairwise_ranking/vlm_pairwise.py", line 669, in main
+    model, processor = load_model(args)
+                       ^^^^^^^^^^^^^^^^
+  File "/home/colin/GUVP_pairwise_ranking/vlm_pairwise.py", line 594, in load_model
+    model = AutoModelForImageTextToText.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vlm/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 402, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vlm/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4328, in from_pretrained
+    device_map = _get_device_map(model, device_map, max_memory, hf_quantizer)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vlm/lib/python3.11/site-packages/transformers/integrations/accelerate.py", line 370, in _get_device_map
+    hf_quantizer.validate_environment(device_map=device_map)
+  File "/home/colin/miniconda3/envs/guvp-vlm/lib/python3.11/site-packages/transformers/quantizers/quantizer_bnb_4bit.py", line 74, in validate_environment
+    raise ValueError(
+ValueError: Some modules are dispatched on the CPU or the disk. Make sure you have enough GPU RAM to fit the quantized model. If you want to dispatch the model on the CPU or the disk while keeping these modules in 32-bit, you need to set `llm_int8_enable_fp32_cpu_offload=True` and pass a custom `device_map` to `from_pretrained`. Check https://huggingface.co/docs/transformers/main/en/main_classes/quantization#offload-between-cpu-and-gpu for more details. 

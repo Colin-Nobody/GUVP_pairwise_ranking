@@ -1,0 +1,303 @@
+{
+  "repository": "Colin-Nobody/GUVP_pairwise_ranking",
+  "commit": "7fffb86b34efa8dd3516e3847160b815c932b5bb",
+  "qwen_commit": "f93f5362f4cf806a6f717db2d86b1e4f53964e13",
+  "files": [
+    {
+      "path": "experiments/qwen-5k/code/hpc_vlm_10k/estimate_runtime.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e9c963000d4c2d8ef5301b5fba97589c9d81f04",
+      "size": 2846,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/6e9c963000d4c2d8ef5301b5fba97589c9d81f04"
+    },
+    {
+      "path": "experiments/qwen-5k/code/hpc_vlm_10k/q25.sbatch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0ab68d712f65d3e07fc6cba7a59f5ee1502646a",
+      "size": 690,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/b0ab68d712f65d3e07fc6cba7a59f5ee1502646a"
+    },
+    {
+      "path": "experiments/qwen-5k/code/hpc_vlm_10k/q25.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53fa4fc92a8ee72a37c63d0c75af684ea7441998",
+      "size": 3473,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/53fa4fc92a8ee72a37c63d0c75af684ea7441998"
+    },
+    {
+      "path": "experiments/qwen-5k/code/hpc_vlm_10k/q5.sbatch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "787817ea487d5eab60bea53a4675ea3ce0dbd63e",
+      "size": 687,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/787817ea487d5eab60bea53a4675ea3ce0dbd63e"
+    },
+    {
+      "path": "experiments/qwen-5k/code/hpc_vlm_10k/q5.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c2b521c66c7926741229e79f2a9f383cae0cc4b",
+      "size": 3599,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/0c2b521c66c7926741229e79f2a9f383cae0cc4b"
+    },
+    {
+      "path": "experiments/qwen-5k/code/hpc_vlm_10k/qwen3_padding_guard.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa9cb5da76b0c96ad53696d8fd3d9f9ae3bd1c9a",
+      "size": 2760,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/fa9cb5da76b0c96ad53696d8fd3d9f9ae3bd1c9a"
+    },
+    {
+      "path": "experiments/qwen-5k/code/hpc_vlm_10k/vlm_qwen3_local.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9623081047150f7180309753c88bcee27b6a769f",
+      "size": 1866,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/9623081047150f7180309753c88bcee27b6a769f"
+    },
+    {
+      "path": "experiments/qwen-5k/code/main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8199a803a8be7e424676ae2538429cfc7115897d",
+      "size": 3878,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/8199a803a8be7e424676ae2538429cfc7115897d"
+    },
+    {
+      "path": "experiments/qwen-5k/code/prepare_global_streetscapes_sample.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c763d76442c4a1841ce837e5d861644565c9d6c",
+      "size": 5700,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/8c763d76442c4a1841ce837e5d861644565c9d6c"
+    },
+    {
+      "path": "experiments/qwen-5k/code/vlm_pairwise.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b5daf292ff04e88c7206dfd5a18cbefe863b464",
+      "size": 42353,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/0b5daf292ff04e88c7206dfd5a18cbefe863b464"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/city_analysis/GUVP_5K_Gemma_city_VP_ranking.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9806b191b6b36f25cdd39b6011e6c394cfc963e7",
+      "size": 78664,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/9806b191b6b36f25cdd39b6011e6c394cfc963e7"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/city_analysis/GUVP_5K_Gemma_vs_Qwen25_city_VP.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c593a0e284e37140fa3694d0bb531f31858b386",
+      "size": 69500,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/6c593a0e284e37140fa3694d0bb531f31858b386"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/city_analysis/GUVP_5K_Gemma_vs_Qwen3_city_VP.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3072b0003551cdb2e64f743c919a746044b6b2a",
+      "size": 66323,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/f3072b0003551cdb2e64f743c919a746044b6b2a"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/city_analysis/GUVP_5K_city_grid_weighted_scores.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9864fb48e09ca4965e4f9d231943e1922b58a7dc",
+      "size": 1745,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/9864fb48e09ca4965e4f9d231943e1922b58a7dc"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/code/e4b5k.sbatch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "feab3a8cf9142f11077f8cc1292b1dfc7214d150",
+      "size": 2690,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/feab3a8cf9142f11077f8cc1292b1dfc7214d150"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/code/gemma_e4b.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "198016823a114447c456f8a3f71ea175306c1a32",
+      "size": 4897,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/198016823a114447c456f8a3f71ea175306c1a32"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/code/main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8199a803a8be7e424676ae2538429cfc7115897d",
+      "size": 3878,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/8199a803a8be7e424676ae2538429cfc7115897d"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/code/vlm_pairwise.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b5daf292ff04e88c7206dfd5a18cbefe863b464",
+      "size": 42353,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/0b5daf292ff04e88c7206dfd5a18cbefe863b464"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/image_analysis/GUVP_5K_Gemma_vs_Qwen25_image_VP_agreement.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0b30a5937fb2550cae785fc4fb525b380eceaad",
+      "size": 144512,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/d0b30a5937fb2550cae785fc4fb525b380eceaad"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/image_analysis/GUVP_5K_Gemma_vs_Qwen3_image_VP_agreement.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a74c6a078479d97f305e2d95f5ee25cebba4896",
+      "size": 136094,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/0a74c6a078479d97f305e2d95f5ee25cebba4896"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b5f1154272f8fbf0d940ea52753d1780b01142c",
+      "size": 338,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/2b5f1154272f8fbf0d940ea52753d1780b01142c"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/pair_audit.csv.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d4cea79ac742a9ee3a45db2cc044988c4dbd0f9",
+      "size": 2489729,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/5d4cea79ac742a9ee3a45db2cc044988c4dbd0f9"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/perception_scores.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "164f8ec453e88a2dd4f19e716ac64e9905f46531",
+      "size": 678850,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/164f8ec453e88a2dd4f19e716ac64e9905f46531"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/ranking_summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27cba5acd9e3b32dc2c8f1f25990e327f0fb3ec7",
+      "size": 349,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/27cba5acd9e3b32dc2c8f1f25990e327f0fb3ec7"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/timing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04e4564ef862b0123bc388521b3b7ded5776603a",
+      "size": 510,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/04e4564ef862b0123bc388521b3b7ded5776603a"
+    },
+    {
+      "path": "experiments/qwen-5k/gemma-e4b/vlm_pairwise_votes.csv.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89bdebcf0187b4b1cf7f74e2d19c55fececa43ce",
+      "size": 2458568,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/89bdebcf0187b4b1cf7f74e2d19c55fececa43ce"
+    },
+    {
+      "path": "experiments/qwen-5k/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d23d572f653037d619c609ed3300a2f15ccdb1a6",
+      "size": 632,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/d23d572f653037d619c609ed3300a2f15ccdb1a6"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen25/pair_audit.csv.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5897253ae7a5df3fa877d5f92b60be4f4c8cc600",
+      "size": 2517100,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/5897253ae7a5df3fa877d5f92b60be4f4c8cc600"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen25/perception_scores.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57a7d7a976fa86be59fd07be8030fa998f137c99",
+      "size": 674160,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/57a7d7a976fa86be59fd07be8030fa998f137c99"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen25/ranking_summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1336e3806f92d7fb96cf05a2d302d1024a8f3523",
+      "size": 348,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/1336e3806f92d7fb96cf05a2d302d1024a8f3523"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen25/timing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23abc7b806affdebd4787ed9114be1bfad907697",
+      "size": 513,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/23abc7b806affdebd4787ed9114be1bfad907697"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen25/vlm_pairwise_votes.csv.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fed60c48c1dc8583f5d333386ab77076aba7cc84",
+      "size": 2214612,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/fed60c48c1dc8583f5d333386ab77076aba7cc84"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen3/pair_audit.csv.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12d541cb2fc8c9ebc1698fb52492ef4deef29e16",
+      "size": 2381695,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/12d541cb2fc8c9ebc1698fb52492ef4deef29e16"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen3/perception_scores.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be1bc12f8549a6845c4ce539ed7d193be0bda9ac",
+      "size": 678899,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/be1bc12f8549a6845c4ce539ed7d193be0bda9ac"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen3/ranking_summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "895f0b14eb91d55fcaef2acdef383f8042dedb11",
+      "size": 349,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/895f0b14eb91d55fcaef2acdef383f8042dedb11"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen3/timing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd52676253b215436f2d575404d0d2a6ae6fdb79",
+      "size": 509,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/cd52676253b215436f2d575404d0d2a6ae6fdb79"
+    },
+    {
+      "path": "experiments/qwen-5k/qwen3/vlm_pairwise_votes.csv.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2d2ce3a1b3d8683e1fcba18c4a0d6f8331b9336",
+      "size": 2344539,
+      "url": "https://api.github.com/repos/Colin-Nobody/GUVP_pairwise_ranking/git/blobs/e2d2ce3a1b3d8683e1fcba18c4a0d6f8331b9336"
+    }
+  ]
+}

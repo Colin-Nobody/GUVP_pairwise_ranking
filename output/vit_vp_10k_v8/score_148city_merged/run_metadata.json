@@ -1,0 +1,29 @@
+{
+  "model_json_sha256": "2152504e224c5daebbf52512a376ffc1e4dd534bc79b4b7c490aef42bb897443",
+  "weights": {
+    "42": "695ca1c55d3747d1d6aabd382ceb50ccfa15ade7c101baaf8dac0e828466b45e",
+    "137": "2273c35c4b323cc3d73a719febbaa945f11406294ad60d3a02d61bc46d25d498",
+    "2026": "d9ddf04469ea25a045b51eb3fcdc81a02f17f81be18296952b66acc72c1c3a1d"
+  },
+  "checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "new_image_count": 8046,
+  "new_audit_sha256": "e36c80eca1f93cbadc0f53842f4054af6da2902339a6380056f651c0798e9317",
+  "baseline_image_predictions_sha256": "b5a6be07a0fc854243680c888b7c545c4b67e66a2c895fded2064325cfa773e0",
+  "image_counts": {
+    "Shanghai": 1000,
+    "New York": 1000,
+    "Los Angeles": 1000,
+    "Chicago": 1000,
+    "San Francisco": 1000,
+    "Boston": 1000,
+    "Seattle": 1000,
+    "Guangzhou": 185,
+    "Shenzhen": 413,
+    "Chengdu": 118,
+    "Wuhan": 145,
+    "Hangzhou": 86,
+    "Nanjing": 99
+  },
+  "model": "10k V8 three-seed ensemble; fixed original scale",
+  "limitation": "6 new Chinese cities have fewer than 1000 images; new regions are outside the European training geography and not human-validated."
+}

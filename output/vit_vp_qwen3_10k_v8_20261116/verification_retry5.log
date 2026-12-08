@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 145, in <module>
+    main()
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 54, in main
+    assert not set(extra.sha256) & set(train.sha256)
+                   ^^^^^^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pandas/core/generic.py", line 6194, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'sha256'. Did you mean: 'sha256_x'?

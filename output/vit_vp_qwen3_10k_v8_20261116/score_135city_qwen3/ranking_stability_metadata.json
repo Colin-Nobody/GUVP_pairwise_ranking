@@ -1,0 +1,98 @@
+{
+  "scope": "135 European cities, 1,000 sampled images each; same image cohort for both teacher-derived ViT models.",
+  "grid_definition": "floor(lat/0.01), floor(lon*cos(latitude)/0.01), matching existing project approximate 1-km grid convention.",
+  "weighting": "image_equal is mean over 1,000 sampled images; grid_equal gives each occupied approximate 1-km cell equal weight regardless of images per cell.",
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 20261117,
+    "method": "Within each city, resample occupied grid cells with replacement, keeping the number of cells fixed; recompute equal-cell mean and rank all 135 cities. Uses cell means; does not resample images within cells.",
+    "interpretation": "Conditional spatial coverage sensitivity of rankings for this fixed image archive, not human validity or a probability sample of whole-city streets."
+  },
+  "hashes": {
+    "qwen25_prediction_csv": "b5a6be07a0fc854243680c888b7c545c4b67e66a2c895fded2064325cfa773e0",
+    "qwen3_prediction_csv": "ad33c6ee96826b5a1c7972ba4e79c4eebcd81d2d0550efbb9fe4cf59a170a8d8",
+    "image_manifest": "10afe2a577dedfa49b9b897b676a2a59674a0b5e9a9eb07670fe380f0e2ce564",
+    "image_integrity_manifest": "8b0c83538e3a08d4202ca5c42b3a127f11c5217aec96d0f62e0b441238dc4e57"
+  },
+  "image_vs_grid_summary": [
+    {
+      "model": "qwen25",
+      "cities": 135,
+      "mean_occupied_cells": 39.888888888888886,
+      "image_vs_grid_city_score_spearman": 0.9518193346990539,
+      "image_vs_grid_city_score_pearson": 0.9508764352376043,
+      "mean_abs_rank_change": 9.125925925925927,
+      "median_abs_rank_change": 7.0,
+      "max_abs_rank_change": 38,
+      "mean_abs_city_score_change": 0.38095932850860087
+    },
+    {
+      "model": "qwen3",
+      "cities": 135,
+      "mean_occupied_cells": 39.888888888888886,
+      "image_vs_grid_city_score_spearman": 0.9325334113745002,
+      "image_vs_grid_city_score_pearson": 0.9458416427076236,
+      "mean_abs_rank_change": 10.577777777777778,
+      "median_abs_rank_change": 8.0,
+      "max_abs_rank_change": 48,
+      "mean_abs_city_score_change": 0.3863520465214221
+    }
+  ],
+  "seed_sensitivity_summary": [
+    {
+      "model": "qwen25",
+      "seed": 42,
+      "city_rank_spearman_vs_ensemble": 0.9996732026143793,
+      "mean_abs_rank_delta": 0.6370370370370371,
+      "max_abs_rank_delta": 3,
+      "mean_abs_city_score_delta": 0.01383645279966758
+    },
+    {
+      "model": "qwen25",
+      "seed": 137,
+      "city_rank_spearman_vs_ensemble": 0.9997073456248171,
+      "mean_abs_rank_delta": 0.562962962962963,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.02749662736374659
+    },
+    {
+      "model": "qwen25",
+      "seed": 2026,
+      "city_rank_spearman_vs_ensemble": 0.9997171007706565,
+      "mean_abs_rank_delta": 0.6074074074074074,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.03417308089644815
+    },
+    {
+      "model": "qwen3",
+      "seed": 42,
+      "city_rank_spearman_vs_ensemble": 0.9995561408643061,
+      "mean_abs_rank_delta": 0.7703703703703704,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.02032719077416411
+    },
+    {
+      "model": "qwen3",
+      "seed": 137,
+      "city_rank_spearman_vs_ensemble": 0.9994976099892695,
+      "mean_abs_rank_delta": 0.8148148148148148,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.018783284059571644
+    },
+    {
+      "model": "qwen3",
+      "seed": 2026,
+      "city_rank_spearman_vs_ensemble": 0.9995122427080285,
+      "mean_abs_rank_delta": 0.7703703703703704,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.024179359590271354
+    }
+  ],
+  "limits": [
+    "Each city has the same target sample count, but the city sample was drawn by availability and radius rules, not a probability sample of all streets.",
+    "All 10,000 training images are present in the comparison cohort for both model families; in-sample predictions are included.",
+    "Spatial bootstrap only quantifies sensitivity to resampling occupied sampled cells; it cannot recover unsampled parts of a city.",
+    "Three seeds are not independent teacher models and do not represent full training uncertainty.",
+    "Teacher score scales are model-derived and not interchangeable with human truth."
+  ]
+}

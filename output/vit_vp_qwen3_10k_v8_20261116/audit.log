@@ -1,0 +1,39 @@
+Original image bytes and decode verified 1000/10000
+Original image bytes and decode verified 2000/10000
+Original image bytes and decode verified 3000/10000
+Original image bytes and decode verified 4000/10000
+Original image bytes and decode verified 5000/10000
+Original image bytes and decode verified 6000/10000
+Original image bytes and decode verified 7000/10000
+Original image bytes and decode verified 8000/10000
+Original image bytes and decode verified 9000/10000
+Original image bytes and decode verified 10000/10000
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pip/__main__.py", line 24, in <module>
+    sys.exit(_main())
+             ^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pip/_internal/cli/main.py", line 47, in main
+    from pip._internal.cli.autocompletion import autocomplete
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pip/_internal/cli/autocompletion.py", line 12, in <module>
+    from pip._internal.cli.main_parser import create_main_parser
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pip/_internal/cli/main_parser.py", line 11, in <module>
+    from pip._internal.build_env import get_runnable_pip
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pip/_internal/build_env/__init__.py", line 8, in <module>
+    from pip._internal.build_env.installer import (
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pip/_internal/build_env/installer.py", line 22, in <module>
+    from pip._internal.utils.misc import get_runnable_pip
+ImportError: cannot import name 'get_runnable_pip' from 'pip._internal.utils.misc' (/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pip/_internal/utils/misc.py)
+Traceback (most recent call last):
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/prepare_qwen3_10k.py", line 105, in <module>
+    main()
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/prepare_qwen3_10k.py", line 99, in main
+    env = subprocess.check_output(['/home/colin/miniconda3/envs/guvp-vit/bin/python', '-m', 'pip', 'freeze'], text=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/colin/miniconda3/envs/guvp-vit/bin/python', '-m', 'pip', 'freeze']' returned non-zero exit status 1.

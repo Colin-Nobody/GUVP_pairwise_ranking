@@ -1,0 +1,45 @@
+{
+  "nontraining_cities_1000": {
+    "n": 1000,
+    "cities": 20,
+    "spearman": 0.9296991056991056,
+    "pearson": 0.9311931314244409,
+    "mae_between_predictions": 0.7172789794603983,
+    "mean_absolute_rank_change": 79.872,
+    "maximum_absolute_rank_change": 451.0
+  },
+  "training_overlap_10000": {
+    "n": 10000,
+    "cities": 20,
+    "spearman": 0.8834949675536001,
+    "pearson": 0.8906745475122002,
+    "mae_between_predictions": 0.7494690367380779,
+    "mean_absolute_rank_change": 1019.0795,
+    "maximum_absolute_rank_change": 6588.0
+  },
+  "qwen3_training_fit_only": {
+    "mae": 0.7123356600648402,
+    "rmse": 0.9033111886378558,
+    "r2": 0.8492953686276068,
+    "spearman": 0.9249900859068755,
+    "pearson": 0.9216985259216988,
+    "n": 10000,
+    "outside_0_10_count": 14
+  },
+  "qwen25_training_fit_only": {
+    "mae": 0.8174138642310603,
+    "rmse": 1.0287925064579964,
+    "r2": 0.7747363395924237,
+    "spearman": 0.8831251835071481,
+    "pearson": 0.8803599699642672
+  },
+  "provenance": {
+    "old_prediction_source": "/home/colin/GUVP_pairwise_ranking/output/vit_vp_10k_v8/score_135city/image_predictions.csv",
+    "old_prediction_sha256": "b5a6be07a0fc854243680c888b7c545c4b67e66a2c895fded2064325cfa773e0",
+    "new_model_json_sha256": "e9f49e046df340e2f329e07eae24fafaeb6c53f2b927f10b7575f50f2d5f4ba4",
+    "comparison_manifest_sha256": "033a0fc3af200a124d77a904eb9fbe16528fdbdee3d35cfb6ad3862a6bf622e0",
+    "extra_selection": "first 20 alphabetic cities outside 20 training cities, first 50 UUIDs/city; no outcome selection",
+    "scope": "10000 in-sample images plus 1000 images from 20 nontraining cities, no human or Qwen3 labels for latter",
+    "limits": "Predictor differences are not human truth errors. No new Qwen3 OOF. Fixed baseline borrowed from Qwen2.5; global teacher labels cross city folds."
+  }
+}

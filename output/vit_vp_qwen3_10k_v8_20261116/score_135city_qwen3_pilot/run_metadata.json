@@ -1,0 +1,18 @@
+{
+  "manifest_sha256": "10afe2a577dedfa49b9b897b676a2a59674a0b5e9a9eb07670fe380f0e2ce564",
+  "integrity_manifest_sha256": "8b0c83538e3a08d4202ca5c42b3a127f11c5217aec96d0f62e0b441238dc4e57",
+  "model_json_sha256": "e9f49e046df340e2f329e07eae24fafaeb6c53f2b927f10b7575f50f2d5f4ba4",
+  "image_count": 64,
+  "limit": 64,
+  "model": "Qwen3-VL-8B NF4 V8 labels; DINOv3 10k 3-seed ensemble",
+  "weights": {
+    "42": "36b40e5c33362f114de53d21924fbcdbcfaff9cee1d348b75d57f40cdb5e8bee",
+    "137": "b20d6239575555a0d3a3d8726657d3bcf1cee06977f88bf4f32ea79a9f083df3",
+    "2026": "2e1c6bd6fc2eb113c2b668d0027290b3da2481df9d812d13d99dbd57831b23b1"
+  },
+  "checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "edge": 512,
+  "batch_size": 8,
+  "training_overlap": "10,000 training images are within the 135,000 image cohort; their predictions are in-sample",
+  "labels": "Qwen3 V8 Qwen/TrueSkill relative labels; not human ground truth"
+}

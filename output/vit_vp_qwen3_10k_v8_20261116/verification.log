@@ -1,0 +1,29 @@
+/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py:41: DtypeWarning: Columns (0: replacement_resolution_preflight, 1: mapillary_url, 2: replacement_reason, 3: sha256, 4: replaces_uuid, 5: replacement_sha256) have mixed types. Specify dtype option on import or set low_memory=False.
+  all_images = pd.read_csv(ARCHIVE / 'images_manifest_expanded_1000.csv')
+64/11000 real images; 5.1s
+576/11000 real images; 45.0s
+1088/11000 real images; 82.8s
+1600/11000 real images; 120.0s
+2112/11000 real images; 156.6s
+2624/11000 real images; 190.7s
+3136/11000 real images; 226.4s
+3648/11000 real images; 260.6s
+4160/11000 real images; 293.2s
+4672/11000 real images; 326.5s
+5184/11000 real images; 360.6s
+5696/11000 real images; 394.3s
+6208/11000 real images; 429.8s
+6720/11000 real images; 463.3s
+7232/11000 real images; 496.9s
+7744/11000 real images; 530.4s
+8256/11000 real images; 559.4s
+8768/11000 real images; 587.6s
+9280/11000 real images; 617.3s
+9792/11000 real images; 645.8s
+Traceback (most recent call last):
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 141, in <module>
+    main()
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 72, in main
+    assert sha(p) == row.sha256
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError

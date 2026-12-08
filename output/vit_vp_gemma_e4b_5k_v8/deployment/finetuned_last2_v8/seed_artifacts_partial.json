@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 42,
+    "weights": "seed_42.safetensors",
+    "sha256": "37d5badfc743bf15731676ed79b4fee1da96933f403dd144a9d7ae78912f202c",
+    "bytes": 57107476,
+    "target_mean": 4.9655852686,
+    "target_std": 2.3758537612458337
+  },
+  {
+    "seed": 137,
+    "weights": "seed_137.safetensors",
+    "sha256": "9a82d2560fc5586349069495f338d1d62169a79274a5e0af0325b8a1aa986ed3",
+    "bytes": 57107476,
+    "target_mean": 4.9655852686,
+    "target_std": 2.3758537612458337
+  },
+  {
+    "seed": 2026,
+    "weights": "seed_2026.safetensors",
+    "sha256": "3cae115d27de310ebc92b62a00c43d7ac38f98af223d0f6c3d42c6914ecba81d",
+    "bytes": 57107476,
+    "target_mean": 4.9655852686,
+    "target_std": 2.3758537612458337
+  }
+]

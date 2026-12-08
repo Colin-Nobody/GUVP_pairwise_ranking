@@ -1,0 +1,373 @@
+image_id,city,vp_stratum,class_id,class_name,pixel_count,pixel_ratio
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,0,Bird,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,1,Ground Animal,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,2,Ambiguous Barrier,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,3,Concrete Block,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,4,Curb,8679,0.011035919189453125
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,5,Fence,20731,0.026360829671223957
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,6,Guard Rail,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,7,Barrier,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,8,Road Median,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,9,Road Side,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,10,Lane Separator,1659,0.002109527587890625
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,11,Temporary Barrier,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,12,Wall,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,13,Bike Lane,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,14,Crosswalk - Plain,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,15,Curb Cut,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,16,Driveway,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,17,Parking,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,18,Parking Aisle,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,19,Pedestrian Area,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,20,Rail Track,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,21,Road,90403,0.11495335896809895
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,22,Road Shoulder,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,23,Service Lane,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,24,Sidewalk,10394,0.013216654459635416
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,25,Traffic Island,3111,0.003955841064453125
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,26,Bridge,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,27,Building,167848,0.21342976888020834
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,28,Garage,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,29,Tunnel,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,30,Person,105,0.000133514404296875
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,31,Person Group,114,0.00014495849609375
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,32,Bicyclist,849,0.001079559326171875
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,33,Motorcyclist,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,34,Other Rider,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,35,Lane Marking - Dashed Line,704,0.0008951822916666666
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,36,Lane Marking - Straight Line,1814,0.0023066202799479165
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,37,Lane Marking - Zigzag Line,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,38,Lane Marking - Ambiguous,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,39,Lane Marking - Arrow (Left),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,40,Lane Marking - Arrow (Other),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,41,Lane Marking - Arrow (Right),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,42,Lane Marking - Arrow (Split Left or Straight),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,43,Lane Marking - Arrow (Split Right or Straight),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,44,Lane Marking - Arrow (Straight),406,0.0005162556966145834
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,45,Lane Marking - Crosswalk,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,46,Lane Marking - Give Way (Row),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,47,Lane Marking - Give Way (Single),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,48,Lane Marking - Hatched (Chevron),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,49,Lane Marking - Hatched (Diagonal),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,50,Lane Marking - Other,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,51,Lane Marking - Stop Line,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,52,Lane Marking - Symbol (Bicycle),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,53,Lane Marking - Symbol (Other),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,54,Lane Marking - Text,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,55,Lane Marking (only) - Dashed Line,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,56,Lane Marking (only) - Crosswalk,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,57,Lane Marking (only) - Other,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,58,Lane Marking (only) - Test,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,59,Mountain,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,60,Sand,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,61,Sky,297245,0.37796656290690106
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,62,Snow,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,63,Terrain,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,64,Vegetation,20195,0.025679270426432293
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,65,Water,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,66,Banner,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,67,Bench,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,68,Bike Rack,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,69,Catch Basin,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,70,CCTV Camera,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,71,Fire Hydrant,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,72,Junction Box,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,73,Mailbox,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,74,Manhole,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,75,Parking Meter,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,76,Phone Booth,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,77,Pothole,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,78,Signage - Advertisement,2,2.5431315104166665e-06
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,79,Signage - Ambiguous,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,80,Signage - Back,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,81,Signage - Information,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,82,Signage - Other,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,83,Signage - Store,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,84,Street Light,227,0.0002886454264322917
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,85,Pole,1867,0.0023740132649739585
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,86,Pole Group,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,87,Traffic Sign Frame,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,88,Utility Pole,127,0.00016148885091145834
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,89,Traffic Cone,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,90,Traffic Light - General (Single),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,91,Traffic Light - Pedestrians,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,92,Traffic Light - General (Upright),32,4.0690104166666664e-05
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,93,Traffic Light - General (Horizontal),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,94,Traffic Light - Cyclists,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,95,Traffic Light - Other,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,96,Traffic Sign - Ambiguous,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,97,Traffic Sign (Back),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,98,Traffic Sign - Direction (Back),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,99,Traffic Sign - Direction (Front),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,100,Traffic Sign (Front),182,0.00023142496744791666
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,101,Traffic Sign - Parking,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,102,Traffic Sign - Temporary (Back),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,103,Traffic Sign - Temporary (Front),0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,104,Trash Can,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,105,Bicycle,36,4.57763671875e-05
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,106,Boat,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,107,Bus,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,108,Car,2825,0.0035921732584635415
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,109,Caravan,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,110,Motorcycle,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,111,On Rails,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,112,Other Vehicle,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,113,Trailer,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,114,Truck,8541,0.010860443115234375
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,115,Vehicle Group,359,0.0004564921061197917
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,116,Wheeled Slow,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,117,Water Valve,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,118,Car Mount,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,119,Dynamic,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,120,Ego Vehicle,146554,0.1863530476888021
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,121,Ground,0,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,122,Static,1423,0.0018094380696614583
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,Q2,123,Unlabeled,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,0,Bird,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,1,Ground Animal,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,2,Ambiguous Barrier,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,3,Concrete Block,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,4,Curb,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,5,Fence,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,6,Guard Rail,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,7,Barrier,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,8,Road Median,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,9,Road Side,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,10,Lane Separator,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,11,Temporary Barrier,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,12,Wall,161994,0.20598602294921875
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,13,Bike Lane,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,14,Crosswalk - Plain,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,15,Curb Cut,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,16,Driveway,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,17,Parking,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,18,Parking Aisle,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,19,Pedestrian Area,2585,0.0032869974772135415
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,20,Rail Track,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,21,Road,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,22,Road Shoulder,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,23,Service Lane,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,24,Sidewalk,4105,0.005219777425130208
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,25,Traffic Island,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,26,Bridge,251,0.0003191630045572917
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,27,Building,510491,0.6491228739420573
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,28,Garage,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,29,Tunnel,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,30,Person,3434,0.004366556803385417
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,31,Person Group,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,32,Bicyclist,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,33,Motorcyclist,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,34,Other Rider,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,35,Lane Marking - Dashed Line,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,36,Lane Marking - Straight Line,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,37,Lane Marking - Zigzag Line,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,38,Lane Marking - Ambiguous,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,39,Lane Marking - Arrow (Left),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,40,Lane Marking - Arrow (Other),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,41,Lane Marking - Arrow (Right),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,42,Lane Marking - Arrow (Split Left or Straight),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,43,Lane Marking - Arrow (Split Right or Straight),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,44,Lane Marking - Arrow (Straight),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,45,Lane Marking - Crosswalk,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,46,Lane Marking - Give Way (Row),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,47,Lane Marking - Give Way (Single),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,48,Lane Marking - Hatched (Chevron),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,49,Lane Marking - Hatched (Diagonal),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,50,Lane Marking - Other,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,51,Lane Marking - Stop Line,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,52,Lane Marking - Symbol (Bicycle),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,53,Lane Marking - Symbol (Other),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,54,Lane Marking - Text,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,55,Lane Marking (only) - Dashed Line,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,56,Lane Marking (only) - Crosswalk,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,57,Lane Marking (only) - Other,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,58,Lane Marking (only) - Test,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,59,Mountain,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,60,Sand,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,61,Sky,80742,0.10266876220703125
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,62,Snow,490,0.0006230672200520834
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,63,Terrain,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,64,Vegetation,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,65,Water,551,0.0007006327311197916
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,66,Banner,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,67,Bench,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,68,Bike Rack,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,69,Catch Basin,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,70,CCTV Camera,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,71,Fire Hydrant,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,72,Junction Box,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,73,Mailbox,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,74,Manhole,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,75,Parking Meter,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,76,Phone Booth,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,77,Pothole,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,78,Signage - Advertisement,640,0.0008138020833333334
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,79,Signage - Ambiguous,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,80,Signage - Back,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,81,Signage - Information,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,82,Signage - Other,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,83,Signage - Store,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,84,Street Light,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,85,Pole,1469,0.0018679300944010417
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,86,Pole Group,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,87,Traffic Sign Frame,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,88,Utility Pole,2214,0.00281524658203125
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,89,Traffic Cone,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,90,Traffic Light - General (Single),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,91,Traffic Light - Pedestrians,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,92,Traffic Light - General (Upright),1924,0.0024464925130208335
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,93,Traffic Light - General (Horizontal),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,94,Traffic Light - Cyclists,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,95,Traffic Light - Other,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,96,Traffic Sign - Ambiguous,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,97,Traffic Sign (Back),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,98,Traffic Sign - Direction (Back),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,99,Traffic Sign - Direction (Front),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,100,Traffic Sign (Front),214,0.0002721150716145833
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,101,Traffic Sign - Parking,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,102,Traffic Sign - Temporary (Back),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,103,Traffic Sign - Temporary (Front),0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,104,Trash Can,1347,0.001712799072265625
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,105,Bicycle,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,106,Boat,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,107,Bus,588,0.0007476806640625
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,108,Car,12,1.52587890625e-05
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,109,Caravan,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,110,Motorcycle,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,111,On Rails,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,112,Other Vehicle,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,113,Trailer,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,114,Truck,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,115,Vehicle Group,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,116,Wheeled Slow,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,117,Water Valve,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,118,Car Mount,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,119,Dynamic,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,120,Ego Vehicle,0,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,121,Ground,293,0.0003725687662760417
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,122,Static,13088,0.016642252604166668
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,Q5,123,Unlabeled,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,0,Bird,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,1,Ground Animal,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,2,Ambiguous Barrier,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,3,Concrete Block,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,4,Curb,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,5,Fence,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,6,Guard Rail,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,7,Barrier,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,8,Road Median,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,9,Road Side,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,10,Lane Separator,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,11,Temporary Barrier,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,12,Wall,9058,0.011517842610677084
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,13,Bike Lane,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,14,Crosswalk - Plain,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,15,Curb Cut,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,16,Driveway,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,17,Parking,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,18,Parking Aisle,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,19,Pedestrian Area,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,20,Rail Track,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,21,Road,9263,0.011778513590494791
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,22,Road Shoulder,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,23,Service Lane,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,24,Sidewalk,11303,0.014372507731119791
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,25,Traffic Island,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,26,Bridge,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,27,Building,4381,0.005570729573567708
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,28,Garage,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,29,Tunnel,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,30,Person,716,0.0009104410807291666
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,31,Person Group,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,32,Bicyclist,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,33,Motorcyclist,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,34,Other Rider,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,35,Lane Marking - Dashed Line,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,36,Lane Marking - Straight Line,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,37,Lane Marking - Zigzag Line,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,38,Lane Marking - Ambiguous,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,39,Lane Marking - Arrow (Left),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,40,Lane Marking - Arrow (Other),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,41,Lane Marking - Arrow (Right),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,42,Lane Marking - Arrow (Split Left or Straight),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,43,Lane Marking - Arrow (Split Right or Straight),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,44,Lane Marking - Arrow (Straight),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,45,Lane Marking - Crosswalk,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,46,Lane Marking - Give Way (Row),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,47,Lane Marking - Give Way (Single),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,48,Lane Marking - Hatched (Chevron),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,49,Lane Marking - Hatched (Diagonal),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,50,Lane Marking - Other,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,51,Lane Marking - Stop Line,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,52,Lane Marking - Symbol (Bicycle),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,53,Lane Marking - Symbol (Other),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,54,Lane Marking - Text,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,55,Lane Marking (only) - Dashed Line,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,56,Lane Marking (only) - Crosswalk,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,57,Lane Marking (only) - Other,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,58,Lane Marking (only) - Test,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,59,Mountain,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,60,Sand,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,61,Sky,11182,0.014218648274739584
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,62,Snow,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,63,Terrain,3928,0.004994710286458333
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,64,Vegetation,466165,0.5927594502766927
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,65,Water,21140,0.026880900065104168
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,66,Banner,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,67,Bench,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,68,Bike Rack,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,69,Catch Basin,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,70,CCTV Camera,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,71,Fire Hydrant,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,72,Junction Box,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,73,Mailbox,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,74,Manhole,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,75,Parking Meter,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,76,Phone Booth,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,77,Pothole,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,78,Signage - Advertisement,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,79,Signage - Ambiguous,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,80,Signage - Back,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,81,Signage - Information,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,82,Signage - Other,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,83,Signage - Store,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,84,Street Light,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,85,Pole,152,0.00019327799479166666
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,86,Pole Group,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,87,Traffic Sign Frame,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,88,Utility Pole,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,89,Traffic Cone,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,90,Traffic Light - General (Single),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,91,Traffic Light - Pedestrians,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,92,Traffic Light - General (Upright),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,93,Traffic Light - General (Horizontal),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,94,Traffic Light - Cyclists,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,95,Traffic Light - Other,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,96,Traffic Sign - Ambiguous,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,97,Traffic Sign (Back),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,98,Traffic Sign - Direction (Back),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,99,Traffic Sign - Direction (Front),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,100,Traffic Sign (Front),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,101,Traffic Sign - Parking,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,102,Traffic Sign - Temporary (Back),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,103,Traffic Sign - Temporary (Front),0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,104,Trash Can,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,105,Bicycle,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,106,Boat,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,107,Bus,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,108,Car,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,109,Caravan,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,110,Motorcycle,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,111,On Rails,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,112,Other Vehicle,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,113,Trailer,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,114,Truck,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,115,Vehicle Group,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,116,Wheeled Slow,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,117,Water Valve,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,118,Car Mount,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,119,Dynamic,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,120,Ego Vehicle,0,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,121,Ground,249074,0.31671396891276044
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,122,Static,70,8.900960286458333e-05
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,Q1,123,Unlabeled,0,0.0

@@ -1,0 +1,3 @@
+rank_high_vp_first,city,country,city_calibration,image_count,mean_vp,median_vp,sd_vp
+1,Amsterdam,Netherlands,training_city,8,4.496078428885089,4.272521973635573,1.1601298146551426
+2,Aarhus,Denmark,global_fallback,8,4.425346523719241,4.397987276968464,0.7056601932789945

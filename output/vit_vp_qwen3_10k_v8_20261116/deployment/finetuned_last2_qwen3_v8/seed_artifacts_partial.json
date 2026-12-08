@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 42,
+    "weights": "seed_42.safetensors",
+    "sha256": "36b40e5c33362f114de53d21924fbcdbcfaff9cee1d348b75d57f40cdb5e8bee",
+    "bytes": 57107476,
+    "target_mean": 4.8746797242,
+    "target_std": 2.326880553249819,
+    "reload_smoke": {
+      "before_save": 6.219981883435954,
+      "after_reload": 6.219981883435954,
+      "image": "/media/colin/白/GUVP_archive/oecd_europe_50city_10000/images/0074b996-5569-5e4c-a4c3-986c4e5309f1.jpg",
+      "absolute_difference": 0.0
+    }
+  },
+  {
+    "seed": 137,
+    "weights": "seed_137.safetensors",
+    "sha256": "b20d6239575555a0d3a3d8726657d3bcf1cee06977f88bf4f32ea79a9f083df3",
+    "bytes": 57107476,
+    "target_mean": 4.8746797242,
+    "target_std": 2.326880553249819,
+    "reload_smoke": {
+      "before_save": 6.043711127251556,
+      "after_reload": 6.043711127251556,
+      "image": "/media/colin/白/GUVP_archive/oecd_europe_50city_10000/images/0074b996-5569-5e4c-a4c3-986c4e5309f1.jpg",
+      "absolute_difference": 0.0
+    }
+  },
+  {
+    "seed": 2026,
+    "weights": "seed_2026.safetensors",
+    "sha256": "2e1c6bd6fc2eb113c2b668d0027290b3da2481df9d812d13d99dbd57831b23b1",
+    "bytes": 57107476,
+    "target_mean": 4.8746797242,
+    "target_std": 2.326880553249819,
+    "reload_smoke": {
+      "before_save": 6.13577588292311,
+      "after_reload": 6.13577588292311,
+      "image": "/media/colin/白/GUVP_archive/oecd_europe_50city_10000/images/0074b996-5569-5e4c-a4c3-986c4e5309f1.jpg",
+      "absolute_difference": 0.0
+    }
+  }
+]

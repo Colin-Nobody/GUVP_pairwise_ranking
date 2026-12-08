@@ -1,0 +1,4 @@
+/home/colin/GUVP_pairwise_ranking/vit_vp/score_135city_qwen3.py:34: DtypeWarning: Columns (0: replacement_resolution_preflight, 1: mapillary_url, 2: replacement_reason, 3: sha256, 4: replaces_uuid, 5: replacement_sha256) have mixed types. Specify dtype option on import or set low_memory=False.
+  manifest = pd.read_csv(manifest_path, dtype={'uuid': str, 'orig_id': str, 'oecd_region_code': str})
+64/64 images; elapsed=2.5s; peak_cuda_gib=1.135
+Complete: 64 images -> output/vit_vp_qwen3_10k_v8_20261116/score_135city_qwen3_pilot/image_predictions.csv

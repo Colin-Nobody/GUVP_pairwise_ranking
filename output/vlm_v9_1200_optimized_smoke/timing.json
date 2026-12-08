@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "decode_mode": "sampled_evidence_first_scores_serial_reused_prefix_multinomial_lower_score_is_cleaner",
+  "mec_samples": 3,
+  "mec_batch_size": 1,
+  "score_direction": "lower_is_cleaner",
+  "completed_pairs": 4,
+  "model_load_seconds": 10.678342691011494,
+  "preprocess_seconds": 0.515051548005431,
+  "generate_seconds": 22.97360393499548,
+  "generation_batches": 8,
+  "wall_seconds": 34.211976293998305,
+  "peak_cuda_allocated_gib": 5.937882423400879
+}

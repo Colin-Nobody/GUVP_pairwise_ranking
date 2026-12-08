@@ -1,0 +1,51 @@
+{
+  "label_version": "Qwen3-VL-8B NF4 V8 TrueSkill 10,000-image labels",
+  "training_images": 10000,
+  "training_cities": [
+    "Amsterdam",
+    "Barcelona",
+    "Berlin",
+    "Brussels",
+    "Budapest",
+    "Copenhagen",
+    "Edinburgh",
+    "Helsinki",
+    "Krakow",
+    "Madrid",
+    "Munich",
+    "Oslo",
+    "Paris",
+    "Prague",
+    "Rome",
+    "Stockholm",
+    "Tallinn",
+    "Warsaw",
+    "Zagreb",
+    "Zurich"
+  ],
+  "initialization": "original pretrained DINOv3 checkpoint for each seed; no V6/V9 fine-tuned weights",
+  "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "edge": 512,
+  "backbone_learning_rate": 1e-05,
+  "head_learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "dropout": 0.5,
+  "epochs": 8,
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "selection_rule": "Fixed Qwen2.5 10k baseline, not selected on Qwen3; no new Qwen3 OOF",
+  "manifest_sha256": "6ff14b2c54fbdc3f0cf68197ebe8113a903d5fe2759d9681fdf46bcb32d1ad07",
+  "label_provenance_sha256": "025b7706da84cd52f15d830155f7e6b32cc492041354b934e9dd3a4492cc2b4e",
+  "micro_batch": 4,
+  "accumulation_target": 16,
+  "scheduler": "5 epoch linear warmup, cosine decay; same existing code",
+  "baseline_selection_sha256": "be4539d6cf44e39d867ba702a3db9e005b9d52d08747d39ba028a1e06fad95aa",
+  "training_blocks_zero_based": [
+    10,
+    11
+  ],
+  "cache_metadata_sha256": "bec165666a854258cde044c0624cbb5f53797e4521941cdb2e03e2057285aac4"
+}

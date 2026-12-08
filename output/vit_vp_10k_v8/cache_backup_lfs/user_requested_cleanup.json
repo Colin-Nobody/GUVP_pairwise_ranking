@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "removed_files": 10000,
+  "reason": "user requested direct deletion",
+  "remote_backup_status": "incomplete; upload stopped",
+  "index_and_metadata_retained": true
+}

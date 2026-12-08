@@ -1,0 +1,48 @@
+{
+  "hpc-10k-deploy": {
+    "commit": "1843ed8387b9548dede06213862e0c2ea32d8405",
+    "vit_vp/train_final_10k.py": {
+      "matches_local": true,
+      "remote_sha256": "2f47dddbe73b018ce5a164cd871cb88b2b2aa0d8e2d85c57c3cd1f0e563f7f47",
+      "local_sha256": "2f47dddbe73b018ce5a164cd871cb88b2b2aa0d8e2d85c57c3cd1f0e563f7f47"
+    },
+    "vit_vp/train_finetune.py": {
+      "matches_local": true,
+      "remote_sha256": "be8cd26a887c6629d18d7f195b455e06b2cedf10ac1518ecb48a55df90081412",
+      "local_sha256": "be8cd26a887c6629d18d7f195b455e06b2cedf10ac1518ecb48a55df90081412"
+    },
+    "vit_vp/extract_features.py": {
+      "matches_local": true,
+      "remote_sha256": "93ff0dd94cb35248806e3d248ed69f0acd97d1ace0156a6669cf91fa49dbc730",
+      "local_sha256": "93ff0dd94cb35248806e3d248ed69f0acd97d1ace0156a6669cf91fa49dbc730"
+    },
+    "vit_vp/predict_finetuned.py": {
+      "matches_local": true,
+      "remote_sha256": "35d1e782248c05600a9cb17f4ad3f6536aedf19cf942a045a1d0cc18eb7514c3",
+      "local_sha256": "35d1e782248c05600a9cb17f4ad3f6536aedf19cf942a045a1d0cc18eb7514c3"
+    }
+  },
+  "local-10k-v8-deployment": {
+    "commit": "4c774fdcbcd832331be85e2273ca61d10d084bac",
+    "vit_vp/train_final_10k.py": {
+      "matches_local": true,
+      "remote_sha256": "2f47dddbe73b018ce5a164cd871cb88b2b2aa0d8e2d85c57c3cd1f0e563f7f47",
+      "local_sha256": "2f47dddbe73b018ce5a164cd871cb88b2b2aa0d8e2d85c57c3cd1f0e563f7f47"
+    },
+    "vit_vp/train_finetune.py": {
+      "matches_local": true,
+      "remote_sha256": "be8cd26a887c6629d18d7f195b455e06b2cedf10ac1518ecb48a55df90081412",
+      "local_sha256": "be8cd26a887c6629d18d7f195b455e06b2cedf10ac1518ecb48a55df90081412"
+    },
+    "vit_vp/extract_features.py": {
+      "matches_local": true,
+      "remote_sha256": "93ff0dd94cb35248806e3d248ed69f0acd97d1ace0156a6669cf91fa49dbc730",
+      "local_sha256": "93ff0dd94cb35248806e3d248ed69f0acd97d1ace0156a6669cf91fa49dbc730"
+    },
+    "vit_vp/predict_finetuned.py": {
+      "matches_local": true,
+      "remote_sha256": "35d1e782248c05600a9cb17f4ad3f6536aedf19cf942a045a1d0cc18eb7514c3",
+      "local_sha256": "35d1e782248c05600a9cb17f4ad3f6536aedf19cf942a045a1d0cc18eb7514c3"
+    }
+  }
+}

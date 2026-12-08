@@ -1,0 +1,11 @@
+shard 1/40: created 327014400 bytes; sha256=5db76b73e431264fc0cd440956cf0d862056b560984d4739a99a96f9ce77d18e
+Uploading LFS objects: 100% (1/1), 327 MB | 5.7 MB/s, done.
+shard 1/40: uploaded; verifying remote download
+remote: 
+remote: Create a pull request for 'backup-10k-prefix-cache-20261107' on GitHub by visiting:        
+remote:      https://github.com/Colin-Nobody/GUVP_pairwise_ranking/pull/new/backup-10k-prefix-cache-20261107        
+remote: 
+To github.com:Colin-Nobody/GUVP_pairwise_ranking.git
+ * [new branch]      edc323bd74f2b2e3e87fb306a19aa5eb7c086d59 -> backup-10k-prefix-cache-20261107
+shard 1/40: verified and committed edc323bd74f2
+Backup progress: 1/40 shards; originals preserved.

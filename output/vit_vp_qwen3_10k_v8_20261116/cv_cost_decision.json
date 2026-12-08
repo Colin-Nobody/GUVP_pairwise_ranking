@@ -1,0 +1,9 @@
+{
+  "old_inner_candidate_count": 360,
+  "old_inner_search_hours": 49.09096944444444,
+  "old_code_identical": true,
+  "outer_test_cities_recoverable": true,
+  "exact_10k_inner_split_files_present": false,
+  "decision": "Deploy first using unchanged Qwen2.5 selected 512/1e-5/8 baseline; skip approximately 49h nested search, plus outer refits. No Qwen3 OOF claim. Recovered outer folds saved for future validation.",
+  "caveat": "Globally derived labels contain cross-city pairwise information even under OOF."
+}

@@ -1,0 +1,12 @@
+{
+  "local_branch": "main",
+  "local_HEAD": "e665ae1deb664d5ab953ae3f9075f0260d5aa3ce",
+  "qwen3_result_commit": "cc06b315ba75e661c760814ca45ac1f6c428c83a",
+  "historical_training_commits": {
+    "hpc-10k-deploy": "1843ed8387b9548dede06213862e0c2ea32d8405",
+    "local-10k-v8-deployment": "4c774fdcbcd832331be85e2273ca61d10d084bac"
+  },
+  "source_repository": "https://github.com/Colin-Nobody/GUVP_pairwise_ranking",
+  "retrieval": "git fetch named branches, git show exact commit paths; no checkout or git lfs pull",
+  "prior_dirty_state_file": "git_status_before.txt"
+}

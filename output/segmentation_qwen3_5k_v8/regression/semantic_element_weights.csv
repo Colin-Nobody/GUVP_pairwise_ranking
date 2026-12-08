@@ -1,0 +1,125 @@
+feature_column,class_id,class_name,source_column,standardised_beta,beta_per_full_share,beta_per_10_percentage_points,outer_selection_frequency,outer_sign_consistency,bootstrap_selection_frequency,bootstrap_sign_consistency,bootstrap_beta_low_2_5,bootstrap_beta_high_97_5,stable
+feature_ratio_108_car,108,Car,ratio__Car,0.43600803743438465,10.103540877291751,1.0103540877291752,1.0,1.0,1.0,1.0,8.948386267485304,10.947996174658895,True
+feature_ratio_064_vegetation,64,Vegetation,ratio__Vegetation,-0.3491130974600906,-2.0390516413954485,-0.20390516413954485,1.0,1.0,1.0,1.0,-2.3653379423340435,-1.7955586683538112,True
+feature_ratio_083_signage_store,83,Signage - Store,ratio__Signage - Store,0.2157348711345958,96.93598311784115,9.693598311784115,1.0,1.0,1.0,1.0,76.9754261011937,123.75551901947254,True
+feature_ratio_030_person,30,Person,ratio__Person,0.21122052388730875,10.75865268150707,1.075865268150707,1.0,1.0,1.0,1.0,8.727313941692863,12.739279331618539,True
+feature_ratio_120_ego_vehicle,120,Ego Vehicle,ratio__Ego Vehicle,0.17829376395549637,2.8694947525581065,0.28694947525581066,1.0,1.0,1.0,1.0,1.964348011018651,3.4308627980598243,True
+feature_ratio_063_terrain,63,Terrain,ratio__Terrain,-0.16840300812447412,-4.181975958417423,-0.4181975958417423,1.0,1.0,1.0,1.0,-5.600279788155774,-2.8706838546258773,True
+feature_ratio_122_static,122,Static,ratio__Static,0.1640457371797767,9.164944303964342,0.9164944303964342,1.0,1.0,1.0,1.0,5.808961359082963,12.182076104965851,True
+feature_ratio_119_dynamic,119,Dynamic,ratio__Dynamic,0.15417875964844802,13.984874494029016,1.3984874494029018,1.0,1.0,1.0,1.0,9.719385988716606,18.410802711502253,True
+feature_ratio_024_sidewalk,24,Sidewalk,ratio__Sidewalk,-0.13724620555327943,-1.85789183973665,-0.185789183973665,1.0,1.0,1.0,1.0,-2.5786077411196997,-1.2368933824911919,True
+feature_ratio_027_building,27,Building,ratio__Building,0.13458584330786058,0.6544634528782417,0.06544634528782417,1.0,1.0,1.0,1.0,0.3367266070018335,0.7951218331610151,True
+feature_ratio_078_signage_advertisement,78,Signage - Advertisement,ratio__Signage - Advertisement,0.13044189633826114,5.645861941216436,0.5645861941216437,1.0,1.0,1.0,1.0,2.0295194881810152,15.838659253615072,True
+feature_ratio_100_traffic_sign_front,100,Traffic Sign (Front),ratio__Traffic Sign (Front),0.13018318528399137,35.84306231586714,3.584306231586714,1.0,1.0,1.0,1.0,20.584380325003938,53.27947782843599,True
+feature_ratio_088_utility_pole,88,Utility Pole,ratio__Utility Pole,0.12735028188177958,36.63388620875687,3.663388620875687,1.0,1.0,1.0,1.0,24.260614046843273,50.379662679553185,True
+feature_ratio_092_traffic_light_general_upright,92,Traffic Light - General (Upright),ratio__Traffic Light - General (Upright),0.12423302605620706,77.83766228200987,7.783766228200988,1.0,1.0,1.0,1.0,44.40240447631619,116.78267418372532,True
+feature_ratio_065_water,65,Water,ratio__Water,-0.12116249026937363,-3.8489579972126573,-0.38489579972126575,1.0,1.0,1.0,1.0,-5.016778237007277,-2.557251689741623,True
+feature_ratio_107_bus,107,Bus,ratio__Bus,0.11267056218723798,5.4617847389517475,0.5461784738951748,1.0,1.0,1.0,1.0,3.0195172931678713,8.961357005631504,True
+feature_ratio_005_fence,5,Fence,ratio__Fence,0.10434849307526,3.057876081720833,0.30578760817208334,1.0,1.0,1.0,1.0,1.2867564456462306,4.205935085186832,True
+feature_ratio_004_curb,4,Curb,ratio__Curb,-0.10250706616972112,-12.695075236843845,-1.2695075236843847,1.0,1.0,1.0,1.0,-18.0707816032885,-7.269722448179245,True
+feature_ratio_112_other_vehicle,112,Other Vehicle,ratio__Other Vehicle,0.09809198701180469,57.45990047126091,5.745990047126091,1.0,1.0,1.0,1.0,38.43490378075027,86.68376697283648,True
+feature_ratio_011_temporary_barrier,11,Temporary Barrier,ratio__Temporary Barrier,0.09579383307051557,70.84233243095977,7.084233243095977,1.0,1.0,1.0,1.0,52.19917491475156,139.21948566545584,True
+feature_ratio_085_pole,85,Pole,ratio__Pole,0.09287448659383264,9.575058213970538,0.9575058213970538,1.0,1.0,1.0,1.0,3.368801517681938,15.218484723718804,True
+feature_ratio_110_motorcycle,110,Motorcycle,ratio__Motorcycle,0.09223963864157605,18.235895880382213,1.8235895880382214,1.0,1.0,1.0,1.0,10.32040838718988,29.018477065006497,True
+feature_ratio_066_banner,66,Banner,ratio__Banner,0.087366768247782,104.65346927880941,10.465346927880942,1.0,1.0,1.0,1.0,57.15653548834525,152.7582151891145,True
+feature_ratio_031_person_group,31,Person Group,ratio__Person Group,0.08580601817868229,39.30419383531866,3.930419383531866,1.0,1.0,1.0,1.0,24.39312599062743,60.511666919230755,True
+feature_ratio_114_truck,114,Truck,ratio__Truck,0.08035004639333386,5.4903893907401935,0.5490389390740193,1.0,1.0,1.0,1.0,2.5640900529616943,13.207952751956515,True
+feature_ratio_019_pedestrian_area,19,Pedestrian Area,ratio__Pedestrian Area,-0.0684281296879854,-28.832942391328007,-2.883294239132801,1.0,1.0,1.0,1.0,-45.23491821333142,-14.826185460141605,True
+feature_ratio_003_concrete_block,3,Concrete Block,ratio__Concrete Block,0.06744448063369013,18.64992137705868,1.864992137705868,1.0,1.0,1.0,1.0,10.212853309503286,27.05040668378091,True
+feature_ratio_026_bridge,26,Bridge,ratio__Bridge,0.0584196667215134,4.756800896128599,0.4756800896128599,1.0,1.0,1.0,1.0,1.502943058385405,9.006555208558863,True
+feature_ratio_115_vehicle_group,115,Vehicle Group,ratio__Vehicle Group,0.057355627285716006,9.924372633338187,0.9924372633338188,1.0,1.0,0.996,1.0,2.899390095507147,18.11566222990234,True
+feature_ratio_104_trash_can,104,Trash Can,ratio__Trash Can,0.05569480708229596,10.124945790540071,1.0124945790540072,1.0,1.0,1.0,1.0,2.507262366583183,16.874224413890616,True
+feature_ratio_016_driveway,16,Driveway,ratio__Driveway,-0.04249482354763192,-7.64927484301896,-0.764927484301896,1.0,1.0,0.948,1.0,-17.353585742896055,-0.0,True
+feature_ratio_072_junction_box,72,Junction Box,ratio__Junction Box,0.04235840407738103,27.96240784534901,2.796240784534901,1.0,1.0,0.976,0.9918032786885246,0.10053012237862338,54.74301121490673,True
+feature_ratio_087_traffic_sign_frame,87,Traffic Sign Frame,ratio__Traffic Sign Frame,0.03947319092676717,75.64680182244975,7.564680182244975,0.82,1.0,0.7,1.0,0.0,146.36927715778654,True
+feature_ratio_045_lane_marking_crosswalk,45,Lane Marking - Crosswalk,ratio__Lane Marking - Crosswalk,0.038348275784712164,1.220067914766481,0.12200679147664811,1.0,1.0,0.944,1.0,0.0,2.4074808996000012,True
+feature_ratio_029_tunnel,29,Tunnel,ratio__Tunnel,0.03816940066178725,5.130130477291285,0.5130130477291285,0.94,1.0,0.956,1.0,0.0,15.856669112484571,True
+feature_ratio_025_traffic_island,25,Traffic Island,ratio__Traffic Island,0.03801615380052563,5.142841487774789,0.514284148777479,1.0,1.0,0.972,1.0,0.0701095176383469,10.446482251771272,True
+feature_ratio_020_rail_track,20,Rail Track,ratio__Rail Track,0.03674117741922855,1.9796381087366537,0.19796381087366538,0.98,1.0,0.964,1.0,0.0,4.344045957886975,True
+feature_ratio_084_street_light,84,Street Light,ratio__Street Light,-0.03107973644884423,-41.22218903576074,-4.122218903576075,1.0,1.0,0.9,1.0,-104.08818372293659,-0.0,True
+feature_ratio_014_crosswalk_plain,14,Crosswalk - Plain,ratio__Crosswalk - Plain,0.030318395108689042,4.28162863387296,0.42816286338729603,0.94,1.0,0.892,1.0,0.0,10.477194514786397,True
+feature_ratio_062_snow,62,Snow,ratio__Snow,0.030249541063681353,1.6554567897674508,0.1655456789767451,1.0,1.0,0.9,0.9822222222222222,0.0,4.609058239363198,True
+feature_ratio_050_lane_marking_other,50,Lane Marking - Other,ratio__Lane Marking - Other,0.02991151875507369,3.7438162097781524,0.37438162097781524,1.0,1.0,0.924,1.0,0.0,7.928366320143109,True
+feature_ratio_033_motorcyclist,33,Motorcyclist,ratio__Motorcyclist,0.028056976737839478,37.83642340283489,3.783642340283489,0.98,1.0,0.908,1.0,0.0,108.58605117767624,True
+feature_ratio_032_bicyclist,32,Bicyclist,ratio__Bicyclist,0.027731427195875725,8.27493986630451,0.8274939866304512,1.0,1.0,0.972,1.0,0.031802169754815694,21.744264148168188,True
+feature_ratio_015_curb_cut,15,Curb Cut,ratio__Curb Cut,-0.026529636439788586,-16.15286915721911,-1.6152869157219112,0.92,1.0,0.86,1.0,-39.54836892376379,-0.0,True
+feature_ratio_044_lane_marking_arrow_straight,44,Lane Marking - Arrow (Straight),ratio__Lane Marking - Arrow (Straight),0.02526058323403292,38.39659374369472,3.8396593743694725,0.98,1.0,0.956,1.0,0.0,107.6267338421671,True
+feature_ratio_017_parking,17,Parking,ratio__Parking,0.020620458942086757,7.924124020830521,0.7924124020830522,1.0,1.0,0.888,1.0,0.0,21.384080700323324,True
+feature_ratio_105_bicycle,105,Bicycle,ratio__Bicycle,0.01703654015853697,1.317538649157821,0.1317538649157821,0.76,1.0,0.776,1.0,0.0,4.2708634890987485,True
+feature_ratio_081_signage_information,81,Signage - Information,ratio__Signage - Information,-0.013157889447961119,-6.969217638053025,-0.6969217638053026,0.82,0.5609756097560976,0.808,0.33663366336633666,-24.367993666034426,45.29431913304723,False
+feature_ratio_035_lane_marking_dashed_line,35,Lane Marking - Dashed Line,ratio__Lane Marking - Dashed Line,0.011819221366249006,2.7152308828865985,0.27152308828865984,0.74,1.0,0.676,1.0,0.0,13.089181805446325,False
+feature_ratio_111_on_rails,111,On Rails,ratio__On Rails,0.010955200619036605,1.851876352730518,0.18518763527305182,0.82,1.0,0.728,1.0,0.0,7.833266655763804,True
+feature_ratio_052_lane_marking_symbol_bicycle,52,Lane Marking - Symbol (Bicycle),ratio__Lane Marking - Symbol (Bicycle),-0.010027383660720523,-4.811280225742124,-0.4811280225742124,0.58,1.0,0.664,0.9759036144578314,-19.961737785268156,-0.0,False
+feature_ratio_067_bench,67,Bench,ratio__Bench,-0.009109382927439383,-6.583093818937759,-0.658309381893776,0.48,1.0,0.692,0.861271676300578,-54.77794547496424,3.6414818385980614,False
+feature_ratio_097_traffic_sign_back,97,Traffic Sign (Back),ratio__Traffic Sign (Back),0.007461667303150596,6.127998298433979,0.6127998298433979,0.62,1.0,0.72,0.9333333333333333,0.0,54.52431115579328,False
+feature_ratio_069_catch_basin,69,Catch Basin,ratio__Catch Basin,-0.0062018683212018925,-4.264434139626526,-0.4264434139626526,0.48,1.0,0.684,0.695906432748538,-35.361080135105055,5.922668963035892,False
+feature_ratio_059_mountain,59,Mountain,ratio__Mountain,-0.00567657868186987,-0.7808159226881838,-0.07808159226881839,0.62,1.0,0.76,0.9263157894736842,-8.718833438504818,1.9674858351251392,False
+feature_ratio_051_lane_marking_stop_line,51,Lane Marking - Stop Line,ratio__Lane Marking - Stop Line,0.004523593735943086,3.4523640225800234,0.34523640225800234,0.54,1.0,0.656,0.926829268292683,0.0,39.56135404912723,False
+feature_ratio_013_bike_lane,13,Bike Lane,ratio__Bike Lane,-0.0024431130032888226,-0.1364378013818212,-0.013643780138182121,0.4,1.0,0.592,0.918918918918919,-2.646170837284293,-0.0,False
+feature_ratio_061_sky,61,Sky,ratio__Sky,-0.000991481058936748,-0.007827572973181481,-0.0007827572973181482,0.34,1.0,0.588,0.9591836734693877,-0.3924218160020785,0.0,False
+feature_ratio_022_road_shoulder,22,Road Shoulder,ratio__Road Shoulder,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_007_barrier,7,Barrier,ratio__Barrier,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_058_lane_marking_only_test,58,Lane Marking (only) - Test,ratio__Lane Marking (only) - Test,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_057_lane_marking_only_other,57,Lane Marking (only) - Other,ratio__Lane Marking (only) - Other,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_056_lane_marking_only_crosswalk,56,Lane Marking (only) - Crosswalk,ratio__Lane Marking (only) - Crosswalk,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_055_lane_marking_only_dashed_line,55,Lane Marking (only) - Dashed Line,ratio__Lane Marking (only) - Dashed Line,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_053_lane_marking_symbol_other,53,Lane Marking - Symbol (Other),ratio__Lane Marking - Symbol (Other),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_054_lane_marking_text,54,Lane Marking - Text,ratio__Lane Marking - Text,-0.0,-0.0,-0.0,0.16,1.0,0.408,0.8823529411764706,-9.750498990193526,-0.0,False
+feature_ratio_049_lane_marking_hatched_diagonal,49,Lane Marking - Hatched (Diagonal),ratio__Lane Marking - Hatched (Diagonal),0.0,0.0,0.0,0.02,1.0,0.432,0.05555555555555555,-10.878300395118432,10.803385117057854,False
+feature_ratio_048_lane_marking_hatched_chevron,48,Lane Marking - Hatched (Chevron),ratio__Lane Marking - Hatched (Chevron),0.0,0.0,0.0,0.06,1.0,0.136,0.5294117647058824,-1.6996020310136937,15.342663842196162,False
+feature_ratio_046_lane_marking_give_way_row,46,Lane Marking - Give Way (Row),ratio__Lane Marking - Give Way (Row),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_047_lane_marking_give_way_single,47,Lane Marking - Give Way (Single),ratio__Lane Marking - Give Way (Single),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_038_lane_marking_ambiguous,38,Lane Marking - Ambiguous,ratio__Lane Marking - Ambiguous,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_039_lane_marking_arrow_left,39,Lane Marking - Arrow (Left),ratio__Lane Marking - Arrow (Left),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_040_lane_marking_arrow_other,40,Lane Marking - Arrow (Other),ratio__Lane Marking - Arrow (Other),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_041_lane_marking_arrow_right,41,Lane Marking - Arrow (Right),ratio__Lane Marking - Arrow (Right),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_042_lane_marking_arrow_split_left_or_straight,42,Lane Marking - Arrow (Split Left or Straight),ratio__Lane Marking - Arrow (Split Left or Straight),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_043_lane_marking_arrow_split_right_or_straight,43,Lane Marking - Arrow (Split Right or Straight),ratio__Lane Marking - Arrow (Split Right or Straight),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_034_other_rider,34,Other Rider,ratio__Other Rider,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_028_garage,28,Garage,ratio__Garage,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_037_lane_marking_zigzag_line,37,Lane Marking - Zigzag Line,ratio__Lane Marking - Zigzag Line,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_036_lane_marking_straight_line,36,Lane Marking - Straight Line,ratio__Lane Marking - Straight Line,-0.0,-0.0,-0.0,0.0,0.0,0.352,0.5227272727272727,-5.183553861525889,3.870340440493626,False
+feature_ratio_006_guard_rail,6,Guard Rail,ratio__Guard Rail,0.0,0.0,0.0,0.08,1.0,0.372,0.6559139784946236,-1.911397915480439,7.325278751742473,False
+feature_ratio_000_bird,0,Bird,ratio__Bird,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_001_ground_animal,1,Ground Animal,ratio__Ground Animal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_002_ambiguous_barrier,2,Ambiguous Barrier,ratio__Ambiguous Barrier,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_010_lane_separator,10,Lane Separator,ratio__Lane Separator,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_009_road_side,9,Road Side,ratio__Road Side,0.0,0.0,0.0,0.02,1.0,0.208,0.8461538461538461,0.0,6.443336015280947,False
+feature_ratio_008_road_median,8,Road Median,ratio__Road Median,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_012_wall,12,Wall,ratio__Wall,-0.0,-0.0,-0.0,0.46,1.0,0.62,0.7032258064516129,-0.8285224695336622,0.1573138006107356,False
+feature_ratio_018_parking_aisle,18,Parking Aisle,ratio__Parking Aisle,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_023_service_lane,23,Service Lane,ratio__Service Lane,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_021_road,21,Road,ratio__Road,-0.0,-0.0,-0.0,0.34,1.0,0.592,1.0,-0.40641939795835796,-0.0,False
+feature_ratio_075_parking_meter,75,Parking Meter,ratio__Parking Meter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_091_traffic_light_pedestrians,91,Traffic Light - Pedestrians,ratio__Traffic Light - Pedestrians,0.0,0.0,0.0,0.46,1.0,0.504,0.7777777777777778,-22.28694220836509,106.82364417688237,False
+feature_ratio_090_traffic_light_general_single,90,Traffic Light - General (Single),ratio__Traffic Light - General (Single),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_089_traffic_cone,89,Traffic Cone,ratio__Traffic Cone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_086_pole_group,86,Pole Group,ratio__Pole Group,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_079_signage_ambiguous,79,Signage - Ambiguous,ratio__Signage - Ambiguous,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_077_pothole,77,Pothole,ratio__Pothole,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_080_signage_back,80,Signage - Back,ratio__Signage - Back,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_082_signage_other,82,Signage - Other,ratio__Signage - Other,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_076_phone_booth,76,Phone Booth,ratio__Phone Booth,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_060_sand,60,Sand,ratio__Sand,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_070_cctv_camera,70,CCTV Camera,ratio__CCTV Camera,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_068_bike_rack,68,Bike Rack,ratio__Bike Rack,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_071_fire_hydrant,71,Fire Hydrant,ratio__Fire Hydrant,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_073_mailbox,73,Mailbox,ratio__Mailbox,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_074_manhole,74,Manhole,ratio__Manhole,-0.0,-0.0,-0.0,0.08,0.5,0.424,0.16981132075471697,-12.01431863666297,11.163327213258157,False
+feature_ratio_094_traffic_light_cyclists,94,Traffic Light - Cyclists,ratio__Traffic Light - Cyclists,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_106_boat,106,Boat,ratio__Boat,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_101_traffic_sign_parking,101,Traffic Sign - Parking,ratio__Traffic Sign - Parking,0.0,0.0,0.0,0.08,1.0,0.38,0.05263157894736842,-115.1836792426815,79.5926407111419,False
+feature_ratio_102_traffic_sign_temporary_back,102,Traffic Sign - Temporary (Back),ratio__Traffic Sign - Temporary (Back),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_103_traffic_sign_temporary_front,103,Traffic Sign - Temporary (Front),ratio__Traffic Sign - Temporary (Front),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_095_traffic_light_other,95,Traffic Light - Other,ratio__Traffic Light - Other,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_096_traffic_sign_ambiguous,96,Traffic Sign - Ambiguous,ratio__Traffic Sign - Ambiguous,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_098_traffic_sign_direction_back,98,Traffic Sign - Direction (Back),ratio__Traffic Sign - Direction (Back),0.0,0.0,0.0,0.08,1.0,0.184,1.0,-54.38243562691643,0.0,False
+feature_ratio_099_traffic_sign_direction_front,99,Traffic Sign - Direction (Front),ratio__Traffic Sign - Direction (Front),-0.0,-0.0,-0.0,0.28,0.5714285714285714,0.56,0.17142857142857143,-21.35440407280059,31.551935601606388,False
+feature_ratio_093_traffic_light_general_horizontal,93,Traffic Light - General (Horizontal),ratio__Traffic Light - General (Horizontal),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_109_caravan,109,Caravan,ratio__Caravan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_113_trailer,113,Trailer,ratio__Trailer,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_116_wheeled_slow,116,Wheeled Slow,ratio__Wheeled Slow,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_118_car_mount,118,Car Mount,ratio__Car Mount,0.0,0.0,0.0,0.14,1.0,0.436,0.5779816513761468,-1.6856393293776077,5.527792367443891,False
+feature_ratio_117_water_valve,117,Water Valve,ratio__Water Valve,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+feature_ratio_121_ground,121,Ground,ratio__Ground,-0.0,-0.0,-0.0,0.36,0.8888888888888888,0.564,0.19148936170212766,-1.8705920943346583,1.2756661925710218,False
+feature_ratio_123_unlabeled,123,Unlabeled,ratio__Unlabeled,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False

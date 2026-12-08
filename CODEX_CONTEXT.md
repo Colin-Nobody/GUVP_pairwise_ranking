@@ -1,5 +1,121 @@
 # GUVP ViT→VP 会话交接
 
+## 2026-12-03：分割与 Elastic Net 的 142 城预测完成
+
+- CUDA 超时后从 118,592 张续跑，约 15:49 完成。SQLite 和逐图 CSV 均为 142,000 张，原图 ID、哈希和顺序与 Qwen3 5k ViT 队列一致，分数均有限。逐城均值复算通过，142 城各 1,000 张，20 城城市校正、122 城全局校正，标记 5,000 张训练图。结果位于 `output/segmentation_qwen3_5k_v8/score_142city/`。
+
+## 2026-12-03：分割与 Elastic Net 的 142 城预测启动
+
+- 复现 Qwen3 5k 原始面积占比最终 Elastic Net 拟合，标准化及原始比例系数均与历史表一致。保留原预测器的城市校正规则，20 个训练城市用训练集城市均值，122 个未见城市用训练集全局均值。继续使用原 DeepLabV3+ 772k 整图流程。
+- 16 图 pilot 通过，训练图面积占比与既有导出一致。全量按冻结 142 城清单逐图核验 SHA-256，SQLite 批次保存，可续跑。服务 `guvp-seg-qwen3-5k-142city.service`，脚本 `segmentation/score_qwen3_5k_142city.py`，结果 `output/segmentation_qwen3_5k_v8/score_142city/`。
+
+## 2026-12-03：早期分割与 Elastic Net 迁移至 Qwen3 V8 5k
+
+- 将已核验的 20 城各 250 张图按 UUID 对齐 Qwen3 V8 TrueSkill 目标。复用早期 Mapillary Vistas v2 DeepLabV3+ R50-D8 772k 权重，经当前白盘挂载路径加载，固定单尺度等比整图 CUDA 推理。低、中、高 3 张试跑通过，导出 124 类面积占比并通过闭合校验。
+- 全量入口和结果位于 `output/segmentation_qwen3_5k_v8/`，后台服务 `guvp-seg-qwen3-5k.service`。分割后运行早期城市内校正的 raw-share 与 CLR Elastic Net、10×5 外层嵌套 CV 及 250 次 bootstrap。仅使用 0–10 VP 为目标。该评估对应已见城市中的分折，标签来自共享比较图，系数描述城市内关联。
+
+- 全量完成。验证 20 城各 250 图、124 类像素比例闭合、raw 和 CLR 各 50 外折、250 次 bootstrap。raw MAE 1.610、R² 0.300、Spearman 0.571，CLR MAE 1.574、R² 0.328、Spearman 0.567，城市均值基线 MAE 1.955。48 个类别通过预设稳定性阈值。结果见 `output/segmentation_qwen3_5k_v8/regression/REPORT.md`。
+
+## 2026-12-03：Qwen2.5 5k 的 142 城预测与一致性图完成
+
+- 142,000 图全部完成，142 城各 1,000 张，5,000 张训练图已标记，三种子集成分数复算通过。推理用时 5,334.3 秒。
+- 同一批图按 ID、城市及原图 SHA-256 配对，每城图片等权取均值。与 Gemma 5k、Qwen3 5k 的两张 2304 × 1809 PNG 位于 `output/vit_vp_qwen25_5k_v8/score_142city/`。Pearson r 分别为 0.929 和 0.944，Spearman ρ 为 0.922 和 0.946。
+
+## Qwen2.5 5k ViT 对 142 城全量预测已启动
+
+- 按用户授权，对前两套模型使用的冻结队列执行 142 城各 1,000 图的 CUDA 预测。新 Qwen2.5 5k 三种子模型由 `vit_vp/score_142city_qwen3_5k.py --teacher qwen25` 显式选择，验证模型哈希与原图 SHA-256。服务 `guvp-qwen25-5k-142city.service`，输出目录 `output/vit_vp_qwen25_5k_v8/score_142city/`，SQLite 按批写入并支持续跑，完成后导出逐图与逐城 CSV。
+
+## Qwen2.5 V8 5,000 图独立 ViT 拟合与 142 城对比图
+
+- 用户授权用 Qwen2.5 5k 成对比较训练第三套 ViT。输入为已校验 GitHub 归档的 Qwen2.5-VL-7B-Instruct V8 TrueSkill 分数。重核 5,000 张原图的 SHA-256 和解码，逐图目标与分数表完全匹配。三套实验使用同一图像顺序、冻结缓存索引和部署配置，每 seed 从原始 DINOv3 新初始化。独立目录 `output/vit_vp_qwen25_5k_v8/`，后台服务 `guvp-qwen25-5k-train.service`，日志 `training.log`。
+- Qwen2.5 5k 部署训练已完成三 seed 各 8 轮，三份权重哈希匹配、参数有限、两个微调层均更新。GPU 重载真实街景成功，分数 6.969398。部署位于 `output/vit_vp_qwen25_5k_v8/deployment/finetuned_last2_v8/`。
+- 使用先前的同图每城 1,000 图等权平均及线性拟合，生成 Gemma 5k vs Qwen3 5k、Gemma 5k vs Qwen2.5 10k 的 142 城对比 PNG，2304 × 1809 像素。两个文件位于 `output/vit_vp_gemma_e4b_5k_v8/score_142city/`，脚本 `plot_gemma_agreement.py`。两组 Pearson r 分别为 0.949 和 0.929，Spearman ρ 为 0.960 和 0.925。
+
+## 2026-12-02：Gemma E4B 5k ViT 的 142 城预测完成
+
+- CUDA 推理用时 5,638.8 秒，峰值 CUDA allocated 1.191 GiB。验证 142,000 个唯一图像，142 城各 1,000 图，与 Qwen3 5k 的图像 ID、顺序及原图哈希完全一致。三种子预测有限，平均值复算通过，标记 5,000 张训练图。逐图与逐城结果位于 `output/vit_vp_gemma_e4b_5k_v8/score_142city/`。
+
+## 2026-12-02：Qwen3 142 城全量结果验证完成，Gemma 142 城预测启动
+
+- Qwen3 5k 全量于约 21:44 完成，核验 142,000 个唯一图像、142 城各 1,000 图、三种子和平均预测均有限，5,000 张图标记为训练集重叠。逐图和逐城表见 `output/vit_vp_qwen3_5k_v8/score_142city/`。
+- 按用户授权，使用同一冻结队列启动 Gemma E4B 5k DINOv3 三种子 GPU 预测。沿用 `vit_vp/score_142city_qwen3_5k.py --teacher gemma-e4b`、逐图 SHA-256 核验和 SQLite 续跑，systemd 用户服务 `guvp-gemma-e4b-5k-142city.service`，结果及日志单独写入 `output/vit_vp_gemma_e4b_5k_v8/score_142city/`。
+
+## 2026-12-02：Qwen3 5k ViT 对 142 城全量预测已启动
+
+- 用户授权对既有固定队列 142 城×1,000 图重新预测。使用新 Qwen3 5k 的三种子部署权重，核对原始 DINOv3 和三份权重哈希。以旧 142 城逐图表的 ID、地理元数据及原图哈希作清单，与 148 城合并表中每城恰好 1,000 图的子集逐条匹配，预测时核验原图 SHA-256。5,000 张训练图标记为训练集重叠。
+- 运行入口 `vit_vp/score_142city_qwen3_5k.py`，systemd 用户服务 `guvp-qwen3-5k-142city.service`，输出 `output/vit_vp_qwen3_5k_v8/score_142city/`。同目录 `run.log` 查看进度，SQLite 按批写入，可用原命令续跑。全部覆盖后生成 `image_predictions.csv` 与 `city_summary.csv`。
+
+## 2026-12-02：Gemma E4B V8 5,000 图独立 ViT 部署拟合与双模型发布
+
+- 用户授权按 Qwen3 5k 流程训练 Gemma 并上传双模型部署权重。使用 `vit_vp/prepare_qwen3_5k.py --teacher gemma-e4b` 核验标签及 20 城每城 250 张图的 SHA-256 和解码。两次实验图像、顺序及冻结缓存索引一致，Gemma 使用独立的 V8 TrueSkill 逐图分数。沿用旧 10k 部署配置，从原始 DINOv3 和新预测头起步，CUDA 训练三个 seed 各 8 轮。
+- Gemma 部署目录 `output/vit_vp_gemma_e4b_5k_v8/deployment/finetuned_last2_v8/`。三份权重哈希匹配、参数有限，每个 seed 的两个微调层均已更新。真实街景 GPU 重载验证通过，同一图 Gemma 7.003419、Qwen3 6.266165。未启动 142 城批量预测，未重新运行嵌套交叉验证。
+- GitHub 分支 `vit-vp-5k-deployments` 已推送，提交 `bf41bcdaad6abb0932e8f15992463d6d75fe2817`。分支包含两套部署元数据、六份微调权重和部署说明 `docs/VIT_VP_5K_DEPLOYMENTS.md`。从远端独立重新下载六份微调权重和已有原始 DINOv3 权重，共七个 LFS 对象，大小与 SHA-256 全部匹配。
+
+## 2026-12-02：Qwen3 V8 5,000 图独立 ViT 部署拟合
+
+- 用户授权下载最新 5k 实验归档，并按旧 Qwen2.5 10k 部署流程用 Qwen3 5k 标签拟合。GitHub 归档快照 `7fffb86b34efa8dd3516e3847160b815c932b5bb` 下 `experiments/qwen-5k/` 的 37 个文件已在 `output/vit_vp_qwen3_5k_v8/sources/` 保存并逐文件验证 Git blob 哈希。三组逐图结果覆盖同样 5,000 个 UUID，成对审计共享 32,500 个唯一对。Qwen3 成绩归档提交 `f93f5362f4cf806a6f717db2d86b1e4f53964e13`。
+- Qwen3 5k UUID 是已核验的 Qwen2.5 10k 图片子集。清单和缓存准备入口为 `vit_vp/prepare_qwen3_5k.py`，当前“白”盘挂载于 `/media/colin/白1`。通过旧 10k 原图清单核验原始 SHA-256、解码，匹配原始 DINOv3 冻结前缀缓存。训练复用 `vit_vp/train_final_10k.py` 和旧 10k 选型，采用独立输出目录和原始预训练 checkpoint，以三个新初始化预测头拟合。计划见实验方案第 11.6 节，日志位于输出根目录。
+- 已完成 20 城各 250 图的 SHA-256 和解码核验。在 RTX 5060 上完成三个 seed 各 8 轮训练，三份权重哈希匹配、参数有限、每个 seed 的两个微调层均发生更新。部署目录 `output/vit_vp_qwen3_5k_v8/deployment/finetuned_last2_v8/`，由 `vit_vp/predict_finetuned.py --model-dir` 显式加载并使用原始 DINOv3 权重。真实街景 GPU 重载推理通过，分数 6.266165，见 `smoke_prediction.csv`。旧 Qwen2.5 和 Qwen3 10k 两套部署的六份权重哈希均保持匹配。该实验为全量部署拟合，未重跑城市嵌套交叉验证。
+
+## 2026-11-16：Qwen3 20 城 10k 标签 ViT 独立实验
+
+- 用户明确授权本地训练，来源 `origin/qwen3-10k-comparison` 完整提交 `cc06b315ba75e661c760814ca45ac1f6c428c83a`；分数与小文件精确提取到 `output/vit_vp_qwen3_10k_v8_20261116/sources/`，不切分支、不拉取大型审计 LFS，不上传任何结果。
+- 本地训练/推理核心代码与 `hpc-10k-deploy` (`1843ed8387b9548dede06213862e0c2ea32d8405`) 和 `local-10k-v8-deployment` (`4c774fdcbcd832331be85e2273ca61d10d084bac`) 完全相同。新入口 `vit_vp/{prepare_qwen3_10k.py,run_qwen3_10k_local.py,train_qwen3_10k.py,verify_qwen3_10k.py}`；不修改旧训练入口。
+- 原图10,000张 SHA-256 与HPC清单全部一致、完整解码通过，20城各500张，新旧清单UUID/城市完全匹配且哈希唯一；标签0–10、高分更污染。初次环境导出遇到既有pip内部ImportError，改用importlib.metadata记录依赖，不修改环境。白盘单份edge512缓存10,000份已完成（约12.07GiB），项目prefix符号链接及provenance哈希已保存。16图CUDA前后向pilot通过，保存前/两次重载真实图预测均为4.332792471413022。正式三seed各8轮已全部完成，权重及model.json/fit_config.json已写入 `deployment/finetuned_last2_qwen3_v8/`；24轮日志保存在 `training.log` 和部署目录epoch_metrics.jsonl，每轮约43秒，无batch调整。三seed均通过保存前后真实图预测复现。11,000图最终推理与Qwen2.5比较已完成，报告 `output/vit_vp_qwen3_10k_v8_20261116/REPORT.md`、三seed权重哈希及GPU smoke验证通过。用户随后要求开始VP评分，已新建可SQLite续跑脚本 `vit_vp/score_135city_qwen3.py`，使用Qwen3新三seed模型完成白盘现有135城×1000图推理：135,000/135,000覆盖，逐图SHA-256与既有完整性清单核验，输出每seed及算术平均均有限；每城恰好1,000张。耗时5,050秒，峰值CUDA allocated 1.191GiB。逐图 `output/vit_vp_qwen3_10k_v8_20261116/score_135city_qwen3/image_predictions.csv`，逐城均值/中位数 `city_summary.csv`，审计 `prediction_audit.json`。其中10,000训练图属in-sample；预测来自Qwen3派生标签模型，不是人类真值。旧Qwen2.5输出未覆盖。
+- 固定沿用 Qwen2.5 选出的可比基线：原始 DINOv3、blocks 10/11 + MLP、edge512、backbone LR1e-5、8 epochs、seed42/137/2026、microbatch4/accumulation16。添加损失和耗时日志，不改变训练算术。Qwen3 标签与 Qwen2.5 严格隔离。
+- 旧精确外折城市可从 OOF 恢复并已保存；未找到10k精确内折文件，旧360次内层搜索累计49.09小时，暂不重跑嵌套CV。不能引用旧Qwen2.5 OOF为Qwen3验证。部署拟合不等于泛化，跨城全图成对标签也不隔离教师信息。完成后需验证三权重/重载/真实图GPU推理，并对指定10k重叠图及1k非训练城市图比较两个ViT预测。
+
+
+## 2026-11-11：142 城定量汇总与实验笔记
+
+- 已从 148 城合并逐图表筛出 142 城×1,000 图，生成 `output/paper_quantitative_analysis_20261111/{REPORT.md,city_scores.csv,cohort_audit.json,analyze.py}`。142,000 图 ID 和 Mapillary ID 无重复，坐标完整，与 10k 训练清单重叠 10,000 图/20 城；原城市均值复算误差小于 9e-16。城市图片等权均值中位数 4.283；同图网格等权与图片等权排名 Spearman 0.9556，56 城变化至少 10 位。解释和网格公式见报告；外置盘当时未挂载，未复核原图和半径距离。未训练或进行模型推理。
+
+## Qwen3 本地模型清理（2026-11-09）
+
+- 用户明确要求删除本地和“白”盘的 Qwen3 模型权重，保留旧实验结果，不能动 Qwen2.5。已删除“白”盘 Qwen3-VL-8B 原始 Hugging Face 缓存（约 17.55 GB）及系统盘对应符号链接，另删除 `GUVP_storage/qwen3_vl_8b_nf4_export/` 的 6 个 NF4 权重分片（约 6.38 GB）；导出说明、配置、索引和测试记录保留，索引指向的分片现已不存在。
+- GitHub `qwen3-vl-8b-nf4-backup` 分支仍指向 `c3b1e104d9d67af80127efd9afc25f7ddd7c8484`，未删除远端；之前 LFS 可下载性和大小已核对，但未独立完整下载核哈希。Qwen3 旧实验结果文件及 Qwen2.5 3B/7B 模型路径存在，未删除或修改。白盘可用空间由约 3.6 GiB 增至约 26 GiB。
+
+## 缓存清理（2026-11-09）
+
+- 按用户要求清除当前不使用、可重建的缓存：旧 V8 1,200 图 `output/vit_vp_v8_1200_citycv/prefix_after_block10/edge*/*.npz` 2,400 文件（2,356,867,072 字节），旧 1,000 图 `output/vit_vp_1000_v1/features/prefix_after_block10/edge*/*.npz` 2,000 文件（1,970,053,120 字节）。保留 CSV 索引和 metadata.json，但其中引用的 NPZ 当前不存在；复现实验时须重新生成。部署权重和结果未删除。
+- 清理 pip、uv 下载缓存及 Conda 压缩包和索引缓存；未删除 Conda 环境、Hugging Face 模型/数据缓存、研究数据及“白”盘回收站。确认 guvp-vlm 的 torch/transformers/bitsandbytes 可导入、CUDA 可见，10k 部署三个权重文件存在；未运行完整模型。系统盘可用空间约从 11 GiB 增至 18 GiB；白盘约 3.6 GiB 可用，回收站约 6 GiB，未动。
+
+## Qwen3-VL-8B NF4 备份（2026-11-08）
+
+- 按用户要求，从“白”盘本地 `Qwen/Qwen3-VL-8B-Instruct` 原始缓存 revision `0c351dd01ed87e9c1b53cbc748cba10e6187ff3b`，按项目已有 bitsandbytes NF4 double quantization 配置在 CUDA 导出量化模型，保存在 `/media/colin/白/GUVP_storage/qwen3_vl_8b_nf4_export/`，约 6.0 GiB、6 个 safetensors 分片；原始缓存保留。
+- 已上传 GitHub 独立分支 `qwen3-vl-8b-nf4-backup`，提交 `c3b1e104d9d67af80127efd9afc25f7ddd7c8484`，6 个 Git LFS 对象上传完成，远端 LFS 批量下载接口确认 6 个对象可下载且大小匹配；未独立下载全部对象重新哈希。主分支及本地工作区未切换。
+- 本地导出后 CUDA 重载成功；512 像素单图、最多 32 token 测试通过，原始尺寸首测显存不足。用户表示当前显卡无法运行其 Qwen3 推理工作负载，因此不得据此认为原有成对评分任务可运行。上传说明和 `reload_smoke_test.txt` 中保留测试范围。不是微调模型。
+
+## Nature Cities 研究定位备忘录
+
+- 用户要求保存投稿潜力与研究路线分析。详见 `docs/NATURE_CITIES_RESEARCH_MEMO_20261108.txt`：推荐研究问题、证据边界、文献先例、人工验证和空间公平路线，以及后续 Codex 的阅读与行动规则。该文档是有日期的研究判断，不表示用户已确定最终路线，也不授权启动新实验、采集或招募；最新实验状态仍以本文件为准。
+- 用户进一步提出以 AI 派生评分为视觉污染审美提供参考和研究范式；备忘录第八节记录候选定位、稳定性与人类效度要求、V6/V9 分歧预实验构想及已有先例。仍属研究建议，不代表新实验已执行。
+
+## 2026-11-07：10k V8 部署完成
+
+- 东京评分后按用户要求新建图片链接文件夹 `city_image_views/Tokyo_Japan/`，1,000 个链接均指向“白”盘已评分图片，并在 `city_image_views/city_folder_index.csv` 中登记；当前查看文件夹索引共 149 城，但既有 148 城及 142 城评分表未改动。
+- 东京 1,000 图的 10k V8 三 seed 集成评分已完成：逐张源文件 SHA-256 核验，原模型及三 seed 哈希与 148 城结果一致。平均 VP 4.4560，中位数 4.4026；加入此前每城至少 1,000 图的 142 城作为描述性比较时为 143 城第 61（分高排前）。逐图输出及汇总 `output/vit_vp_10k_v8/score_tokyo_1000/`，脚本 `vit_vp/score_tokyo_10k.py`；原有 148/142 城表未被修改。东京样本为东京站 6 km 范围内街景，日本未在欧洲模型训练城市中，跨地区排名是探索性模型预测而非人工真值。
+- 2026-11-08：用户要求尝试东京 1,000 图采样。以东京站附近 (35.6812,139.7671) 为中心，6 km Mapillary 瓦片预检得到 17,704 个符合元数据规则的独立序列、119 个占用网格、49/49 瓦片成功；结果 `output/mapillary_tokyo_survey_6km/`。已启动目标 1,000 图的空间轮转下载，进程 PID 993028，日志 `output/mapillary_tokyo_download.log`，独立数据目录 `/media/colin/白/GUVP_archive/mapillary_tokyo_202611/`；对照欧洲 135,000 + 先前中美 8,046 张哈希，逐图解码及内容去重。已完成 1,000/1,000 图下载及解码，哈希和采集序列均唯一，尚未进行 VP 评分；与 148 城评分数据库分开，避免修改已冻结数据集。
+- 用户要求为 148 个已评分城市各建图片查看文件夹：`city_image_views/` 已创建/核对 148 个城市目录、143,046 个指向“白”盘原图的符号链接，既有 Paide 1,000 链接保留；图片数量见 `city_image_views/city_folder_index.csv`，脚本 `vit_vp/create_city_image_views.py`。六个中国产图少于 1,000，目录按实际数量包含；查看需要挂载白盘，编辑链接目标会改动原图。
+- 用户要求排除样本不足 1,000 张的城市：已去掉武汉、广州、成都、南京、深圳、杭州，剩余 142 城且每城均 1,000 图；按原始平均 VP 降序重新计算 1–142 名。纯英文完整图、4 张分段图和排序数据位于 `output/vit_vp_10k_v8/score_148city_merged/english_visualizations_1000_only/`，由 `vit_vp/plot_148_city_rankings.py --full-sample-only` 生成；原 148 城结果保留。
+- 用户要求 148 城 VP 排名纯英文可视化：已由 `vit_vp/plot_148_city_rankings.py` 从最终 148 城排名表生成 1 张完整长图及 4 张分段 PNG，均在 `output/vit_vp_10k_v8/score_148city_merged/english_visualizations/`；城市、国家、名次、均值和样本量均显示，少于 1,000 张标星，图注注明模型派生与跨地区比较限制。已校验 148 个连续名次、PNG 可解码并目视检查版式。
+- 2026-11-08：按用户要求使用与 135 城完全相同的 10k V8 三种子模型给新增中美 8,046 张图评分，并与原有 135,000 张合并。任务开始前对比 model.json、基础权重与三个 seed 哈希，推理时对每张新图片重算 SHA-256；GPU 8046/8046 完成（约 251 秒，峰值 CUDA allocated 1.136 GiB）。合并表 143,046 唯一图片、148 城，10,000 张训练图显式标记；输出 `output/vit_vp_10k_v8/score_148city_merged/{image_predictions_148city.csv,new_cn_us_image_predictions.csv,city_rankings_148.csv,run_metadata.json}`，代码 `vit_vp/score_cn_us_and_merge.py`。城市按图片等权均值降序，表中标记不足 1,000 图城市。新地理区域未验证人类效度，6 个中国城市图片不足 1,000，跨城市排序及比较须谨慎解释。
+- 中美城市图片下载已完成（2026-11-08 进度核实）：上海、纽约、洛杉矶、芝加哥、旧金山、波士顿、西雅图各 1,000 张；广州 185、深圳 413、成都 118、武汉 145、杭州 86、南京 99，共 8,046 张。SQLite 审计和文件存在性核对：8,046 文件均存在，SHA-256 和序列 ID 各 8,046 个唯一。图片与审计位于 `/media/colin/白/GUVP_archive/mapillary_cn_us_202611/`；后六城因 12 km 候选不足未达 1,000。未下载北京、未做模型推理。
+
+- 用户随后明确要求直接删除可重建的 10k 训练前缀缓存：2026-11-07 已停止 Git LFS 备份和自动清理流程，删除 10,000 个 NPZ（系统盘 5,000、白盘 5,000），保留 index.csv 和 metadata.json。GitHub `backup-10k-prefix-cache-20261107` 只有第一片已验证，属于不完整备份，不可当作全量恢复来源；第二片上传未完成提交。三份模型权重删除后重新校验哈希通过，135 城结果仍在，中美下载继续。清理后系统盘剩约 12 GiB、白盘约 9.9 GiB。
+- 按用户请求核查磁盘和上传：135 城逐图预测、模型排名对比、已完成中美候选调查及相关脚本推送至 `backup-135city-survey-20261107`，核心 CSV 的 GitHub blob 哈希与本地一致；该分支基于已验证 LFS 的 10k 部署分支。清理已推送的 `/tmp/guvp-10k-publish` 临时工作区及 LFS 验证副本，系统盘释放约 2.1 GiB。细节和未清理的数据目录见 `docs/STORAGE_AUDIT_20261107.md`；10k 前缀缓存后来按用户明确要求已直接删除；进行中的中美下载没有移动或清理。
+- 用户要求对上次已调查城市除北京外均尝试下载每城 1,000 张。已启动 `vit_vp/download_cn_us_sample.py`（PID 639470，日志 `output/mapillary_cn_us_download.log`），依次处理上海、纽约、洛杉矶、芝加哥、旧金山、波士顿、西雅图；上海前 72 张已下载并解码/hash 审计。广州、深圳、成都、武汉、杭州、南京的 12 km 元数据查询 PID 638371，日志 `output/mapillary_cn_other_survey_12km.log`；第二批等待脚本 `vit_vp/wait_download_cn_us_remaining.sh` 会等待前一批和查询结束，再处理这 6 城（日志 `output/mapillary_cn_us_download_remaining.log`）。数据、逐图 SQLite 审计及最终汇总位于 `/media/colin/白/GUVP_archive/mapillary_cn_us_202611/`；按 6/8/10/12 km 优先、网格轮转、一序列一图、SHA-256 排重（含欧洲图像）和 1 GiB 剩余空间阈值运行。该任务现已完成，最终数量见本节最新记录；部分城市因 12 km 候选不足未达 1,000。未对北京下载，未启动 VP 推理。
+- 用户要求调查中美城市是否有符合现有 1,000 图/城规则的 Mapillary 图片。2026-11-07 实时瓦片元数据预检完成 8 个中国和 6 个美国城市（6 km 半径、非全景、一序列一图、质量分可用时≥0.25）；美国 6 城候选均超过 1,000，中国 8 城未达到。另对北京、上海检查 12 km：分别 702、1,104 个候选序列。上海（12 km）、纽约（6 km）各随机抽 10 图下载/解码，均成功且各自哈希唯一。均仅为候选预检，尚未 1,000 图全量下载/解码/去重；华盛顿查询缓慢中止、费城未完成，不做判断。报告与明细 `output/mapillary_cn_us_survey_202611/`，扩圈结果 `output/mapillary_cn_survey_12km/`，脚本 `vit_vp/survey_mapillary_cn_us.py`。未开始采样建集或模型推理。
+- 135 城新旧模型排名对比已完成：旧 1,200 训练图 V8 模型与新 10,000 训练图 V8 模型的 135,000 张预测按图片 ID 一对一匹配，城市一致，每城均 1,000 张；每城按图片等权平均，污染分数越高排名越前。城市排名 Spearman ρ=0.9722，绝对排名位移中位数 5，最大 28。排序表 `output/vit_vp_10k_v8/compare_135city_models/city_rankings_135.csv`，完整及摘要图同目录，脚本 `vit_vp/compare_135city_models.py`。两模型的 VLM 标签尺度、训练样本不同，10k 模型的 10,000 训练图片包含在比较集中；此为相同图上的描述性模型对比，不表示真实污染变化或独立验证。
+- 135 城×1,000 张的 10k V8 三种子集成预测已完成：135,000/135,000 图片按清单顺序完全匹配，135 城均为 1,000 张，所有 seed 及平均分有限；训练图与预测集重叠 10,000 张。预测分数范围 −0.6084 至 11.5711，214 张超出 0–10，保留原模型输出未截断。逐图结果 `output/vit_vp_10k_v8/score_135city/image_predictions.csv`，逐城算术均值/中位数 `city_summary.csv`，恢复数据库及运行元数据同目录，日志 `output/vit_vp_10k_v8/score_135city.log`；GPU 推理耗时约 5,489 秒，峰值 CUDA allocated 1.191 GiB。模型使用 VLM 派生标签，不等于人工真值；逐城汇总为图片等权均值而非既有空间网格等权指标。
+- 用户要求用新 10k 三种子集成对“白”盘 135 城×1,000 张全部图片预测 VP，任务已完成（`vit_vp/score_135city_10k.py`，原 PID 114254，日志 `output/vit_vp_10k_v8/score_135city.log`）。明确指定并校验 `output/vit_vp_10k_v8/deployment/finetuned_last2_v8`，未使用旧模型；64 图 pilot 已完成，其中一图与单图标准推理相差 5.8e-8。按批次持久保存到 `output/vit_vp_10k_v8/score_135city/predictions.sqlite3`，完成后输出 `image_predictions.csv` 和 `city_summary.csv`；中断可用相同命令续跑，元数据校验阻止模型/清单混用。早期实测约 27 图/秒，粗略预计约 1.5 小时，以实际进度为准。全量覆盖已核验；10,000 张训练图属于预测集内样本，不得把该预测当独立验证。
+- GitHub `local-10k-v8-deployment` 分支已包含 10k 结果、部署配置、脚本和三份 Git LFS 权重；已从远端独立重新下载三对象并逐一核对 SHA-256。原工作区 `main` 和其未提交修改未被切换或覆盖。
+
+- 已从 `hpc-10k-vp-results` 提交 `5843efc94274a05c342b54c515543b7fbe518b6e` 获取 10,000 图 V8 VLM 分数、清单及城市交叉验证结果；“白”盘 10,000 张实际图片的 SHA-256 与 HPC 清单全部匹配。输入清单和标签来源在 `output/vit_vp_10k_v8/{image_manifest.csv,label_provenance.json}`。
+- 原始 DINOv3 权重初始化，训练最后两层和回归头：edge 512、backbone LR 1e-5、8 epochs、seeds 42/137/2026。三个模型及 `model.json`、`fit_config.json` 位于 `output/vit_vp_10k_v8/deployment/finetuned_last2_v8/`；均与元数据 SHA-256 相符。V8 分数是 VLM/TrueSkill 派生标签，并非人工真值。
+- RTX 5060 CUDA 上的单图和三图目录推理通过，同一图结果一致；峰值 CUDA allocated 0.994 GiB。三次未见城市 CV MAE 分别为 0.9523、0.9581、0.9498。训练日志与 smoke 结果在 `output/vit_vp_10k_v8/`；全数据训练拟合不作为泛化评估。
+- 推理使用 `vit_vp/predict_finetuned.py`，必须显式指定 `--model-dir output/vit_vp_10k_v8/deployment/finetuned_last2_v8`，否则使用旧模型。训练前缀缓存曾占约 12.96 GB、跨系统盘和“白”盘；日常推理不需要，现已按用户要求删除。
+
 最后更新：2026-10-25。
 
 ## 现在要记住什么
@@ -166,6 +282,15 @@ V9 1,200 图 VLM、1,000/200 图像级留出、900/300 简化拟合及 fresh rer
 
 Q10 操作背景见 [`jobs/Q10_SETUP.md`](jobs/Q10_SETUP.md)，但其中早期“尚未探测/未提交”和临时资源参数描述已过期；以本节当前 HPC 实测和任务状态为准。下一步继续检查 353415 最新状态；任务启动后核验 GPU 可见性、模型加载、batch 3 显存和配对进度。不要把 Slurm 预计启动时间当作实际运行或完成时间。
 
+### HPC 10,000 图 V8 VLM 流程（2026-10-29，跨图片对 batch=10 / 3 天配置已准备，待用户上传）
+
+- 用户要求在 Q10 单 GPU 上基于 135 城×1,000 图数据抽取 20 城×500 图，使用 V8 prompt 完成成对 VLM 评分和 TrueSkill/Q-score；最新明确每对仍保持 6 次判断（AB/BA 各 MEC=3），通过跨图片对 batching 提升吞吐，申请 3 天，不在本地小显存 GPU 做基准。
+- 代码位于 `hpc_vlm_10k/`：数据子集准备、20 城配对图、对照逐对运行与跨图片对 batch=10 的 100 对吞吐/显存 pilot、70 小时估时门槛、V8 运行脚本及 3 天 Slurm 作业模板。配对图为每图 6 条同城边+7 条跨城边，共 65,000 对；每对仍是 AB/BA 各 MEC=3，总生成数维持 390,000。默认名单沿用现有主实验 20 城，但来源清单无 Belgrade，现用 Zagreb 替换。
+- 运行使用 `prompts/vp_pairwise_definition_v8.txt`、Qwen2.5-VL-7B-Instruct、`lower_is_cleaner`、MEC=3；跨 pair batch=10 的速度将由 Q10 pilot 实测，不用先前 MEC=3 单 pair 吞吐直接推断。
+- 新 job 复用 `jobs/submit_q10.sh` 和 `jobs/lib/q10_python.sh`，不覆盖 HPC 私有 `jobs/q10.env`。最新 3 天模板为 `hpc_vlm_10k/submit_3day_1gpu.sbatch`；提交前需在 HPC 私有配置中将 `Q10_TIME=3-00:00:00`，然后执行 `--check`。模板资源为单张 `gpu:l20`、8 CPU、32G RAM。历史作业 376115/376118/376123/376126 的失败原因及修复见前版本记录；用户随后报告作业 376132 完成 batch=1/3 pilot，batch=3 实测速率约 1.992 倍，但全量 65,000 对估时 115.2 小时，46 小时门槛拒绝启动全量。
+- 当前本地代码已适配 MEC=3 与 `pair-batch-size=10`：pilot 用固定 100 对对比逐对和跨图片对批处理，并记录并行 pilot 峰值 CUDA allocated；估时高于 70 小时则停止全量。全量结果写入独立目录 `output/vlm_hpc_10k_v8_pairbatch10_mec3/`。已更新根目录 `vlm_pairwise.py`，需与整个 `hpc_vlm_10k/` 一并上传；代码未上传、未提交，交接入口：`hpc_vlm_10k/README_CN.md`。
+- 2026-10-30：本地尝试 SSH 至 Q10 登录地址 `10.179.1.20` 并查询 Slurm 队列及 10k 输出目录，但连接超时；当前工作区没有该作业的 job ID 或远程日志，因此不能确认用户之后是否已上传并提交。需从学校网络/VPN 重试远程查询后再更新作业状态。
+
 ## GPU-only 项目约束（2026-10-22）
 
 - 用户明确要求项目限制为 GPU-only。VLM/ViT 的神经网络训练、推理与生成必须运行在 CUDA 上；CPU offload、CPU fallback 和未经验证的 `device_map=auto` 禁止。CUDA 不可用或模型无法完整放入 GPU 时应立即失败。图片解码、预处理、磁盘 I/O 和 sklearn 等非神经网络统计仍可用 CPU。
@@ -232,3 +357,32 @@ Q10 操作背景见 [`jobs/Q10_SETUP.md`](jobs/Q10_SETUP.md)，但其中早期�
 - 四组样本规模新图为 `oecd_correlation_visuals/01_derived_index_four_scales.png`、`02_oecd_11_themes_four_scales.png`（另有 SVG）；原三组图保留。复现图表脚本 `vit_vp/plot_oecd_correlation_scale_comparison.py` 已更新为四组。最终组装脚本 `vit_vp/finalize_oecd_135city_1000.py`。
 
 记录：2026-10-25｜135 城×1,000 图/城补样、严格去重、最终组装、V8 推理、OECD 相关和四组图表完成｜部署 V8 3-seed，512 edge｜外置盘 `oecd_europe_50city_10000/`｜135,000 唯一有效图，132 OECD 地区｜完成｜更强模型效度结论仍需独立盲法人类标签；135×700 与135×1000的差异不应单独解释为图片数量效应。
+
+- 2026-11-17：按用户请求，对相同135城×1,000图的Qwen2.5+ViT及Qwen3+ViT逐图结果按image_id一一配对，并以归档SHA-256清单确认图像内容一致。城市分数为每城1,000图等权算术均值。城市均值Spearman 0.9512、Pearson 0.9517；Qwen3−Qwen2.5城市均值平均差+0.172、城市间平均绝对差0.253；名次绝对变化中位数7位、均值9.02位、最大37位。逐城表 `output/vit_vp_qwen3_10k_v8_20261116/score_135city_qwen3/city_mean_comparison.csv`，报告 `CITY_MEAN_COMPARISON.md`。仅为两套教师派生模型的预测差异，非人类效度；10k训练图均包含在比较队列中。
+
+- 2026-11-17：按用户要求生成并归档城市 VP 排名图及 Qwen2.5/Qwen3 城市间一致性图。实际核实 135 城 ViT 数据为 135,000 张（135×1,000，非 13,500），两模型 image_id、城市和国家一一对应；每城图像等权均值。两模型城市均值 Pearson r=0.9517、Spearman ρ=0.9512、Kendall τ=0.8160；名次绝对变化中位数 7、平均 9.02、最大 37。排名图含线性趋势，已标注趋势是由均值排序定义而来的描述结果。
+- 同步基于 Qwen2.5-VL 与 Qwen3-VL 各自 V8 的 10k 逐图模型派生分数及 manifest（UUID 完整一对一匹配；20 城×500）计算城市均值对照：城市均值 Pearson r=0.8132、Spearman ρ=0.8331，排名 Kendall τ=0.6316；名次变化中位数 3、平均 2.70、最大 7。两分数各自归一化，不代表人类真值或可互换尺度。
+- 图、CSV、SHA-256、方法及解释边界日志均位于 `output/vit_vp_qwen3_10k_v8_20261116/score_135city_qwen3/ranking_comparison_figures/`，主日志 `VP_CITY_RANKING_FIGURE_LOG.md`，复现脚本 `vit_vp/make_vp_ranking_comparison_figures.py`。四幅图各有 PNG 300 dpi、PDF、SVG；PDF 碰撞审计和 5pt 文字审计均通过，完成最终图像目视检查。仅为同源模型/标签间的一致性；135城评分集含训练图，不能作为独立人类效度验证。
+
+- 2026-11-17：按用户对两张 135 城排名图的反馈完成修订，VP 均值不变；横轴文字明确 rank 1（VP最高）到 rank 135（VP最低），从左至右。对前20名和后20名分别按距OLS线的绝对垂直残差选3城，用不同颜色、大点及名称突出。Qwen3高/低组分别 Athens/Naples/Sofia 与 Goes/Jelgava/Paide；Qwen2.5分别 Naples/Athens/Bucharest 与 Jelgava/Goes/Paide。两图PDF碰撞和文字审计通过；图及城市级拟合残差CSV已更新，修订规则写入 `ranking_comparison_figures/VP_CITY_RANKING_FIGURE_LOG.md`。
+
+- 2026-11-17：按用户反馈修订两张模型间城市均值散点图。每张图按 OLS 垂直残差标注正残差最大的5城与负残差最大的5城，分别用红/蓝色大点、城市名和引导线表示；VP值和拟合/相关统计不变。135城标注 Perugia、Athens、Glasgow、Kozani、Thessaloniki / Prague、Stockholm、Florence、Vienna、Lille；20城标注 Berlin、Brussels、Zagreb、Tallinn、Edinburgh / Stockholm、Prague、Munich、Rome、Paris。图源数据残差 CSV 与更新图已置于 `ranking_comparison_figures/`，两张 PDF 碰撞审计与文字尺寸审计通过并完成人工目视复核。
+
+- 2026-11-17：按用户要求将最新 142 城×1,000 图结果替代此前两张 135 城 ViT 排名图。Qwen2.5 合并表筛出 142 个每城恰有 1,000 图的城市；Qwen3 新表按 image_id 完全一对一匹配，142,000 张 SHA-256 全核验：135,000 条继承此前已核验的 Qwen3 135 城哈希，新增 7,000 条与白盘 Mapillary 下载审计 SQLite 的 UUID/SHA-256 匹配。三张更新图、CSV、输入哈希/指标 JSON 和复现脚本位于 `output/vit_vp_qwen3_10k_v8_20261116/score_142city_qwen3/ranking_comparison_figures_142city/` 与 `vit_vp/make_vp_ranking_comparison_142city.py`；每模型排名图高低端各突出三个最大拟合残差城市，另有两模型城市均值一致性图并标注拟合线正/负残差各五城。142 城城市均值相关：Pearson 0.9543、Spearman 0.9533、Kendall 0.8186；绝对名次变化中位 7、平均 9.32、最大 37。单图 PDF 碰撞与文字尺寸审计均通过，最终 PNG 目视检查完成。排名拟合是描述性结果；预测来自各自教师派生 ViT、含 10k 训练图，非人类真值或独立验证。原 135 城产物保留但其日志已标为被取代；20 城 VLM 图未改动。
+
+## 2026-11-24：全球 80 城街景采集试点
+
+- 用户授权按桌面《GUVP_80_City_Street_View_Sampling_Plan.md》开始下载，追加沿街道分布要求。白盘挂载于 /media/colin/白，启动前可用 14,701,166,592 字节（13.69 GiB）。
+- 试点为柏林、首尔、日惹，Mapillary 10 km 预检输出在白盘 GUVP_archive/mapillary_global80_pilot/coverage。试点下载入口 vit_vp/download_global80_pilot.py，在约 1 km 网格轮转，限至 OSM 指定街道路段中心线 25 m 内，允许跨多个路段随机抽样，点间至少 50 m，保留道路 ID、等级、匹配距离、下载状态及哈希。旧欧洲完整性清单用于 ID/SHA-256 排重，试点每城上限 12 张。道路等级配额、近重复内容核验、日惹全景转换及正式验收仍待完成。日惹 KartaView 中心点单次公开查询返回空列表，整包迷你版 85 GB，须继续找逐景入口。沿街规则同步至桌面采样方案和项目代码。
+- 继续执行：以独立会话启动柏林、首尔、日惹实时预检；首尔 961、日惹 14,345 条候选序列，瓦片均成功。北京历史清单按 10 km 裁得 578 条，Overpass 限流后使用 OSM Map API 的北京中心局部快照（174 条符合等级的 ways）启动真实下载。该局部快照仅作试点。下载日志 street_download.log，逐图 pilot_street_download_audit.csv。
+- 北京局部试点完成 12 张，分布在 10 个 OSM ways。逐图解码、SHA-256 和道路中心线距离≤25 m 已复核，平均 116,507 字节。正式样本仍须完成全城道路覆盖、画面及近重复核验；柏林预检及后续试点调度仍运行。
+- 正式下载已启动调度（PID 41616），白盘独立目录 GUVP_archive/mapillary_global80。三城实时瓦片均完整，柏林 77,640、首尔 961、日惹 14,345 条候选序列。Overpass 返回 429，柏林改从 Geofabrik 区域 PBF 提取道路几何；后续对首尔、日惹、北京尝试正式道路查询。入口 vit_vp/download_global80_pilot.py --target 250，初始道路配额 trunk/primary 100 和其余允许道路 150，持续写入 download_audit.csv；沿街、最小点距、旧欧洲/中美/东京清单 ID 和 SHA-256 约束启用。已下载文件仍需内容、近重复、许可署名及城市正式验收。
+- 柏林正式下载 250/250（100+150），文件与清单对应。按用户要求将其余 79 城加入可续跑队列（flock PID 193000，队列入口 vit_vp/run_global80_download.py），正式目录已写入 80 城名录及工作进度。3 城并行覆盖预检，单进程依次匹配道路和下载，若单城失败则继续，部分城市采用 Geofabrik 区域提取作路网来源。百度官方全景静态图 panorama/v2 北京试请求已发出，环境未发现 AK，返回业务状态 500 / AK 参数无效，未取得图像。百度官方当前文档要求高级权限，研究批量离线留存需核实授权。
+- 百度地图首页 HTTP 200，初始 HTML 只有 1 个 img 标签，0 个绝对 HTTP(S) src，用户给出的 BeautifulSoup 示例在该页面产出 0 图。检查批次发现 pyosmium 无法识别 .pbf.part 扩展，已改成 .part.osm.pbf，并以相同 flock 排队自动重试，防止同时写审计。
+- 队列状态复核：25 城覆盖预检成功，正式图仍只有柏林 250。剩余城市主要因道路查询 HTTP 429 未开始下载。另修复多词城市候选文件应使用下划线的问题，后续子进程和排队重试均读取修复。
+- 核查发现影像预检持续前进，正式图片卡在 Overpass 429。已停止旧队列（未在写图），修复后的队列 PID 207811 已取得锁，并实际启动首尔 Geofabrik 提取下载。扩展区域快照映射，限流期间跳过无本地道路快照的城市，候选少于 250 时记录需其他图源并继续。道路筛选阈值与正式目标保持。
+- 2026-11-25 续跑前正式清单 4,437 张/18 城（16 城满额），80 城覆盖预检（79 完整、1 部分）。阿比让 56 主干+150 其他，突尼斯市 81 主干+150 其他。按采样方案允许的城市级调整，主干候选耗尽后两城其他街道配额分别上调至 194、169，保持道路几何匹配、50 m 点距和旧图排重。按 Geofabrik 当前索引为 55 个城市补充或更新提取地址（布拉格改用 Praha 等），启动续跑 flock PID 1153245，优先两城补齐，再处理布拉格等城；无路网、候选不足或提取失败的城市记录后推进后续城市。下载未等同于样本验收。
+- 2026-11-25 12:24 核对 19 城 4,733 张（18 城满额，阿比让和突尼斯已补齐，布拉格 233）。布拉格子进程 PID 1155657 自 08:19 后无新审计，处于内核 D/lock_buffer，SCSI 错误处理和 sda 写回线程亦处于 D；目录扫描随后阻塞。向该子进程发 TERM 请求退出，I/O 等待期间尚未退出；父队列仍在等该子进程。由于所有城市写同一白盘，先恢复磁盘 I/O 才能安全推进下一城。
+- 2026-11-25 12:25 复查白盘 sda1 仍挂载但布拉格进程、SCSI 错误处理和写回线程持续 D 状态，旧队列尚无法前进。为推进独立步骤，将北京 Geofabrik 路网下载与提取启动到系统盘 output/global80_road_staging（PID 1576408，staging.log），待白盘恢复后可复用。正式图片仍写白盘，未强制卸载或修复文件系统。
+- 用户重新插拔后复核，白盘仍显示原 /dev/sda1 NTFS 挂载，布拉格进程仍 D/lock_buffer。内核出现 xHCI command completion 错误，限时写入与 fsync 探针未成功返回。北京路网已提取完成，保存在系统盘 staging 路径。
+- 白盘写入探针及旧布拉格进程仍在内核 I/O 等待，属于设备/文件系统路径故障。已从仍可读取的清单、旧 SQLite 和北京候选制作系统盘暂存输入，使用已提取北京路网及沿街筛选规则，跳过布拉格，启动北京 250 张图片暂存下载（PID 1580594，output/global80_road_staging/image_staging.log）。暂存图片未计入白盘正式总数。对旧队列父进程发退出信号，避免白盘恢复时与北京暂存任务重复下载。恢复后须检查残留文件、核对暂存 SHA/ID 后迁入白盘审计，再续其他城市。

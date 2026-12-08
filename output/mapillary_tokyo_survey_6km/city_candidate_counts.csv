@@ -1,0 +1,2 @@
+city,country,center_lat,center_lon,radius_km,tiles_total,tiles_failed,unique_sequences,occupied_grid_cells,has_1000_candidates,complete_tile_query,quality_missing
+Tokyo,Japan,35.6812,139.7671,6.0,49,0,17704,119,True,True,0

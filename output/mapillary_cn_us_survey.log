@@ -1,0 +1,16 @@
+Beijing: 464 sequences, 68 grid cells, 0/56 tiles failed
+Shanghai: 629 sequences, 59 grid cells, 0/49 tiles failed
+Guangzhou: 127 sequences, 32 grid cells, 0/42 tiles failed
+Shenzhen: 88 sequences, 43 grid cells, 0/42 tiles failed
+Chengdu: 31 sequences, 23 grid cells, 0/49 tiles failed
+Wuhan: 65 sequences, 31 grid cells, 0/49 tiles failed
+Hangzhou: 65 sequences, 24 grid cells, 0/49 tiles failed
+Nanjing: 66 sequences, 28 grid cells, 0/49 tiles failed
+New York: 4227 sequences, 102 grid cells, 0/64 tiles failed
+Los Angeles: 4100 sequences, 104 grid cells, 0/49 tiles failed
+Chicago: 1830 sequences, 74 grid cells, 0/56 tiles failed
+San Francisco: 9513 sequences, 94 grid cells, 0/49 tiles failed
+Boston: 4527 sequences, 97 grid cells, 0/64 tiles failed
+Seattle: 8305 sequences, 90 grid cells, 0/72 tiles failed
+Terminated
+ERROR conda.cli.main_run:execute(142): `conda run python -u vit_vp/survey_mapillary_cn_us.py` failed. (See above for error)

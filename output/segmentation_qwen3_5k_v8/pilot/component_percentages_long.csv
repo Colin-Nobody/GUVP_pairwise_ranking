@@ -1,0 +1,373 @@
+image_id,city,visual_pollution_score_0_10,feature_column,pixel_ratio,class_id,class_name,source_column,pixel_percentage
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_000_bird,0.0,0,Bird,ratio__Bird,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_000_bird,0.0,0,Bird,ratio__Bird,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_000_bird,0.0,0,Bird,ratio__Bird,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_001_ground_animal,0.0,1,Ground Animal,ratio__Ground Animal,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_001_ground_animal,0.0,1,Ground Animal,ratio__Ground Animal,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_001_ground_animal,0.0,1,Ground Animal,ratio__Ground Animal,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_002_ambiguous_barrier,0.0,2,Ambiguous Barrier,ratio__Ambiguous Barrier,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_002_ambiguous_barrier,0.0,2,Ambiguous Barrier,ratio__Ambiguous Barrier,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_002_ambiguous_barrier,0.0,2,Ambiguous Barrier,ratio__Ambiguous Barrier,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_003_concrete_block,0.0,3,Concrete Block,ratio__Concrete Block,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_003_concrete_block,0.0,3,Concrete Block,ratio__Concrete Block,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_003_concrete_block,0.0,3,Concrete Block,ratio__Concrete Block,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_004_curb,0.0,4,Curb,ratio__Curb,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_004_curb,0.0110359191894531,4,Curb,ratio__Curb,1.10359191894531
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_004_curb,0.0,4,Curb,ratio__Curb,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_005_fence,0.0,5,Fence,ratio__Fence,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_005_fence,0.0263608296712239,5,Fence,ratio__Fence,2.63608296712239
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_005_fence,0.0,5,Fence,ratio__Fence,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_006_guard_rail,0.0,6,Guard Rail,ratio__Guard Rail,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_006_guard_rail,0.0,6,Guard Rail,ratio__Guard Rail,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_006_guard_rail,0.0,6,Guard Rail,ratio__Guard Rail,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_007_barrier,0.0,7,Barrier,ratio__Barrier,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_007_barrier,0.0,7,Barrier,ratio__Barrier,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_007_barrier,0.0,7,Barrier,ratio__Barrier,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_008_road_median,0.0,8,Road Median,ratio__Road Median,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_008_road_median,0.0,8,Road Median,ratio__Road Median,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_008_road_median,0.0,8,Road Median,ratio__Road Median,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_009_road_side,0.0,9,Road Side,ratio__Road Side,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_009_road_side,0.0,9,Road Side,ratio__Road Side,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_009_road_side,0.0,9,Road Side,ratio__Road Side,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_010_lane_separator,0.0,10,Lane Separator,ratio__Lane Separator,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_010_lane_separator,0.0021095275878906,10,Lane Separator,ratio__Lane Separator,0.21095275878905997
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_010_lane_separator,0.0,10,Lane Separator,ratio__Lane Separator,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_011_temporary_barrier,0.0,11,Temporary Barrier,ratio__Temporary Barrier,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_011_temporary_barrier,0.0,11,Temporary Barrier,ratio__Temporary Barrier,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_011_temporary_barrier,0.0,11,Temporary Barrier,ratio__Temporary Barrier,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_012_wall,0.011517842610677,12,Wall,ratio__Wall,1.1517842610677
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_012_wall,0.0,12,Wall,ratio__Wall,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_012_wall,0.2059860229492187,12,Wall,ratio__Wall,20.598602294921868
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_013_bike_lane,0.0,13,Bike Lane,ratio__Bike Lane,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_013_bike_lane,0.0,13,Bike Lane,ratio__Bike Lane,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_013_bike_lane,0.0,13,Bike Lane,ratio__Bike Lane,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_014_crosswalk_plain,0.0,14,Crosswalk - Plain,ratio__Crosswalk - Plain,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_014_crosswalk_plain,0.0,14,Crosswalk - Plain,ratio__Crosswalk - Plain,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_014_crosswalk_plain,0.0,14,Crosswalk - Plain,ratio__Crosswalk - Plain,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_015_curb_cut,0.0,15,Curb Cut,ratio__Curb Cut,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_015_curb_cut,0.0,15,Curb Cut,ratio__Curb Cut,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_015_curb_cut,0.0,15,Curb Cut,ratio__Curb Cut,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_016_driveway,0.0,16,Driveway,ratio__Driveway,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_016_driveway,0.0,16,Driveway,ratio__Driveway,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_016_driveway,0.0,16,Driveway,ratio__Driveway,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_017_parking,0.0,17,Parking,ratio__Parking,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_017_parking,0.0,17,Parking,ratio__Parking,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_017_parking,0.0,17,Parking,ratio__Parking,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_018_parking_aisle,0.0,18,Parking Aisle,ratio__Parking Aisle,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_018_parking_aisle,0.0,18,Parking Aisle,ratio__Parking Aisle,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_018_parking_aisle,0.0,18,Parking Aisle,ratio__Parking Aisle,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_019_pedestrian_area,0.0,19,Pedestrian Area,ratio__Pedestrian Area,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_019_pedestrian_area,0.0,19,Pedestrian Area,ratio__Pedestrian Area,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_019_pedestrian_area,0.0032869974772135,19,Pedestrian Area,ratio__Pedestrian Area,0.32869974772134997
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_020_rail_track,0.0,20,Rail Track,ratio__Rail Track,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_020_rail_track,0.0,20,Rail Track,ratio__Rail Track,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_020_rail_track,0.0,20,Rail Track,ratio__Rail Track,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_021_road,0.0117785135904947,21,Road,ratio__Road,1.17785135904947
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_021_road,0.1149533589680989,21,Road,ratio__Road,11.49533589680989
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_021_road,0.0,21,Road,ratio__Road,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_022_road_shoulder,0.0,22,Road Shoulder,ratio__Road Shoulder,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_022_road_shoulder,0.0,22,Road Shoulder,ratio__Road Shoulder,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_022_road_shoulder,0.0,22,Road Shoulder,ratio__Road Shoulder,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_023_service_lane,0.0,23,Service Lane,ratio__Service Lane,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_023_service_lane,0.0,23,Service Lane,ratio__Service Lane,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_023_service_lane,0.0,23,Service Lane,ratio__Service Lane,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_024_sidewalk,0.0143725077311197,24,Sidewalk,ratio__Sidewalk,1.43725077311197
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_024_sidewalk,0.0132166544596354,24,Sidewalk,ratio__Sidewalk,1.32166544596354
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_024_sidewalk,0.0052197774251302,24,Sidewalk,ratio__Sidewalk,0.52197774251302
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_025_traffic_island,0.0,25,Traffic Island,ratio__Traffic Island,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_025_traffic_island,0.0039558410644531,25,Traffic Island,ratio__Traffic Island,0.39558410644531
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_025_traffic_island,0.0,25,Traffic Island,ratio__Traffic Island,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_026_bridge,0.0,26,Bridge,ratio__Bridge,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_026_bridge,0.0,26,Bridge,ratio__Bridge,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_026_bridge,0.0003191630045572,26,Bridge,ratio__Bridge,0.03191630045572
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_027_building,0.0055707295735677,27,Building,ratio__Building,0.55707295735677
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_027_building,0.2134297688802083,27,Building,ratio__Building,21.34297688802083
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_027_building,0.6491228739420573,27,Building,ratio__Building,64.91228739420572
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_028_garage,0.0,28,Garage,ratio__Garage,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_028_garage,0.0,28,Garage,ratio__Garage,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_028_garage,0.0,28,Garage,ratio__Garage,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_029_tunnel,0.0,29,Tunnel,ratio__Tunnel,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_029_tunnel,0.0,29,Tunnel,ratio__Tunnel,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_029_tunnel,0.0,29,Tunnel,ratio__Tunnel,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_030_person,0.0009104410807291,30,Person,ratio__Person,0.09104410807291
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_030_person,0.0001335144042968,30,Person,ratio__Person,0.01335144042968
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_030_person,0.0043665568033854,30,Person,ratio__Person,0.43665568033853996
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_031_person_group,0.0,31,Person Group,ratio__Person Group,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_031_person_group,0.0001449584960937,31,Person Group,ratio__Person Group,0.014495849609369999
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_031_person_group,0.0,31,Person Group,ratio__Person Group,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_032_bicyclist,0.0,32,Bicyclist,ratio__Bicyclist,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_032_bicyclist,0.0010795593261718,32,Bicyclist,ratio__Bicyclist,0.10795593261717999
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_032_bicyclist,0.0,32,Bicyclist,ratio__Bicyclist,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_033_motorcyclist,0.0,33,Motorcyclist,ratio__Motorcyclist,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_033_motorcyclist,0.0,33,Motorcyclist,ratio__Motorcyclist,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_033_motorcyclist,0.0,33,Motorcyclist,ratio__Motorcyclist,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_034_other_rider,0.0,34,Other Rider,ratio__Other Rider,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_034_other_rider,0.0,34,Other Rider,ratio__Other Rider,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_034_other_rider,0.0,34,Other Rider,ratio__Other Rider,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_035_lane_marking_dashed_line,0.0,35,Lane Marking - Dashed Line,ratio__Lane Marking - Dashed Line,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_035_lane_marking_dashed_line,0.0008951822916666,35,Lane Marking - Dashed Line,ratio__Lane Marking - Dashed Line,0.08951822916666
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_035_lane_marking_dashed_line,0.0,35,Lane Marking - Dashed Line,ratio__Lane Marking - Dashed Line,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_036_lane_marking_straight_line,0.0,36,Lane Marking - Straight Line,ratio__Lane Marking - Straight Line,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_036_lane_marking_straight_line,0.0023066202799479,36,Lane Marking - Straight Line,ratio__Lane Marking - Straight Line,0.23066202799479
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_036_lane_marking_straight_line,0.0,36,Lane Marking - Straight Line,ratio__Lane Marking - Straight Line,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_037_lane_marking_zigzag_line,0.0,37,Lane Marking - Zigzag Line,ratio__Lane Marking - Zigzag Line,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_037_lane_marking_zigzag_line,0.0,37,Lane Marking - Zigzag Line,ratio__Lane Marking - Zigzag Line,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_037_lane_marking_zigzag_line,0.0,37,Lane Marking - Zigzag Line,ratio__Lane Marking - Zigzag Line,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_038_lane_marking_ambiguous,0.0,38,Lane Marking - Ambiguous,ratio__Lane Marking - Ambiguous,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_038_lane_marking_ambiguous,0.0,38,Lane Marking - Ambiguous,ratio__Lane Marking - Ambiguous,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_038_lane_marking_ambiguous,0.0,38,Lane Marking - Ambiguous,ratio__Lane Marking - Ambiguous,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_039_lane_marking_arrow_left,0.0,39,Lane Marking - Arrow (Left),ratio__Lane Marking - Arrow (Left),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_039_lane_marking_arrow_left,0.0,39,Lane Marking - Arrow (Left),ratio__Lane Marking - Arrow (Left),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_039_lane_marking_arrow_left,0.0,39,Lane Marking - Arrow (Left),ratio__Lane Marking - Arrow (Left),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_040_lane_marking_arrow_other,0.0,40,Lane Marking - Arrow (Other),ratio__Lane Marking - Arrow (Other),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_040_lane_marking_arrow_other,0.0,40,Lane Marking - Arrow (Other),ratio__Lane Marking - Arrow (Other),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_040_lane_marking_arrow_other,0.0,40,Lane Marking - Arrow (Other),ratio__Lane Marking - Arrow (Other),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_041_lane_marking_arrow_right,0.0,41,Lane Marking - Arrow (Right),ratio__Lane Marking - Arrow (Right),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_041_lane_marking_arrow_right,0.0,41,Lane Marking - Arrow (Right),ratio__Lane Marking - Arrow (Right),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_041_lane_marking_arrow_right,0.0,41,Lane Marking - Arrow (Right),ratio__Lane Marking - Arrow (Right),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_042_lane_marking_arrow_split_left_or_straight,0.0,42,Lane Marking - Arrow (Split Left or Straight),ratio__Lane Marking - Arrow (Split Left or Straight),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_042_lane_marking_arrow_split_left_or_straight,0.0,42,Lane Marking - Arrow (Split Left or Straight),ratio__Lane Marking - Arrow (Split Left or Straight),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_042_lane_marking_arrow_split_left_or_straight,0.0,42,Lane Marking - Arrow (Split Left or Straight),ratio__Lane Marking - Arrow (Split Left or Straight),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_043_lane_marking_arrow_split_right_or_straight,0.0,43,Lane Marking - Arrow (Split Right or Straight),ratio__Lane Marking - Arrow (Split Right or Straight),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_043_lane_marking_arrow_split_right_or_straight,0.0,43,Lane Marking - Arrow (Split Right or Straight),ratio__Lane Marking - Arrow (Split Right or Straight),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_043_lane_marking_arrow_split_right_or_straight,0.0,43,Lane Marking - Arrow (Split Right or Straight),ratio__Lane Marking - Arrow (Split Right or Straight),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_044_lane_marking_arrow_straight,0.0,44,Lane Marking - Arrow (Straight),ratio__Lane Marking - Arrow (Straight),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_044_lane_marking_arrow_straight,0.0005162556966145,44,Lane Marking - Arrow (Straight),ratio__Lane Marking - Arrow (Straight),0.05162556966145
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_044_lane_marking_arrow_straight,0.0,44,Lane Marking - Arrow (Straight),ratio__Lane Marking - Arrow (Straight),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_045_lane_marking_crosswalk,0.0,45,Lane Marking - Crosswalk,ratio__Lane Marking - Crosswalk,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_045_lane_marking_crosswalk,0.0,45,Lane Marking - Crosswalk,ratio__Lane Marking - Crosswalk,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_045_lane_marking_crosswalk,0.0,45,Lane Marking - Crosswalk,ratio__Lane Marking - Crosswalk,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_046_lane_marking_give_way_row,0.0,46,Lane Marking - Give Way (Row),ratio__Lane Marking - Give Way (Row),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_046_lane_marking_give_way_row,0.0,46,Lane Marking - Give Way (Row),ratio__Lane Marking - Give Way (Row),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_046_lane_marking_give_way_row,0.0,46,Lane Marking - Give Way (Row),ratio__Lane Marking - Give Way (Row),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_047_lane_marking_give_way_single,0.0,47,Lane Marking - Give Way (Single),ratio__Lane Marking - Give Way (Single),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_047_lane_marking_give_way_single,0.0,47,Lane Marking - Give Way (Single),ratio__Lane Marking - Give Way (Single),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_047_lane_marking_give_way_single,0.0,47,Lane Marking - Give Way (Single),ratio__Lane Marking - Give Way (Single),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_048_lane_marking_hatched_chevron,0.0,48,Lane Marking - Hatched (Chevron),ratio__Lane Marking - Hatched (Chevron),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_048_lane_marking_hatched_chevron,0.0,48,Lane Marking - Hatched (Chevron),ratio__Lane Marking - Hatched (Chevron),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_048_lane_marking_hatched_chevron,0.0,48,Lane Marking - Hatched (Chevron),ratio__Lane Marking - Hatched (Chevron),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_049_lane_marking_hatched_diagonal,0.0,49,Lane Marking - Hatched (Diagonal),ratio__Lane Marking - Hatched (Diagonal),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_049_lane_marking_hatched_diagonal,0.0,49,Lane Marking - Hatched (Diagonal),ratio__Lane Marking - Hatched (Diagonal),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_049_lane_marking_hatched_diagonal,0.0,49,Lane Marking - Hatched (Diagonal),ratio__Lane Marking - Hatched (Diagonal),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_050_lane_marking_other,0.0,50,Lane Marking - Other,ratio__Lane Marking - Other,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_050_lane_marking_other,0.0,50,Lane Marking - Other,ratio__Lane Marking - Other,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_050_lane_marking_other,0.0,50,Lane Marking - Other,ratio__Lane Marking - Other,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_051_lane_marking_stop_line,0.0,51,Lane Marking - Stop Line,ratio__Lane Marking - Stop Line,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_051_lane_marking_stop_line,0.0,51,Lane Marking - Stop Line,ratio__Lane Marking - Stop Line,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_051_lane_marking_stop_line,0.0,51,Lane Marking - Stop Line,ratio__Lane Marking - Stop Line,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_052_lane_marking_symbol_bicycle,0.0,52,Lane Marking - Symbol (Bicycle),ratio__Lane Marking - Symbol (Bicycle),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_052_lane_marking_symbol_bicycle,0.0,52,Lane Marking - Symbol (Bicycle),ratio__Lane Marking - Symbol (Bicycle),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_052_lane_marking_symbol_bicycle,0.0,52,Lane Marking - Symbol (Bicycle),ratio__Lane Marking - Symbol (Bicycle),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_053_lane_marking_symbol_other,0.0,53,Lane Marking - Symbol (Other),ratio__Lane Marking - Symbol (Other),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_053_lane_marking_symbol_other,0.0,53,Lane Marking - Symbol (Other),ratio__Lane Marking - Symbol (Other),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_053_lane_marking_symbol_other,0.0,53,Lane Marking - Symbol (Other),ratio__Lane Marking - Symbol (Other),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_054_lane_marking_text,0.0,54,Lane Marking - Text,ratio__Lane Marking - Text,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_054_lane_marking_text,0.0,54,Lane Marking - Text,ratio__Lane Marking - Text,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_054_lane_marking_text,0.0,54,Lane Marking - Text,ratio__Lane Marking - Text,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_055_lane_marking_only_dashed_line,0.0,55,Lane Marking (only) - Dashed Line,ratio__Lane Marking (only) - Dashed Line,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_055_lane_marking_only_dashed_line,0.0,55,Lane Marking (only) - Dashed Line,ratio__Lane Marking (only) - Dashed Line,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_055_lane_marking_only_dashed_line,0.0,55,Lane Marking (only) - Dashed Line,ratio__Lane Marking (only) - Dashed Line,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_056_lane_marking_only_crosswalk,0.0,56,Lane Marking (only) - Crosswalk,ratio__Lane Marking (only) - Crosswalk,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_056_lane_marking_only_crosswalk,0.0,56,Lane Marking (only) - Crosswalk,ratio__Lane Marking (only) - Crosswalk,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_056_lane_marking_only_crosswalk,0.0,56,Lane Marking (only) - Crosswalk,ratio__Lane Marking (only) - Crosswalk,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_057_lane_marking_only_other,0.0,57,Lane Marking (only) - Other,ratio__Lane Marking (only) - Other,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_057_lane_marking_only_other,0.0,57,Lane Marking (only) - Other,ratio__Lane Marking (only) - Other,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_057_lane_marking_only_other,0.0,57,Lane Marking (only) - Other,ratio__Lane Marking (only) - Other,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_058_lane_marking_only_test,0.0,58,Lane Marking (only) - Test,ratio__Lane Marking (only) - Test,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_058_lane_marking_only_test,0.0,58,Lane Marking (only) - Test,ratio__Lane Marking (only) - Test,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_058_lane_marking_only_test,0.0,58,Lane Marking (only) - Test,ratio__Lane Marking (only) - Test,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_059_mountain,0.0,59,Mountain,ratio__Mountain,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_059_mountain,0.0,59,Mountain,ratio__Mountain,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_059_mountain,0.0,59,Mountain,ratio__Mountain,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_060_sand,0.0,60,Sand,ratio__Sand,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_060_sand,0.0,60,Sand,ratio__Sand,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_060_sand,0.0,60,Sand,ratio__Sand,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_061_sky,0.0142186482747395,61,Sky,ratio__Sky,1.42186482747395
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_061_sky,0.377966562906901,61,Sky,ratio__Sky,37.7966562906901
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_061_sky,0.1026687622070312,61,Sky,ratio__Sky,10.26687622070312
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_062_snow,0.0,62,Snow,ratio__Snow,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_062_snow,0.0,62,Snow,ratio__Snow,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_062_snow,0.000623067220052,62,Snow,ratio__Snow,0.0623067220052
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_063_terrain,0.0049947102864583,63,Terrain,ratio__Terrain,0.49947102864583
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_063_terrain,0.0,63,Terrain,ratio__Terrain,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_063_terrain,0.0,63,Terrain,ratio__Terrain,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_064_vegetation,0.5927594502766927,64,Vegetation,ratio__Vegetation,59.27594502766927
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_064_vegetation,0.0256792704264322,64,Vegetation,ratio__Vegetation,2.5679270426432197
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_064_vegetation,0.0,64,Vegetation,ratio__Vegetation,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_065_water,0.0268809000651041,65,Water,ratio__Water,2.68809000651041
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_065_water,0.0,65,Water,ratio__Water,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_065_water,0.0007006327311197,65,Water,ratio__Water,0.07006327311197
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_066_banner,0.0,66,Banner,ratio__Banner,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_066_banner,0.0,66,Banner,ratio__Banner,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_066_banner,0.0,66,Banner,ratio__Banner,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_067_bench,0.0,67,Bench,ratio__Bench,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_067_bench,0.0,67,Bench,ratio__Bench,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_067_bench,0.0,67,Bench,ratio__Bench,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_068_bike_rack,0.0,68,Bike Rack,ratio__Bike Rack,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_068_bike_rack,0.0,68,Bike Rack,ratio__Bike Rack,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_068_bike_rack,0.0,68,Bike Rack,ratio__Bike Rack,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_069_catch_basin,0.0,69,Catch Basin,ratio__Catch Basin,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_069_catch_basin,0.0,69,Catch Basin,ratio__Catch Basin,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_069_catch_basin,0.0,69,Catch Basin,ratio__Catch Basin,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_070_cctv_camera,0.0,70,CCTV Camera,ratio__CCTV Camera,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_070_cctv_camera,0.0,70,CCTV Camera,ratio__CCTV Camera,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_070_cctv_camera,0.0,70,CCTV Camera,ratio__CCTV Camera,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_071_fire_hydrant,0.0,71,Fire Hydrant,ratio__Fire Hydrant,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_071_fire_hydrant,0.0,71,Fire Hydrant,ratio__Fire Hydrant,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_071_fire_hydrant,0.0,71,Fire Hydrant,ratio__Fire Hydrant,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_072_junction_box,0.0,72,Junction Box,ratio__Junction Box,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_072_junction_box,0.0,72,Junction Box,ratio__Junction Box,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_072_junction_box,0.0,72,Junction Box,ratio__Junction Box,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_073_mailbox,0.0,73,Mailbox,ratio__Mailbox,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_073_mailbox,0.0,73,Mailbox,ratio__Mailbox,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_073_mailbox,0.0,73,Mailbox,ratio__Mailbox,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_074_manhole,0.0,74,Manhole,ratio__Manhole,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_074_manhole,0.0,74,Manhole,ratio__Manhole,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_074_manhole,0.0,74,Manhole,ratio__Manhole,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_075_parking_meter,0.0,75,Parking Meter,ratio__Parking Meter,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_075_parking_meter,0.0,75,Parking Meter,ratio__Parking Meter,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_075_parking_meter,0.0,75,Parking Meter,ratio__Parking Meter,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_076_phone_booth,0.0,76,Phone Booth,ratio__Phone Booth,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_076_phone_booth,0.0,76,Phone Booth,ratio__Phone Booth,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_076_phone_booth,0.0,76,Phone Booth,ratio__Phone Booth,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_077_pothole,0.0,77,Pothole,ratio__Pothole,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_077_pothole,0.0,77,Pothole,ratio__Pothole,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_077_pothole,0.0,77,Pothole,ratio__Pothole,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_078_signage_advertisement,0.0,78,Signage - Advertisement,ratio__Signage - Advertisement,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_078_signage_advertisement,2.5431315104166665e-06,78,Signage - Advertisement,ratio__Signage - Advertisement,0.00025431315104166663
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_078_signage_advertisement,0.0008138020833333,78,Signage - Advertisement,ratio__Signage - Advertisement,0.08138020833333
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_079_signage_ambiguous,0.0,79,Signage - Ambiguous,ratio__Signage - Ambiguous,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_079_signage_ambiguous,0.0,79,Signage - Ambiguous,ratio__Signage - Ambiguous,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_079_signage_ambiguous,0.0,79,Signage - Ambiguous,ratio__Signage - Ambiguous,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_080_signage_back,0.0,80,Signage - Back,ratio__Signage - Back,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_080_signage_back,0.0,80,Signage - Back,ratio__Signage - Back,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_080_signage_back,0.0,80,Signage - Back,ratio__Signage - Back,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_081_signage_information,0.0,81,Signage - Information,ratio__Signage - Information,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_081_signage_information,0.0,81,Signage - Information,ratio__Signage - Information,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_081_signage_information,0.0,81,Signage - Information,ratio__Signage - Information,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_082_signage_other,0.0,82,Signage - Other,ratio__Signage - Other,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_082_signage_other,0.0,82,Signage - Other,ratio__Signage - Other,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_082_signage_other,0.0,82,Signage - Other,ratio__Signage - Other,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_083_signage_store,0.0,83,Signage - Store,ratio__Signage - Store,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_083_signage_store,0.0,83,Signage - Store,ratio__Signage - Store,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_083_signage_store,0.0,83,Signage - Store,ratio__Signage - Store,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_084_street_light,0.0,84,Street Light,ratio__Street Light,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_084_street_light,0.0002886454264322,84,Street Light,ratio__Street Light,0.02886454264322
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_084_street_light,0.0,84,Street Light,ratio__Street Light,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_085_pole,0.0001932779947916,85,Pole,ratio__Pole,0.01932779947916
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_085_pole,0.0023740132649739,85,Pole,ratio__Pole,0.23740132649739
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_085_pole,0.001867930094401,85,Pole,ratio__Pole,0.18679300944010002
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_086_pole_group,0.0,86,Pole Group,ratio__Pole Group,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_086_pole_group,0.0,86,Pole Group,ratio__Pole Group,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_086_pole_group,0.0,86,Pole Group,ratio__Pole Group,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_087_traffic_sign_frame,0.0,87,Traffic Sign Frame,ratio__Traffic Sign Frame,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_087_traffic_sign_frame,0.0,87,Traffic Sign Frame,ratio__Traffic Sign Frame,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_087_traffic_sign_frame,0.0,87,Traffic Sign Frame,ratio__Traffic Sign Frame,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_088_utility_pole,0.0,88,Utility Pole,ratio__Utility Pole,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_088_utility_pole,0.0001614888509114,88,Utility Pole,ratio__Utility Pole,0.01614888509114
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_088_utility_pole,0.0028152465820312,88,Utility Pole,ratio__Utility Pole,0.28152465820312
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_089_traffic_cone,0.0,89,Traffic Cone,ratio__Traffic Cone,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_089_traffic_cone,0.0,89,Traffic Cone,ratio__Traffic Cone,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_089_traffic_cone,0.0,89,Traffic Cone,ratio__Traffic Cone,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_090_traffic_light_general_single,0.0,90,Traffic Light - General (Single),ratio__Traffic Light - General (Single),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_090_traffic_light_general_single,0.0,90,Traffic Light - General (Single),ratio__Traffic Light - General (Single),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_090_traffic_light_general_single,0.0,90,Traffic Light - General (Single),ratio__Traffic Light - General (Single),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_091_traffic_light_pedestrians,0.0,91,Traffic Light - Pedestrians,ratio__Traffic Light - Pedestrians,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_091_traffic_light_pedestrians,0.0,91,Traffic Light - Pedestrians,ratio__Traffic Light - Pedestrians,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_091_traffic_light_pedestrians,0.0,91,Traffic Light - Pedestrians,ratio__Traffic Light - Pedestrians,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_092_traffic_light_general_upright,0.0,92,Traffic Light - General (Upright),ratio__Traffic Light - General (Upright),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_092_traffic_light_general_upright,4.069010416666666e-05,92,Traffic Light - General (Upright),ratio__Traffic Light - General (Upright),0.004069010416666666
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_092_traffic_light_general_upright,0.0024464925130208,92,Traffic Light - General (Upright),ratio__Traffic Light - General (Upright),0.24464925130208
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_093_traffic_light_general_horizontal,0.0,93,Traffic Light - General (Horizontal),ratio__Traffic Light - General (Horizontal),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_093_traffic_light_general_horizontal,0.0,93,Traffic Light - General (Horizontal),ratio__Traffic Light - General (Horizontal),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_093_traffic_light_general_horizontal,0.0,93,Traffic Light - General (Horizontal),ratio__Traffic Light - General (Horizontal),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_094_traffic_light_cyclists,0.0,94,Traffic Light - Cyclists,ratio__Traffic Light - Cyclists,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_094_traffic_light_cyclists,0.0,94,Traffic Light - Cyclists,ratio__Traffic Light - Cyclists,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_094_traffic_light_cyclists,0.0,94,Traffic Light - Cyclists,ratio__Traffic Light - Cyclists,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_095_traffic_light_other,0.0,95,Traffic Light - Other,ratio__Traffic Light - Other,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_095_traffic_light_other,0.0,95,Traffic Light - Other,ratio__Traffic Light - Other,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_095_traffic_light_other,0.0,95,Traffic Light - Other,ratio__Traffic Light - Other,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_096_traffic_sign_ambiguous,0.0,96,Traffic Sign - Ambiguous,ratio__Traffic Sign - Ambiguous,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_096_traffic_sign_ambiguous,0.0,96,Traffic Sign - Ambiguous,ratio__Traffic Sign - Ambiguous,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_096_traffic_sign_ambiguous,0.0,96,Traffic Sign - Ambiguous,ratio__Traffic Sign - Ambiguous,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_097_traffic_sign_back,0.0,97,Traffic Sign (Back),ratio__Traffic Sign (Back),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_097_traffic_sign_back,0.0,97,Traffic Sign (Back),ratio__Traffic Sign (Back),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_097_traffic_sign_back,0.0,97,Traffic Sign (Back),ratio__Traffic Sign (Back),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_098_traffic_sign_direction_back,0.0,98,Traffic Sign - Direction (Back),ratio__Traffic Sign - Direction (Back),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_098_traffic_sign_direction_back,0.0,98,Traffic Sign - Direction (Back),ratio__Traffic Sign - Direction (Back),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_098_traffic_sign_direction_back,0.0,98,Traffic Sign - Direction (Back),ratio__Traffic Sign - Direction (Back),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_099_traffic_sign_direction_front,0.0,99,Traffic Sign - Direction (Front),ratio__Traffic Sign - Direction (Front),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_099_traffic_sign_direction_front,0.0,99,Traffic Sign - Direction (Front),ratio__Traffic Sign - Direction (Front),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_099_traffic_sign_direction_front,0.0,99,Traffic Sign - Direction (Front),ratio__Traffic Sign - Direction (Front),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_100_traffic_sign_front,0.0,100,Traffic Sign (Front),ratio__Traffic Sign (Front),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_100_traffic_sign_front,0.0002314249674479,100,Traffic Sign (Front),ratio__Traffic Sign (Front),0.02314249674479
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_100_traffic_sign_front,0.0002721150716145,100,Traffic Sign (Front),ratio__Traffic Sign (Front),0.02721150716145
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_101_traffic_sign_parking,0.0,101,Traffic Sign - Parking,ratio__Traffic Sign - Parking,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_101_traffic_sign_parking,0.0,101,Traffic Sign - Parking,ratio__Traffic Sign - Parking,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_101_traffic_sign_parking,0.0,101,Traffic Sign - Parking,ratio__Traffic Sign - Parking,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_102_traffic_sign_temporary_back,0.0,102,Traffic Sign - Temporary (Back),ratio__Traffic Sign - Temporary (Back),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_102_traffic_sign_temporary_back,0.0,102,Traffic Sign - Temporary (Back),ratio__Traffic Sign - Temporary (Back),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_102_traffic_sign_temporary_back,0.0,102,Traffic Sign - Temporary (Back),ratio__Traffic Sign - Temporary (Back),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_103_traffic_sign_temporary_front,0.0,103,Traffic Sign - Temporary (Front),ratio__Traffic Sign - Temporary (Front),0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_103_traffic_sign_temporary_front,0.0,103,Traffic Sign - Temporary (Front),ratio__Traffic Sign - Temporary (Front),0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_103_traffic_sign_temporary_front,0.0,103,Traffic Sign - Temporary (Front),ratio__Traffic Sign - Temporary (Front),0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_104_trash_can,0.0,104,Trash Can,ratio__Trash Can,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_104_trash_can,0.0,104,Trash Can,ratio__Trash Can,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_104_trash_can,0.0017127990722656,104,Trash Can,ratio__Trash Can,0.17127990722656
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_105_bicycle,0.0,105,Bicycle,ratio__Bicycle,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_105_bicycle,4.57763671875e-05,105,Bicycle,ratio__Bicycle,0.00457763671875
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_105_bicycle,0.0,105,Bicycle,ratio__Bicycle,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_106_boat,0.0,106,Boat,ratio__Boat,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_106_boat,0.0,106,Boat,ratio__Boat,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_106_boat,0.0,106,Boat,ratio__Boat,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_107_bus,0.0,107,Bus,ratio__Bus,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_107_bus,0.0,107,Bus,ratio__Bus,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_107_bus,0.0007476806640625,107,Bus,ratio__Bus,0.07476806640625
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_108_car,0.0,108,Car,ratio__Car,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_108_car,0.0035921732584635,108,Car,ratio__Car,0.35921732584634997
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_108_car,1.52587890625e-05,108,Car,ratio__Car,0.00152587890625
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_109_caravan,0.0,109,Caravan,ratio__Caravan,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_109_caravan,0.0,109,Caravan,ratio__Caravan,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_109_caravan,0.0,109,Caravan,ratio__Caravan,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_110_motorcycle,0.0,110,Motorcycle,ratio__Motorcycle,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_110_motorcycle,0.0,110,Motorcycle,ratio__Motorcycle,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_110_motorcycle,0.0,110,Motorcycle,ratio__Motorcycle,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_111_on_rails,0.0,111,On Rails,ratio__On Rails,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_111_on_rails,0.0,111,On Rails,ratio__On Rails,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_111_on_rails,0.0,111,On Rails,ratio__On Rails,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_112_other_vehicle,0.0,112,Other Vehicle,ratio__Other Vehicle,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_112_other_vehicle,0.0,112,Other Vehicle,ratio__Other Vehicle,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_112_other_vehicle,0.0,112,Other Vehicle,ratio__Other Vehicle,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_113_trailer,0.0,113,Trailer,ratio__Trailer,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_113_trailer,0.0,113,Trailer,ratio__Trailer,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_113_trailer,0.0,113,Trailer,ratio__Trailer,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_114_truck,0.0,114,Truck,ratio__Truck,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_114_truck,0.0108604431152343,114,Truck,ratio__Truck,1.08604431152343
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_114_truck,0.0,114,Truck,ratio__Truck,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_115_vehicle_group,0.0,115,Vehicle Group,ratio__Vehicle Group,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_115_vehicle_group,0.0004564921061197,115,Vehicle Group,ratio__Vehicle Group,0.04564921061197
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_115_vehicle_group,0.0,115,Vehicle Group,ratio__Vehicle Group,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_116_wheeled_slow,0.0,116,Wheeled Slow,ratio__Wheeled Slow,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_116_wheeled_slow,0.0,116,Wheeled Slow,ratio__Wheeled Slow,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_116_wheeled_slow,0.0,116,Wheeled Slow,ratio__Wheeled Slow,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_117_water_valve,0.0,117,Water Valve,ratio__Water Valve,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_117_water_valve,0.0,117,Water Valve,ratio__Water Valve,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_117_water_valve,0.0,117,Water Valve,ratio__Water Valve,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_118_car_mount,0.0,118,Car Mount,ratio__Car Mount,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_118_car_mount,0.0,118,Car Mount,ratio__Car Mount,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_118_car_mount,0.0,118,Car Mount,ratio__Car Mount,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_119_dynamic,0.0,119,Dynamic,ratio__Dynamic,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_119_dynamic,0.0,119,Dynamic,ratio__Dynamic,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_119_dynamic,0.0,119,Dynamic,ratio__Dynamic,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_120_ego_vehicle,0.0,120,Ego Vehicle,ratio__Ego Vehicle,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_120_ego_vehicle,0.1863530476888021,120,Ego Vehicle,ratio__Ego Vehicle,18.63530476888021
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_120_ego_vehicle,0.0,120,Ego Vehicle,ratio__Ego Vehicle,0.0
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_121_ground,0.3167139689127604,121,Ground,ratio__Ground,31.67139689127604
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_121_ground,0.0,121,Ground,ratio__Ground,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_121_ground,0.000372568766276,121,Ground,ratio__Ground,0.0372568766276
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_122_static,8.900960286458333e-05,122,Static,ratio__Static,0.008900960286458332
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_122_static,0.0018094380696614,122,Static,ratio__Static,0.18094380696614
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_122_static,0.0166422526041666,122,Static,ratio__Static,1.6642252604166599
+69b7eaa6-6cd1-5d07-a90b-07c9bc2efdf3,Stockholm,0.0,feature_ratio_123_unlabeled,0.0,123,Unlabeled,ratio__Unlabeled,0.0
+3dd98895-01c8-5167-9404-4f1ee4dc8970,Barcelona,4.909741,feature_ratio_123_unlabeled,0.0,123,Unlabeled,ratio__Unlabeled,0.0
+1c4241bb-03a0-5b06-b8b2-a6246ef7c91f,Oslo,10.0,feature_ratio_123_unlabeled,0.0,123,Unlabeled,ratio__Unlabeled,0.0

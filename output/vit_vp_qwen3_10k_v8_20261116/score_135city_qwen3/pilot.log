@@ -1,0 +1,9 @@
+/home/colin/GUVP_pairwise_ranking/vit_vp/score_135city_qwen3.py:34: DtypeWarning: Columns (0: replacement_resolution_preflight, 1: mapillary_url, 2: replacement_reason, 3: sha256, 4: replaces_uuid, 5: replacement_sha256) have mixed types. Specify dtype option on import or set low_memory=False.
+  manifest = pd.read_csv(manifest_path, dtype={'uuid': str, 'orig_id': str, 'oecd_region_code': str})
+Traceback (most recent call last):
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/score_135city_qwen3.py", line 120, in <module>
+    main()
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/score_135city_qwen3.py", line 83, in main
+    if hashlib.sha256(path.read_bytes()).hexdigest() != row['sha256']:
+                                                        ~~~^^^^^^^^^^
+KeyError: 'sha256'

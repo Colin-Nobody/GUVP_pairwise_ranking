@@ -1,0 +1,14 @@
+{
+  "cohort_sha256": "8f4cbbddbfe0723b673d10814abb883c97f2d045a92d996f7eb9f3391e453e59",
+  "training_sha256": "da6860af5f8b3a954d1ac4234bac509333f45e433941dec7fafe7be20265b32e",
+  "weights_sha256": "db6ca5a2e5b2d329aa50133a2d0111ead0e8ccfeede2a649cc58986d371e12c5",
+  "checkpoint_sha256": "a21ce689b4b95fec8d6288e5d878bd26db90f88a07979267cde3ccda510d1881",
+  "config_sha256": "87c68db1361fd989090ed879dd4177b7304194d29ba7b3a414658dd6c75e4af3",
+  "inference_code_sha256": "de156f6a4a4c89ed74f67140cf4845b6529248ac02b4a2eec0c9247a584be448",
+  "image_count": 142000,
+  "unseen_city_calibration": "Use training global means for features and target, as in FittedModel.predict",
+  "target": "visual_pollution_score_0_10",
+  "alpha": 0.21544346900318845,
+  "l1_ratio": 0.1,
+  "observed_city_count": 20
+}

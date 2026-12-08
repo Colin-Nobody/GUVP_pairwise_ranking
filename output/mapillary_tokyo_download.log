@@ -1,0 +1,46 @@
+Existing dataset image hashes loaded: 143046
+Tokyo: 17704 candidate sequences; existing valid=0
+Tokyo: 24/1000 verified; 24 attempted overall; free_gib=9.61
+Tokyo: 48/1000 verified; 48 attempted overall; free_gib=9.61
+Tokyo: 72/1000 verified; 72 attempted overall; free_gib=9.61
+Tokyo: 96/1000 verified; 96 attempted overall; free_gib=9.60
+Tokyo: 120/1000 verified; 120 attempted overall; free_gib=9.60
+Tokyo: 144/1000 verified; 144 attempted overall; free_gib=9.60
+Tokyo: 168/1000 verified; 168 attempted overall; free_gib=9.59
+Tokyo: 192/1000 verified; 192 attempted overall; free_gib=9.59
+Tokyo: 216/1000 verified; 216 attempted overall; free_gib=9.59
+Tokyo: 240/1000 verified; 240 attempted overall; free_gib=9.58
+Tokyo: 264/1000 verified; 264 attempted overall; free_gib=9.58
+Tokyo: 288/1000 verified; 288 attempted overall; free_gib=9.58
+Tokyo: 312/1000 verified; 312 attempted overall; free_gib=9.57
+Tokyo: 336/1000 verified; 336 attempted overall; free_gib=9.57
+Tokyo: 360/1000 verified; 360 attempted overall; free_gib=9.57
+Tokyo: 384/1000 verified; 384 attempted overall; free_gib=9.56
+Tokyo: 408/1000 verified; 408 attempted overall; free_gib=9.56
+Tokyo: 432/1000 verified; 432 attempted overall; free_gib=9.56
+Tokyo: 456/1000 verified; 456 attempted overall; free_gib=9.55
+Tokyo: 480/1000 verified; 480 attempted overall; free_gib=9.55
+Tokyo: 504/1000 verified; 504 attempted overall; free_gib=9.54
+Tokyo: 528/1000 verified; 528 attempted overall; free_gib=9.54
+Tokyo: 552/1000 verified; 552 attempted overall; free_gib=9.54
+Tokyo: 576/1000 verified; 576 attempted overall; free_gib=9.53
+Tokyo: 600/1000 verified; 600 attempted overall; free_gib=9.53
+Tokyo: 624/1000 verified; 624 attempted overall; free_gib=9.53
+Tokyo: 648/1000 verified; 648 attempted overall; free_gib=9.52
+Tokyo: 672/1000 verified; 672 attempted overall; free_gib=9.52
+Tokyo: 696/1000 verified; 696 attempted overall; free_gib=9.52
+Tokyo: 720/1000 verified; 720 attempted overall; free_gib=9.51
+Tokyo: 744/1000 verified; 744 attempted overall; free_gib=9.51
+Tokyo: 768/1000 verified; 768 attempted overall; free_gib=9.51
+Tokyo: 792/1000 verified; 792 attempted overall; free_gib=9.50
+Tokyo: 816/1000 verified; 816 attempted overall; free_gib=9.50
+Tokyo: 840/1000 verified; 840 attempted overall; free_gib=9.50
+Tokyo: 864/1000 verified; 864 attempted overall; free_gib=9.49
+Tokyo: 888/1000 verified; 888 attempted overall; free_gib=9.49
+Tokyo: 912/1000 verified; 912 attempted overall; free_gib=9.49
+Tokyo: 936/1000 verified; 936 attempted overall; free_gib=9.48
+Tokyo: 960/1000 verified; 960 attempted overall; free_gib=9.48
+Tokyo: 984/1000 verified; 984 attempted overall; free_gib=9.47
+Tokyo: 1000/1000 verified; 1000 attempted overall; free_gib=9.47
+Tokyo: finished with 1000/1000 verified images
+Download audit: {"Tokyo": [["downloaded", 1000]]}

@@ -1,0 +1,84 @@
+{
+  "image_vs_grid": [
+    {
+      "model": "qwen25",
+      "cities": 135,
+      "mean_occupied_cells": 39.888888888888886,
+      "image_vs_grid_city_score_spearman": 0.9518193346990539,
+      "image_vs_grid_city_score_pearson": 0.9508764352376043,
+      "mean_abs_rank_change": 9.125925925925927,
+      "median_abs_rank_change": 7.0,
+      "max_abs_rank_change": 38,
+      "mean_abs_city_score_change": 0.38095932850860087
+    },
+    {
+      "model": "qwen3",
+      "cities": 135,
+      "mean_occupied_cells": 39.888888888888886,
+      "image_vs_grid_city_score_spearman": 0.9325334113745002,
+      "image_vs_grid_city_score_pearson": 0.9458416427076236,
+      "mean_abs_rank_change": 10.577777777777778,
+      "median_abs_rank_change": 8.0,
+      "max_abs_rank_change": 48,
+      "mean_abs_city_score_change": 0.3863520465214221
+    }
+  ],
+  "bootstrap_rank_interval_width_median": {
+    "qwen25": 25.0,
+    "qwen3": 29.0
+  },
+  "bootstrap_top10_probability_max": {
+    "qwen25": 1.0,
+    "qwen3": 1.0
+  },
+  "seed_sensitivity": [
+    {
+      "model": "qwen25",
+      "seed": 42,
+      "city_rank_spearman_vs_ensemble": 0.9996732026143793,
+      "mean_abs_rank_delta": 0.6370370370370371,
+      "max_abs_rank_delta": 3,
+      "mean_abs_city_score_delta": 0.01383645279966758
+    },
+    {
+      "model": "qwen25",
+      "seed": 137,
+      "city_rank_spearman_vs_ensemble": 0.9997073456248171,
+      "mean_abs_rank_delta": 0.562962962962963,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.02749662736374659
+    },
+    {
+      "model": "qwen25",
+      "seed": 2026,
+      "city_rank_spearman_vs_ensemble": 0.9997171007706565,
+      "mean_abs_rank_delta": 0.6074074074074074,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.03417308089644815
+    },
+    {
+      "model": "qwen3",
+      "seed": 42,
+      "city_rank_spearman_vs_ensemble": 0.9995561408643061,
+      "mean_abs_rank_delta": 0.7703703703703704,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.02032719077416411
+    },
+    {
+      "model": "qwen3",
+      "seed": 137,
+      "city_rank_spearman_vs_ensemble": 0.9994976099892695,
+      "mean_abs_rank_delta": 0.8148148148148148,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.018783284059571644
+    },
+    {
+      "model": "qwen3",
+      "seed": 2026,
+      "city_rank_spearman_vs_ensemble": 0.9995122427080285,
+      "mean_abs_rank_delta": 0.7703703703703704,
+      "max_abs_rank_delta": 4,
+      "mean_abs_city_score_delta": 0.024179359590271354
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "n": 10000,
+  "cities": {
+    "Amsterdam": 500,
+    "Barcelona": 500,
+    "Berlin": 500,
+    "Brussels": 500,
+    "Budapest": 500,
+    "Copenhagen": 500,
+    "Edinburgh": 500,
+    "Helsinki": 500,
+    "Krakow": 500,
+    "Madrid": 500,
+    "Munich": 500,
+    "Oslo": 500,
+    "Paris": 500,
+    "Prague": 500,
+    "Rome": 500,
+    "Stockholm": 500,
+    "Tallinn": 500,
+    "Warsaw": 500,
+    "Zagreb": 500,
+    "Zurich": 500
+  },
+  "label_columns": [
+    "image_id",
+    "dimension",
+    "rank_by_visual_pollution",
+    "wins",
+    "losses",
+    "comparison_count",
+    "win_ratio",
+    "q_score_0_10",
+    "trueskill_mu",
+    "trueskill_sigma",
+    "trueskill_preference_0_1",
+    "visual_pollution_score_0_1",
+    "visual_pollution_score_0_10",
+    "uuid"
+  ],
+  "target_range": [
+    0.0,
+    10.0
+  ],
+  "target_mean": 4.8746797242,
+  "target_std_population": 2.326880553249819,
+  "unmatched": 0,
+  "missing": 0,
+  "duplicate_ids": 0,
+  "original_checkpoint_bytes": 342662192,
+  "disk_free_bytes": {
+    "/home/colin/GUVP_pairwise_ranking": 17787883520,
+    "/media/colin/\u767d": 27704123392
+  },
+  "existing_full_prefix_files": 0,
+  "cache_decision": "Old 10k full cache deleted; build one new edge512 cache on White disk; no existing cache altered."
+}

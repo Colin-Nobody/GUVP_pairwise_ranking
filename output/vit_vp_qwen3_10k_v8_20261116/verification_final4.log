@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 146, in <module>
+    main()
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 77, in main
+    assert sha(p) == row.sha256
+                     ^^^^^^^^^^
+AttributeError: 'Pandas' object has no attribute 'sha256'

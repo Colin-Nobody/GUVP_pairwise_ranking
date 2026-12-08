@@ -1,0 +1,16 @@
+{
+  "city": "Tokyo",
+  "country": "Japan",
+  "images": 1000,
+  "mean_vp": 4.45600271431605,
+  "median_vp": 4.402624289194743,
+  "sd_vp": 1.8604181424954895,
+  "rank_among_cities_with_at_least_1000_images": 61,
+  "city_count_in_reference": 143,
+  "model_json_sha256": "2152504e224c5daebbf52512a376ffc1e4dd534bc79b4b7c490aef42bb897443",
+  "input_sha256_checked": 1000,
+  "elapsed_seconds": 34.18,
+  "peak_cuda_allocated_gib": 1.136,
+  "scope": "Tokyo Station 6km sample, 1 image per sequence, spatial grid sampling; model predictions, not human ratings",
+  "limitations": "Japan not represented in European model training; cross-region comparisons exploratory; 10000 European images in reference are training images."
+}

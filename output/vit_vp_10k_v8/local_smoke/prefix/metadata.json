@@ -1,0 +1,30 @@
+{
+  "model": "DINOv3 ViT-B/16 LVD-1689M",
+  "frozen_blocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "cached_state": "hidden states after block 10 plus RoPE cos/sin for final two trainable blocks",
+  "precision": "stored float16; generated with bfloat16 autocast on CUDA",
+  "image_count": 2,
+  "edges": {
+    "512": {
+      "path": "/home/colin/GUVP_pairwise_ranking/output/vit_vp_10k_v8/local_smoke/prefix/edge512",
+      "images": 2,
+      "bytes": 2770432,
+      "token_range": [
+        773,
+        773
+      ]
+    }
+  },
+  "elapsed_seconds": 0.32
+}

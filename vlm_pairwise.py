@@ -87,6 +87,8 @@ def parse_args() -> argparse.Namespace:
                         help="Evidence-first samples per position (paper default: 3)")
     parser.add_argument("--mec-batch-size", type=int, default=1,
                         help="MEC samples decoded together; 1 preserves the serial baseline")
+    parser.add_argument("--pair-batch-size", type=int, default=1,
+                        help="Different image pairs evaluated together per generation step")
     parser.add_argument("--reuse-prefix-cache", action="store_true",
                         help="Reuse one visual/prompt KV prefix across serial MEC samples")
     parser.add_argument("--temperature", type=float, default=1.0,
@@ -100,12 +102,15 @@ def parse_args() -> argparse.Namespace:
 
 def inference_decode_mode(args: argparse.Namespace) -> str:
     batch_size = getattr(args, "mec_batch_size", 1)
+    pair_batch_size = getattr(args, "pair_batch_size", 1)
     if getattr(args, "reuse_prefix_cache", False):
         mode = f"{DECODE_MODE}_serial_reused_prefix_multinomial"
     elif batch_size == 1:
         mode = DECODE_MODE
     else:
         mode = f"{DECODE_MODE}_mec_batch{batch_size}_independent_multinomial"
+    if pair_batch_size > 1:
+        mode += f"_pair_batch{pair_batch_size}"
     if getattr(args, "score_direction", "higher_is_cleaner") == "lower_is_cleaner":
         mode += "_lower_score_is_cleaner"
     return mode
@@ -331,6 +336,25 @@ def prepare_pair_inputs(
     )
 
 
+def prepare_pair_batch_inputs(processor, pairs, max_pixels: int, prompt: str = PROMPT):
+    """Prepare one multimodal prompt per pair so separate pairs can share a GPU batch."""
+    messages = []
+    for image_a, image_b in pairs:
+        messages.append([{"role": "user", "content": [
+            {"type": "text", "text": "Image A:"},
+            {"type": "image", "image": str(image_a), "max_pixels": max_pixels},
+            {"type": "text", "text": "Image B:"},
+            {"type": "image", "image": str(image_b), "max_pixels": max_pixels},
+            {"type": "text", "text": prompt},
+        ]}])
+    texts = [processor.apply_chat_template(m, tokenize=False, add_generation_prompt=True)
+             for m in messages]
+    image_inputs, video_inputs = process_vision_info(messages)
+    return processor(
+        text=texts, images=image_inputs, videos=video_inputs, padding=True, return_tensors="pt"
+    )
+
+
 def repeat_inputs(inputs, batch_size: int, device: torch.device) -> dict[str, object]:
     """Repeat one complete multimodal prompt, preserving each [A, B] visual block."""
     repeated: dict[str, object] = {}
@@ -349,7 +373,14 @@ def generate_prepared(
     model, processor, inputs, temperature: float, max_new_tokens: int, seeds: list[int],
     independent_sampling: bool,
 ) -> list[str]:
-    batched = repeat_inputs(inputs, len(seeds), model.device)
+    input_batch_size = inputs["input_ids"].shape[0]
+    if input_batch_size == len(seeds):
+        batched = {
+            key: value.to(model.device) if torch.is_tensor(value) else value
+            for key, value in inputs.items()
+        }
+    else:
+        batched = repeat_inputs(inputs, len(seeds), model.device)
     sampling = temperature > 0
     generation_args: dict[str, object] = {"max_new_tokens": max_new_tokens, "do_sample": sampling}
     if sampling:
@@ -526,6 +557,36 @@ def infer_mec(
     return evaluations, responses
 
 
+def infer_mec_pair_batch(
+    model, processor, pairs, args: argparse.Namespace, seed_offsets: list[int],
+    timings: dict[str, float] | None = None,
+) -> tuple[list[list[tuple[float, float]]], list[list[str]]]:
+    """Run each MEC replicate across distinct pairs, keeping k samples per position."""
+    prompt = getattr(args, "prompt", PROMPT)
+    started = time.perf_counter()
+    inputs = prepare_pair_batch_inputs(processor, pairs, args.max_pixels, prompt)
+    if timings is not None:
+        timings["preprocess_seconds"] += time.perf_counter() - started
+    evaluations: list[list[tuple[float, float]]] = [[] for _ in pairs]
+    responses: list[list[str]] = [[] for _ in pairs]
+    for sample_index in range(args.mec_samples):
+        seeds = [args.seed + offset + sample_index for offset in seed_offsets]
+        started = time.perf_counter()
+        batch_responses = generate_prepared(
+            model, processor, inputs, args.temperature, args.max_new_tokens, seeds,
+            independent_sampling=True,
+        )
+        if timings is not None:
+            timings["generate_seconds"] += time.perf_counter() - started
+            timings["generation_batches"] += 1
+        for index, response in enumerate(batch_responses):
+            responses[index].append(response)
+            evaluation = parse_evaluation(response)
+            if evaluation is not None:
+                evaluations[index].append(evaluation)
+    return evaluations, responses
+
+
 def load_audit(path: Path) -> list[dict[str, str]]:
     with path.open(newline="", encoding="utf-8") as handle:
         reader = csv.DictReader(handle)
@@ -602,12 +663,45 @@ def load_model(args: argparse.Namespace):
         attn_implementation="sdpa",
     )
     device_map = getattr(model, "hf_device_map", None)
-    gpu_devices = lambda device: isinstance(device, int) or (
-        isinstance(device, str) and (device == "cuda" or device.startswith("cuda:"))
+
+    def map_value_is_target_gpu(value: object) -> bool:
+        if isinstance(value, int):
+            return value == device_index
+        if isinstance(value, torch.device):
+            device = value
+        elif isinstance(value, str):
+            try:
+                device = torch.device(value)
+            except (RuntimeError, ValueError):
+                return False
+        else:
+            return False
+        return device.type == "cuda" and device.index in (None, device_index)
+
+    if device_map is not None:
+        if not device_map or any(not map_value_is_target_gpu(value) for value in device_map.values()):
+            raise RuntimeError(f"GPU-only model placement check failed: {device_map}")
+
+    expected_device = torch.device("cuda", device_index)
+    misplaced_tensors: list[tuple[str, str]] = []
+    checked_tensors = 0
+    for name, tensor in (*model.named_parameters(), *model.named_buffers()):
+        checked_tensors += 1
+        if tensor.device != expected_device:
+            misplaced_tensors.append((name, str(tensor.device)))
+            if len(misplaced_tensors) >= 10:
+                break
+    if checked_tensors == 0 or misplaced_tensors:
+        raise RuntimeError(
+            "GPU-only tensor placement check failed: "
+            f"expected all parameters/buffers on {expected_device}, "
+            f"checked={checked_tensors}, misplaced={misplaced_tensors}"
+        )
+    map_detail = (
+        f"across {len(device_map)} mapped modules" if device_map is not None
+        else "from parameter and buffer tensors (hf_device_map unavailable)"
     )
-    if not device_map or any(not gpu_devices(device) for device in device_map.values()):
-        raise RuntimeError(f"GPU-only model placement check failed: {device_map}")
-    print(f"GPU-only device placement verified across {len(device_map)} model modules", flush=True)
+    print(f"GPU-only device placement verified on {expected_device} {map_detail}", flush=True)
     processor = AutoProcessor.from_pretrained(args.model, max_pixels=args.max_pixels)
     return model, processor
 
@@ -622,6 +716,11 @@ def validate_args(args: argparse.Namespace) -> None:
     mec_batch_size = getattr(args, "mec_batch_size", 1)
     if mec_batch_size < 1:
         raise ValueError("--mec-batch-size must be positive")
+    pair_batch_size = getattr(args, "pair_batch_size", 1)
+    if pair_batch_size < 1:
+        raise ValueError("--pair-batch-size must be positive")
+    if pair_batch_size > 1 and getattr(args, "reuse_prefix_cache", False):
+        raise ValueError("--reuse-prefix-cache is not supported with --pair-batch-size > 1")
     if mec_batch_size > args.mec_samples:
         raise ValueError("--mec-batch-size cannot exceed --mec-samples")
     if getattr(args, "reuse_prefix_cache", False) and mec_batch_size != 1:
@@ -696,55 +795,78 @@ def main() -> None:
         if not args.resume:
             audit_writer.writeheader()
 
-        for run_index, (comparison_id, image_a, image_b) in enumerate(remaining, 1):
-            pair_index = int(comparison_id.split("-")[-1])
-            seed_offset = pair_index * 10_000
-            evaluations_ab, responses_ab = infer_mec(
-                model, processor, files[image_a], files[image_b], args, seed_offset, timings,
-            )
-            evaluations_ba, responses_ba = infer_mec(
-                model, processor, files[image_b], files[image_a], args, seed_offset + 5_000, timings,
-            )
-            calibrated = calibrate_scores(
-                image_a, image_b, evaluations_ab, evaluations_ba, args.mec_samples,
-                args.score_direction,
-            )
-            row: dict[str, object] = {
-                "comparison_id": comparison_id, "image_a": image_a, "image_b": image_b,
-                **calibrated,
-                "model": args.model, "prompt_version": args.prompt_version,
-                "prompt_sha256": args.prompt_sha256,
-                "label_layout": LABEL_LAYOUT, "max_pixels": args.max_pixels, "quantization": QUANTIZATION,
-                "cpu_offload": str(args.cpu_offload).lower(),
-                "decode_mode": inference_decode_mode(args),
-                "mec_samples": args.mec_samples, "temperature": args.temperature,
-                "max_new_tokens": args.max_new_tokens, "seed": args.seed,
-                "timestamp_utc": datetime.now(timezone.utc).isoformat(),
-                "raw_responses_ab": json.dumps(responses_ab, ensure_ascii=False),
-                "raw_responses_ba": json.dumps(responses_ba, ensure_ascii=False),
-            }
-            audit_writer.writerow(row)
-            audit_handle.flush()
-            if row["status"] == "calibrated":
-                write_vote(vote_writer, row)
-                vote_handle.flush()
-                accepted += 1
-
-            completed_count = len(completed) + run_index
-            if args.progress_every and (
-                completed_count % args.progress_every == 0 or run_index == len(remaining)
-            ):
-                os.fsync(audit_handle.fileno())
-                os.fsync(vote_handle.fileno())
-                inferences = 2 * args.mec_samples * completed_count
-                progress = (
-                    f"Completed {completed_count}/{len(indexed_pairs)} unordered pairs "
-                    f"({inferences} MEC directional samples); calibrated votes={accepted}"
+        for batch_start in range(0, len(remaining), args.pair_batch_size):
+            batch = remaining[batch_start:batch_start + args.pair_batch_size]
+            seed_offsets = [int(item[0].split("-")[-1]) * 10_000 for item in batch]
+            if args.pair_batch_size == 1:
+                _, image_a, image_b = batch[0]
+                evaluations_ab, responses_ab = infer_mec(
+                    model, processor, files[image_a], files[image_b], args,
+                    seed_offsets[0], timings,
                 )
-                print(progress, flush=True)
-                if args.progress_file:
-                    with args.progress_file.open("a", encoding="utf-8") as handle:
-                        handle.write(progress + "\n")
+                evaluations_ba, responses_ba = infer_mec(
+                    model, processor, files[image_b], files[image_a], args,
+                    seed_offsets[0] + 5_000, timings,
+                )
+                batch_evaluations_ab, batch_responses_ab = [evaluations_ab], [responses_ab]
+                batch_evaluations_ba, batch_responses_ba = [evaluations_ba], [responses_ba]
+            else:
+                batch_pairs_ab = [(files[item[1]], files[item[2]]) for item in batch]
+                batch_pairs_ba = [(files[item[2]], files[item[1]]) for item in batch]
+                batch_evaluations_ab, batch_responses_ab = infer_mec_pair_batch(
+                    model, processor, batch_pairs_ab, args, seed_offsets, timings,
+                )
+                batch_evaluations_ba, batch_responses_ba = infer_mec_pair_batch(
+                    model, processor, batch_pairs_ba, args,
+                    [offset + 5_000 for offset in seed_offsets], timings,
+                )
+
+            for batch_index, (comparison_id, image_a, image_b) in enumerate(batch):
+                evaluations_ab = batch_evaluations_ab[batch_index]
+                evaluations_ba = batch_evaluations_ba[batch_index]
+                responses_ab = batch_responses_ab[batch_index]
+                responses_ba = batch_responses_ba[batch_index]
+                calibrated = calibrate_scores(
+                    image_a, image_b, evaluations_ab, evaluations_ba, args.mec_samples,
+                    args.score_direction,
+                )
+                row: dict[str, object] = {
+                    "comparison_id": comparison_id, "image_a": image_a, "image_b": image_b,
+                    **calibrated,
+                    "model": args.model, "prompt_version": args.prompt_version,
+                    "prompt_sha256": args.prompt_sha256,
+                    "label_layout": LABEL_LAYOUT, "max_pixels": args.max_pixels, "quantization": QUANTIZATION,
+                    "cpu_offload": str(args.cpu_offload).lower(),
+                    "decode_mode": inference_decode_mode(args),
+                    "mec_samples": args.mec_samples, "temperature": args.temperature,
+                    "max_new_tokens": args.max_new_tokens, "seed": args.seed,
+                    "timestamp_utc": datetime.now(timezone.utc).isoformat(),
+                    "raw_responses_ab": json.dumps(responses_ab, ensure_ascii=False),
+                    "raw_responses_ba": json.dumps(responses_ba, ensure_ascii=False),
+                }
+                audit_writer.writerow(row)
+                audit_handle.flush()
+                if row["status"] == "calibrated":
+                    write_vote(vote_writer, row)
+                    vote_handle.flush()
+                    accepted += 1
+
+                run_index = batch_start + batch_index + 1
+                completed_count = len(completed) + run_index
+                if args.progress_every and (
+                    completed_count % args.progress_every == 0 or run_index == len(remaining)
+                ):
+                    os.fsync(audit_handle.fileno())
+                    os.fsync(vote_handle.fileno())
+                    inferences = 2 * args.mec_samples * completed_count
+                    progress = (
+                        f"Completed {completed_count}/{len(indexed_pairs)} unordered pairs "
+                        f"({inferences} MEC directional samples); calibrated votes={accepted}"
+                    )
+                    print(progress, flush=True)
+                    if args.progress_file:
+                        with args.progress_file.open("a", encoding="utf-8") as handle:
+                            handle.write(progress + "\n")
 
     final_rows = load_audit(args.audit_output)
     accepted = rebuild_votes(final_rows, args.output)
@@ -764,6 +886,7 @@ def main() -> None:
             "decode_mode": inference_decode_mode(args),
             "mec_samples": args.mec_samples,
             "mec_batch_size": args.mec_batch_size,
+            "pair_batch_size": args.pair_batch_size,
             "score_direction": args.score_direction,
             "completed_pairs": len(final_rows),
             "model_load_seconds": timings["model_load_seconds"],

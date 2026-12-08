@@ -1,0 +1,23 @@
+# Defaults to the project's existing 20-city cohort. Belgrade is absent from
+# the 135-city manifest and is replaced by Zagreb. Names must match the
+# spelling and capitalization in images_manifest_expanded_1000.csv.
+Amsterdam
+Barcelona
+Zagreb
+Berlin
+Brussels
+Budapest
+Copenhagen
+Edinburgh
+Helsinki
+Krakow
+Madrid
+Munich
+Oslo
+Paris
+Prague
+Rome
+Stockholm
+Tallinn
+Warsaw
+Zurich

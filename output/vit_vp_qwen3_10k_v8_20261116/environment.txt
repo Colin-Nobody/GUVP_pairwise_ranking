@@ -1,0 +1,33 @@
+2026-11-16T19:16:46+08:00
+Linux colin-System-Product-Name 6.17.0-35-generic #35~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue May 26 19:30:42 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+Mon Nov 16 19:16:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.03             Driver Version: 580.159.03     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5060        Off |   00000000:01:00.0  On |                  N/A |
+|  0%   54C    P0             23W /  145W |     838MiB /   8151MiB |      2%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A           18604      G   /usr/lib/xorg/Xorg                      296MiB |
+|    0   N/A  N/A           18875      G   /usr/bin/gnome-shell                    141MiB |
+|    0   N/A  N/A           20064      G   .../8995/usr/lib/firefox/firefox        143MiB |
+|    0   N/A  N/A           20413      G   ...rack-uuid=3190708988185955192        109MiB |
+|    0   N/A  N/A           23086      G   /usr/share/code/code                     34MiB |
+|    0   N/A  N/A           49036      G   ...708989122997041 --log-level=2          3MiB |
+|    0   N/A  N/A           51565      G   /usr/bin/nautilus                        10MiB |
++-----------------------------------------------------------------------------------------+
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  129G  106G   17G  87% /
+/dev/sda1       150G  124G   26G  83% /media/colin/白
+TARGET          SOURCE    FSTYPE OPTIONS
+/media/colin/白 /dev/sda1 ntfs3  rw,nosuid,nodev,relatime,uid=1000,gid=1000,iocharset=utf8

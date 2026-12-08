@@ -1,0 +1,153 @@
+{
+  "cities": 135,
+  "images": 135000,
+  "images_per_city": 1000,
+  "city_mean_method": "arithmetic mean of same 1,000 image-level predictions per city (equal image weights); rank 1 is highest VP",
+  "city_mean_correlation": {
+    "spearman": 0.9511950053653304,
+    "pearson": 0.9517244033618735
+  },
+  "difference_qwen3_minus_qwen25": {
+    "mean": 0.17191833072297374,
+    "median": 0.14674877055486046,
+    "mae_across_city_means": 0.2528810461038425,
+    "minimum": -0.5375762399037676,
+    "maximum": 0.8464915997982025
+  },
+  "rank_change": {
+    "mean_absolute_places": 9.022222222222222,
+    "median_absolute_places": 7.0,
+    "maximum_absolute_places": 37,
+    "same_rank_cities": 4
+  },
+  "top_qwen3": [
+    {
+      "city": "Athens",
+      "country": "Greece",
+      "qwen3_city_mean_vp": 7.039405138333638,
+      "qwen3_rank_high_vp_first": 1
+    },
+    {
+      "city": "Naples",
+      "country": "Italy",
+      "qwen3_city_mean_vp": 6.940440041065216,
+      "qwen3_rank_high_vp_first": 2
+    },
+    {
+      "city": "Sofia",
+      "country": "Bulgaria",
+      "qwen3_city_mean_vp": 6.651784735600154,
+      "qwen3_rank_high_vp_first": 3
+    },
+    {
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "qwen3_city_mean_vp": 6.370894068479538,
+      "qwen3_rank_high_vp_first": 4
+    },
+    {
+      "city": "Thessaloniki",
+      "country": "Greece",
+      "qwen3_city_mean_vp": 6.316864727020263,
+      "qwen3_rank_high_vp_first": 5
+    },
+    {
+      "city": "Bari",
+      "country": "Italy",
+      "qwen3_city_mean_vp": 6.305459357976914,
+      "qwen3_rank_high_vp_first": 6
+    },
+    {
+      "city": "Bucharest",
+      "country": "Romania",
+      "qwen3_city_mean_vp": 6.285964319467545,
+      "qwen3_rank_high_vp_first": 7
+    },
+    {
+      "city": "Porto",
+      "country": "Portugal",
+      "qwen3_city_mean_vp": 5.956323775053025,
+      "qwen3_rank_high_vp_first": 8
+    },
+    {
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "qwen3_city_mean_vp": 5.855727223952611,
+      "qwen3_rank_high_vp_first": 9
+    },
+    {
+      "city": "Genoa",
+      "country": "Italy",
+      "qwen3_city_mean_vp": 5.588840333620707,
+      "qwen3_rank_high_vp_first": 10
+    }
+  ],
+  "bottom_qwen3": [
+    {
+      "city": "Goes",
+      "country": "Netherlands",
+      "qwen3_city_mean_vp": 2.402684971809387,
+      "qwen3_rank_high_vp_first": 135
+    },
+    {
+      "city": "Jelgava",
+      "country": "Latvia",
+      "qwen3_city_mean_vp": 2.511823924382528,
+      "qwen3_rank_high_vp_first": 134
+    },
+    {
+      "city": "Paide",
+      "country": "Estonia",
+      "qwen3_city_mean_vp": 2.5748747577667235,
+      "qwen3_rank_high_vp_first": 133
+    },
+    {
+      "city": "Assen",
+      "country": "Netherlands",
+      "qwen3_city_mean_vp": 2.6745826161702477,
+      "qwen3_rank_high_vp_first": 132
+    },
+    {
+      "city": "Gaevle",
+      "country": "Sweden",
+      "qwen3_city_mean_vp": 2.8377343998750053,
+      "qwen3_rank_high_vp_first": 131
+    },
+    {
+      "city": "Utena",
+      "country": "Lithuania",
+      "qwen3_city_mean_vp": 2.9610059238274893,
+      "qwen3_rank_high_vp_first": 130
+    },
+    {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "qwen3_city_mean_vp": 3.0401415932178497,
+      "qwen3_rank_high_vp_first": 129
+    },
+    {
+      "city": "Alytus",
+      "country": "Lithuania",
+      "qwen3_city_mean_vp": 3.0557152021725975,
+      "qwen3_rank_high_vp_first": 128
+    },
+    {
+      "city": "Alkmaar",
+      "country": "Netherlands",
+      "qwen3_city_mean_vp": 3.0678652654488885,
+      "qwen3_rank_high_vp_first": 127
+    },
+    {
+      "city": "Marijampole",
+      "country": "Lithuania",
+      "qwen3_city_mean_vp": 3.0715601411660516,
+      "qwen3_rank_high_vp_first": 126
+    }
+  ],
+  "image_prediction_sha256": {
+    "qwen25": "b5a6be07a0fc854243680c888b7c545c4b67e66a2c895fded2064325cfa773e0",
+    "qwen3": "ad33c6ee96826b5a1c7972ba4e79c4eebcd81d2d0550efbb9fe4cf59a170a8d8"
+  },
+  "same_image_content_sha256": true,
+  "interpretation": "Descriptive model prediction comparison, not human truth validation; 10,000 teacher training images are included and in-sample for both. Teacher-derived score scales are independently produced by each comparison graph."
+}

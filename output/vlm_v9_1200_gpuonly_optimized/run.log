@@ -1,0 +1,272 @@
+GPU: NVIDIA GeForce RTX 5060 (compute capability 12.0); model compute dtype: bfloat16
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 2/729 [00:00<00:57, 12.68it/s]Loading weights:   2%|▏         | 18/729 [00:00<00:08, 82.49it/s]Loading weights:   7%|▋         | 52/729 [00:00<00:03, 184.68it/s]Loading weights:  11%|█         | 78/729 [00:00<00:03, 206.73it/s]Loading weights:  15%|█▌        | 112/729 [00:00<00:02, 250.32it/s]Loading weights:  19%|█▉        | 139/729 [00:00<00:02, 249.88it/s]Loading weights:  24%|██▎       | 172/729 [00:00<00:02, 273.30it/s]Loading weights:  27%|██▋       | 200/729 [00:00<00:01, 269.96it/s]Loading weights:  32%|███▏      | 232/729 [00:00<00:01, 283.12it/s]Loading weights:  36%|███▌      | 261/729 [00:01<00:01, 279.16it/s]Loading weights:  40%|████      | 292/729 [00:01<00:01, 284.94it/s]Loading weights:  44%|████▍     | 321/729 [00:01<00:01, 279.55it/s]Loading weights:  65%|██████▌   | 475/729 [00:01<00:00, 645.35it/s]Loading weights: 100%|█████████▉| 726/729 [00:01<00:00, 1184.18it/s]Loading weights: 100%|██████████| 729/729 [00:01<00:00, 481.52it/s] 
+Completed 30/7800 unordered pairs (180 MEC directional samples); calibrated votes=27
+Completed 60/7800 unordered pairs (360 MEC directional samples); calibrated votes=51
+Completed 90/7800 unordered pairs (540 MEC directional samples); calibrated votes=74
+Completed 120/7800 unordered pairs (720 MEC directional samples); calibrated votes=102
+Completed 150/7800 unordered pairs (900 MEC directional samples); calibrated votes=130
+Completed 180/7800 unordered pairs (1080 MEC directional samples); calibrated votes=152
+Completed 210/7800 unordered pairs (1260 MEC directional samples); calibrated votes=177
+Completed 240/7800 unordered pairs (1440 MEC directional samples); calibrated votes=203
+Completed 270/7800 unordered pairs (1620 MEC directional samples); calibrated votes=227
+Completed 300/7800 unordered pairs (1800 MEC directional samples); calibrated votes=252
+Completed 330/7800 unordered pairs (1980 MEC directional samples); calibrated votes=280
+GPU: NVIDIA GeForce RTX 5060 (compute capability 12.0); model compute dtype: bfloat16
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 2/729 [00:00<00:57, 12.69it/s]Loading weights:   2%|▏         | 18/729 [00:00<00:08, 82.51it/s]Loading weights:   7%|▋         | 52/729 [00:00<00:03, 184.99it/s]Loading weights:  11%|█         | 78/729 [00:00<00:03, 206.36it/s]Loading weights:  15%|█▌        | 112/729 [00:00<00:02, 249.29it/s]Loading weights:  19%|█▉        | 139/729 [00:00<00:02, 250.15it/s]Loading weights:  24%|██▎       | 172/729 [00:00<00:02, 273.99it/s]Loading weights:  27%|██▋       | 200/729 [00:00<00:01, 269.75it/s]Loading weights:  32%|███▏      | 232/729 [00:00<00:01, 283.54it/s]Loading weights:  36%|███▌      | 261/729 [00:01<00:01, 279.20it/s]Loading weights:  40%|████      | 292/729 [00:01<00:01, 285.88it/s]Loading weights:  44%|████▍     | 321/729 [00:01<00:01, 280.27it/s]Loading weights:  65%|██████▌   | 475/729 [00:01<00:00, 646.41it/s]Loading weights: 100%|█████████▉| 726/729 [00:01<00:00, 1187.21it/s]Loading weights: 100%|██████████| 729/729 [00:01<00:00, 482.08it/s] 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Completed 360/7800 unordered pairs (2160 MEC directional samples); calibrated votes=305
+Completed 390/7800 unordered pairs (2340 MEC directional samples); calibrated votes=331
+Completed 420/7800 unordered pairs (2520 MEC directional samples); calibrated votes=354
+Completed 450/7800 unordered pairs (2700 MEC directional samples); calibrated votes=382
+Completed 480/7800 unordered pairs (2880 MEC directional samples); calibrated votes=408
+Completed 510/7800 unordered pairs (3060 MEC directional samples); calibrated votes=432
+Completed 540/7800 unordered pairs (3240 MEC directional samples); calibrated votes=456
+Completed 570/7800 unordered pairs (3420 MEC directional samples); calibrated votes=480
+Completed 600/7800 unordered pairs (3600 MEC directional samples); calibrated votes=508
+Completed 630/7800 unordered pairs (3780 MEC directional samples); calibrated votes=534
+Completed 660/7800 unordered pairs (3960 MEC directional samples); calibrated votes=562
+Completed 690/7800 unordered pairs (4140 MEC directional samples); calibrated votes=591
+Completed 720/7800 unordered pairs (4320 MEC directional samples); calibrated votes=620
+Completed 750/7800 unordered pairs (4500 MEC directional samples); calibrated votes=646
+Completed 780/7800 unordered pairs (4680 MEC directional samples); calibrated votes=672
+Completed 810/7800 unordered pairs (4860 MEC directional samples); calibrated votes=698
+Completed 840/7800 unordered pairs (5040 MEC directional samples); calibrated votes=723
+Completed 870/7800 unordered pairs (5220 MEC directional samples); calibrated votes=750
+Completed 900/7800 unordered pairs (5400 MEC directional samples); calibrated votes=778
+Completed 930/7800 unordered pairs (5580 MEC directional samples); calibrated votes=805
+Completed 960/7800 unordered pairs (5760 MEC directional samples); calibrated votes=829
+Completed 990/7800 unordered pairs (5940 MEC directional samples); calibrated votes=856
+Completed 1020/7800 unordered pairs (6120 MEC directional samples); calibrated votes=876
+Completed 1050/7800 unordered pairs (6300 MEC directional samples); calibrated votes=902
+Completed 1080/7800 unordered pairs (6480 MEC directional samples); calibrated votes=927
+Completed 1110/7800 unordered pairs (6660 MEC directional samples); calibrated votes=952
+Completed 1140/7800 unordered pairs (6840 MEC directional samples); calibrated votes=977
+Completed 1170/7800 unordered pairs (7020 MEC directional samples); calibrated votes=1004
+Completed 1200/7800 unordered pairs (7200 MEC directional samples); calibrated votes=1028
+Completed 1230/7800 unordered pairs (7380 MEC directional samples); calibrated votes=1052
+Completed 1260/7800 unordered pairs (7560 MEC directional samples); calibrated votes=1078
+Completed 1290/7800 unordered pairs (7740 MEC directional samples); calibrated votes=1106
+Completed 1320/7800 unordered pairs (7920 MEC directional samples); calibrated votes=1131
+Completed 1350/7800 unordered pairs (8100 MEC directional samples); calibrated votes=1158
+Completed 1380/7800 unordered pairs (8280 MEC directional samples); calibrated votes=1185
+Completed 1410/7800 unordered pairs (8460 MEC directional samples); calibrated votes=1210
+Completed 1440/7800 unordered pairs (8640 MEC directional samples); calibrated votes=1232
+Completed 1470/7800 unordered pairs (8820 MEC directional samples); calibrated votes=1258
+Completed 1500/7800 unordered pairs (9000 MEC directional samples); calibrated votes=1286
+Completed 1530/7800 unordered pairs (9180 MEC directional samples); calibrated votes=1312
+Completed 1560/7800 unordered pairs (9360 MEC directional samples); calibrated votes=1337
+Completed 1590/7800 unordered pairs (9540 MEC directional samples); calibrated votes=1362
+Completed 1620/7800 unordered pairs (9720 MEC directional samples); calibrated votes=1389
+Completed 1650/7800 unordered pairs (9900 MEC directional samples); calibrated votes=1415
+Completed 1680/7800 unordered pairs (10080 MEC directional samples); calibrated votes=1441
+Completed 1710/7800 unordered pairs (10260 MEC directional samples); calibrated votes=1468
+Completed 1740/7800 unordered pairs (10440 MEC directional samples); calibrated votes=1492
+Completed 1770/7800 unordered pairs (10620 MEC directional samples); calibrated votes=1519
+Completed 1800/7800 unordered pairs (10800 MEC directional samples); calibrated votes=1546
+Completed 1830/7800 unordered pairs (10980 MEC directional samples); calibrated votes=1570
+Completed 1860/7800 unordered pairs (11160 MEC directional samples); calibrated votes=1599
+Completed 1890/7800 unordered pairs (11340 MEC directional samples); calibrated votes=1626
+Completed 1920/7800 unordered pairs (11520 MEC directional samples); calibrated votes=1648
+Completed 1950/7800 unordered pairs (11700 MEC directional samples); calibrated votes=1676
+Completed 1980/7800 unordered pairs (11880 MEC directional samples); calibrated votes=1703
+Completed 2010/7800 unordered pairs (12060 MEC directional samples); calibrated votes=1725
+Completed 2040/7800 unordered pairs (12240 MEC directional samples); calibrated votes=1748
+Completed 2070/7800 unordered pairs (12420 MEC directional samples); calibrated votes=1773
+Completed 2100/7800 unordered pairs (12600 MEC directional samples); calibrated votes=1797
+Completed 2130/7800 unordered pairs (12780 MEC directional samples); calibrated votes=1826
+Completed 2160/7800 unordered pairs (12960 MEC directional samples); calibrated votes=1853
+Completed 2190/7800 unordered pairs (13140 MEC directional samples); calibrated votes=1880
+Completed 2220/7800 unordered pairs (13320 MEC directional samples); calibrated votes=1904
+Completed 2250/7800 unordered pairs (13500 MEC directional samples); calibrated votes=1930
+Completed 2280/7800 unordered pairs (13680 MEC directional samples); calibrated votes=1958
+Completed 2310/7800 unordered pairs (13860 MEC directional samples); calibrated votes=1983
+Completed 2340/7800 unordered pairs (14040 MEC directional samples); calibrated votes=2007
+Completed 2370/7800 unordered pairs (14220 MEC directional samples); calibrated votes=2032
+Completed 2400/7800 unordered pairs (14400 MEC directional samples); calibrated votes=2056
+Completed 2430/7800 unordered pairs (14580 MEC directional samples); calibrated votes=2082
+Completed 2460/7800 unordered pairs (14760 MEC directional samples); calibrated votes=2108
+Completed 2490/7800 unordered pairs (14940 MEC directional samples); calibrated votes=2134
+Completed 2520/7800 unordered pairs (15120 MEC directional samples); calibrated votes=2161
+Completed 2550/7800 unordered pairs (15300 MEC directional samples); calibrated votes=2188
+Completed 2580/7800 unordered pairs (15480 MEC directional samples); calibrated votes=2213
+Completed 2610/7800 unordered pairs (15660 MEC directional samples); calibrated votes=2238
+Completed 2640/7800 unordered pairs (15840 MEC directional samples); calibrated votes=2264
+Completed 2670/7800 unordered pairs (16020 MEC directional samples); calibrated votes=2290
+Completed 2700/7800 unordered pairs (16200 MEC directional samples); calibrated votes=2316
+Completed 2730/7800 unordered pairs (16380 MEC directional samples); calibrated votes=2342
+Completed 2760/7800 unordered pairs (16560 MEC directional samples); calibrated votes=2367
+Completed 2790/7800 unordered pairs (16740 MEC directional samples); calibrated votes=2390
+Completed 2820/7800 unordered pairs (16920 MEC directional samples); calibrated votes=2418
+Completed 2850/7800 unordered pairs (17100 MEC directional samples); calibrated votes=2447
+Completed 2880/7800 unordered pairs (17280 MEC directional samples); calibrated votes=2469
+Completed 2910/7800 unordered pairs (17460 MEC directional samples); calibrated votes=2493
+Completed 2940/7800 unordered pairs (17640 MEC directional samples); calibrated votes=2520
+Completed 2970/7800 unordered pairs (17820 MEC directional samples); calibrated votes=2547
+Completed 3000/7800 unordered pairs (18000 MEC directional samples); calibrated votes=2572
+Completed 3030/7800 unordered pairs (18180 MEC directional samples); calibrated votes=2597
+Completed 3060/7800 unordered pairs (18360 MEC directional samples); calibrated votes=2625
+Completed 3090/7800 unordered pairs (18540 MEC directional samples); calibrated votes=2648
+Completed 3120/7800 unordered pairs (18720 MEC directional samples); calibrated votes=2676
+Completed 3150/7800 unordered pairs (18900 MEC directional samples); calibrated votes=2703
+Completed 3180/7800 unordered pairs (19080 MEC directional samples); calibrated votes=2730
+Completed 3210/7800 unordered pairs (19260 MEC directional samples); calibrated votes=2757
+Completed 3240/7800 unordered pairs (19440 MEC directional samples); calibrated votes=2784
+Completed 3270/7800 unordered pairs (19620 MEC directional samples); calibrated votes=2810
+Completed 3300/7800 unordered pairs (19800 MEC directional samples); calibrated votes=2836
+Completed 3330/7800 unordered pairs (19980 MEC directional samples); calibrated votes=2863
+Completed 3360/7800 unordered pairs (20160 MEC directional samples); calibrated votes=2889
+Completed 3390/7800 unordered pairs (20340 MEC directional samples); calibrated votes=2917
+Completed 3420/7800 unordered pairs (20520 MEC directional samples); calibrated votes=2939
+Completed 3450/7800 unordered pairs (20700 MEC directional samples); calibrated votes=2966
+Completed 3480/7800 unordered pairs (20880 MEC directional samples); calibrated votes=2988
+Completed 3510/7800 unordered pairs (21060 MEC directional samples); calibrated votes=3014
+Completed 3540/7800 unordered pairs (21240 MEC directional samples); calibrated votes=3036
+Completed 3570/7800 unordered pairs (21420 MEC directional samples); calibrated votes=3061
+Completed 3600/7800 unordered pairs (21600 MEC directional samples); calibrated votes=3086
+Completed 3630/7800 unordered pairs (21780 MEC directional samples); calibrated votes=3113
+Completed 3660/7800 unordered pairs (21960 MEC directional samples); calibrated votes=3139
+Completed 3690/7800 unordered pairs (22140 MEC directional samples); calibrated votes=3159
+Completed 3720/7800 unordered pairs (22320 MEC directional samples); calibrated votes=3185
+Completed 3750/7800 unordered pairs (22500 MEC directional samples); calibrated votes=3212
+Completed 3780/7800 unordered pairs (22680 MEC directional samples); calibrated votes=3239
+Completed 3810/7800 unordered pairs (22860 MEC directional samples); calibrated votes=3262
+Completed 3840/7800 unordered pairs (23040 MEC directional samples); calibrated votes=3289
+Completed 3870/7800 unordered pairs (23220 MEC directional samples); calibrated votes=3314
+Completed 3900/7800 unordered pairs (23400 MEC directional samples); calibrated votes=3338
+Completed 3930/7800 unordered pairs (23580 MEC directional samples); calibrated votes=3360
+Completed 3960/7800 unordered pairs (23760 MEC directional samples); calibrated votes=3386
+Completed 3990/7800 unordered pairs (23940 MEC directional samples); calibrated votes=3412
+Completed 4020/7800 unordered pairs (24120 MEC directional samples); calibrated votes=3436
+Completed 4050/7800 unordered pairs (24300 MEC directional samples); calibrated votes=3461
+Completed 4080/7800 unordered pairs (24480 MEC directional samples); calibrated votes=3486
+Completed 4110/7800 unordered pairs (24660 MEC directional samples); calibrated votes=3512
+Completed 4140/7800 unordered pairs (24840 MEC directional samples); calibrated votes=3537
+Completed 4170/7800 unordered pairs (25020 MEC directional samples); calibrated votes=3563
+Completed 4200/7800 unordered pairs (25200 MEC directional samples); calibrated votes=3590
+Completed 4230/7800 unordered pairs (25380 MEC directional samples); calibrated votes=3615
+Completed 4260/7800 unordered pairs (25560 MEC directional samples); calibrated votes=3640
+Completed 4290/7800 unordered pairs (25740 MEC directional samples); calibrated votes=3663
+Completed 4320/7800 unordered pairs (25920 MEC directional samples); calibrated votes=3689
+Completed 4350/7800 unordered pairs (26100 MEC directional samples); calibrated votes=3715
+Completed 4380/7800 unordered pairs (26280 MEC directional samples); calibrated votes=3737
+Completed 4410/7800 unordered pairs (26460 MEC directional samples); calibrated votes=3764
+Completed 4440/7800 unordered pairs (26640 MEC directional samples); calibrated votes=3790
+Completed 4470/7800 unordered pairs (26820 MEC directional samples); calibrated votes=3815
+Completed 4500/7800 unordered pairs (27000 MEC directional samples); calibrated votes=3843
+Completed 4530/7800 unordered pairs (27180 MEC directional samples); calibrated votes=3868
+Completed 4560/7800 unordered pairs (27360 MEC directional samples); calibrated votes=3892
+Completed 4590/7800 unordered pairs (27540 MEC directional samples); calibrated votes=3918
+Completed 4620/7800 unordered pairs (27720 MEC directional samples); calibrated votes=3946
+Completed 4650/7800 unordered pairs (27900 MEC directional samples); calibrated votes=3968
+Completed 4680/7800 unordered pairs (28080 MEC directional samples); calibrated votes=3994
+Completed 4710/7800 unordered pairs (28260 MEC directional samples); calibrated votes=4022
+Completed 4740/7800 unordered pairs (28440 MEC directional samples); calibrated votes=4049
+Completed 4770/7800 unordered pairs (28620 MEC directional samples); calibrated votes=4075
+Completed 4800/7800 unordered pairs (28800 MEC directional samples); calibrated votes=4099
+Completed 4830/7800 unordered pairs (28980 MEC directional samples); calibrated votes=4123
+Completed 4860/7800 unordered pairs (29160 MEC directional samples); calibrated votes=4149
+Completed 4890/7800 unordered pairs (29340 MEC directional samples); calibrated votes=4176
+Completed 4920/7800 unordered pairs (29520 MEC directional samples); calibrated votes=4201
+Completed 4950/7800 unordered pairs (29700 MEC directional samples); calibrated votes=4228
+Completed 4980/7800 unordered pairs (29880 MEC directional samples); calibrated votes=4253
+Completed 5010/7800 unordered pairs (30060 MEC directional samples); calibrated votes=4280
+Completed 5040/7800 unordered pairs (30240 MEC directional samples); calibrated votes=4306
+Completed 5070/7800 unordered pairs (30420 MEC directional samples); calibrated votes=4332
+Completed 5100/7800 unordered pairs (30600 MEC directional samples); calibrated votes=4357
+Completed 5130/7800 unordered pairs (30780 MEC directional samples); calibrated votes=4382
+Completed 5160/7800 unordered pairs (30960 MEC directional samples); calibrated votes=4405
+Completed 5190/7800 unordered pairs (31140 MEC directional samples); calibrated votes=4430
+Completed 5220/7800 unordered pairs (31320 MEC directional samples); calibrated votes=4457
+Completed 5250/7800 unordered pairs (31500 MEC directional samples); calibrated votes=4484
+Completed 5280/7800 unordered pairs (31680 MEC directional samples); calibrated votes=4511
+Completed 5310/7800 unordered pairs (31860 MEC directional samples); calibrated votes=4535
+Completed 5340/7800 unordered pairs (32040 MEC directional samples); calibrated votes=4559
+Completed 5370/7800 unordered pairs (32220 MEC directional samples); calibrated votes=4584
+Completed 5400/7800 unordered pairs (32400 MEC directional samples); calibrated votes=4610
+Completed 5430/7800 unordered pairs (32580 MEC directional samples); calibrated votes=4635
+Completed 5460/7800 unordered pairs (32760 MEC directional samples); calibrated votes=4659
+Completed 5490/7800 unordered pairs (32940 MEC directional samples); calibrated votes=4684
+Completed 5520/7800 unordered pairs (33120 MEC directional samples); calibrated votes=4709
+Completed 5550/7800 unordered pairs (33300 MEC directional samples); calibrated votes=4733
+Completed 5580/7800 unordered pairs (33480 MEC directional samples); calibrated votes=4756
+Completed 5610/7800 unordered pairs (33660 MEC directional samples); calibrated votes=4782
+Completed 5640/7800 unordered pairs (33840 MEC directional samples); calibrated votes=4807
+Completed 5670/7800 unordered pairs (34020 MEC directional samples); calibrated votes=4834
+Completed 5700/7800 unordered pairs (34200 MEC directional samples); calibrated votes=4856
+Completed 5730/7800 unordered pairs (34380 MEC directional samples); calibrated votes=4885
+Completed 5760/7800 unordered pairs (34560 MEC directional samples); calibrated votes=4912
+Completed 5790/7800 unordered pairs (34740 MEC directional samples); calibrated votes=4941
+Completed 5820/7800 unordered pairs (34920 MEC directional samples); calibrated votes=4964
+Completed 5850/7800 unordered pairs (35100 MEC directional samples); calibrated votes=4988
+Completed 5880/7800 unordered pairs (35280 MEC directional samples); calibrated votes=5018
+Completed 5910/7800 unordered pairs (35460 MEC directional samples); calibrated votes=5043
+Completed 5940/7800 unordered pairs (35640 MEC directional samples); calibrated votes=5071
+Completed 5970/7800 unordered pairs (35820 MEC directional samples); calibrated votes=5095
+Completed 6000/7800 unordered pairs (36000 MEC directional samples); calibrated votes=5120
+Completed 6030/7800 unordered pairs (36180 MEC directional samples); calibrated votes=5148
+Completed 6060/7800 unordered pairs (36360 MEC directional samples); calibrated votes=5171
+Completed 6090/7800 unordered pairs (36540 MEC directional samples); calibrated votes=5198
+Completed 6120/7800 unordered pairs (36720 MEC directional samples); calibrated votes=5222
+Completed 6150/7800 unordered pairs (36900 MEC directional samples); calibrated votes=5249
+Completed 6180/7800 unordered pairs (37080 MEC directional samples); calibrated votes=5274
+Completed 6210/7800 unordered pairs (37260 MEC directional samples); calibrated votes=5302
+Completed 6240/7800 unordered pairs (37440 MEC directional samples); calibrated votes=5327
+Completed 6270/7800 unordered pairs (37620 MEC directional samples); calibrated votes=5351
+Completed 6300/7800 unordered pairs (37800 MEC directional samples); calibrated votes=5373
+Completed 6330/7800 unordered pairs (37980 MEC directional samples); calibrated votes=5400
+Completed 6360/7800 unordered pairs (38160 MEC directional samples); calibrated votes=5424
+Completed 6390/7800 unordered pairs (38340 MEC directional samples); calibrated votes=5452
+Completed 6420/7800 unordered pairs (38520 MEC directional samples); calibrated votes=5479
+Completed 6450/7800 unordered pairs (38700 MEC directional samples); calibrated votes=5502
+Completed 6480/7800 unordered pairs (38880 MEC directional samples); calibrated votes=5530
+Completed 6510/7800 unordered pairs (39060 MEC directional samples); calibrated votes=5556
+Completed 6540/7800 unordered pairs (39240 MEC directional samples); calibrated votes=5581
+Completed 6570/7800 unordered pairs (39420 MEC directional samples); calibrated votes=5605
+Completed 6600/7800 unordered pairs (39600 MEC directional samples); calibrated votes=5632
+Completed 6630/7800 unordered pairs (39780 MEC directional samples); calibrated votes=5657
+Completed 6660/7800 unordered pairs (39960 MEC directional samples); calibrated votes=5681
+Completed 6690/7800 unordered pairs (40140 MEC directional samples); calibrated votes=5703
+Completed 6720/7800 unordered pairs (40320 MEC directional samples); calibrated votes=5729
+Completed 6750/7800 unordered pairs (40500 MEC directional samples); calibrated votes=5754
+Completed 6780/7800 unordered pairs (40680 MEC directional samples); calibrated votes=5777
+Completed 6810/7800 unordered pairs (40860 MEC directional samples); calibrated votes=5804
+Completed 6840/7800 unordered pairs (41040 MEC directional samples); calibrated votes=5829
+Completed 6870/7800 unordered pairs (41220 MEC directional samples); calibrated votes=5853
+Completed 6900/7800 unordered pairs (41400 MEC directional samples); calibrated votes=5872
+Completed 6930/7800 unordered pairs (41580 MEC directional samples); calibrated votes=5898
+Completed 6960/7800 unordered pairs (41760 MEC directional samples); calibrated votes=5921
+Completed 6990/7800 unordered pairs (41940 MEC directional samples); calibrated votes=5945
+Completed 7020/7800 unordered pairs (42120 MEC directional samples); calibrated votes=5974
+Completed 7050/7800 unordered pairs (42300 MEC directional samples); calibrated votes=5997
+Completed 7080/7800 unordered pairs (42480 MEC directional samples); calibrated votes=6023
+Completed 7110/7800 unordered pairs (42660 MEC directional samples); calibrated votes=6045
+Completed 7140/7800 unordered pairs (42840 MEC directional samples); calibrated votes=6067
+Completed 7170/7800 unordered pairs (43020 MEC directional samples); calibrated votes=6094
+Completed 7200/7800 unordered pairs (43200 MEC directional samples); calibrated votes=6123
+Completed 7230/7800 unordered pairs (43380 MEC directional samples); calibrated votes=6148
+Completed 7260/7800 unordered pairs (43560 MEC directional samples); calibrated votes=6176
+Completed 7290/7800 unordered pairs (43740 MEC directional samples); calibrated votes=6200
+Completed 7320/7800 unordered pairs (43920 MEC directional samples); calibrated votes=6226
+Completed 7350/7800 unordered pairs (44100 MEC directional samples); calibrated votes=6253
+Completed 7380/7800 unordered pairs (44280 MEC directional samples); calibrated votes=6280
+Completed 7410/7800 unordered pairs (44460 MEC directional samples); calibrated votes=6301
+Completed 7440/7800 unordered pairs (44640 MEC directional samples); calibrated votes=6324
+Completed 7470/7800 unordered pairs (44820 MEC directional samples); calibrated votes=6349
+Completed 7500/7800 unordered pairs (45000 MEC directional samples); calibrated votes=6375
+Completed 7530/7800 unordered pairs (45180 MEC directional samples); calibrated votes=6398
+Completed 7560/7800 unordered pairs (45360 MEC directional samples); calibrated votes=6426
+Completed 7590/7800 unordered pairs (45540 MEC directional samples); calibrated votes=6451
+Completed 7620/7800 unordered pairs (45720 MEC directional samples); calibrated votes=6478
+Completed 7650/7800 unordered pairs (45900 MEC directional samples); calibrated votes=6506
+Completed 7680/7800 unordered pairs (46080 MEC directional samples); calibrated votes=6531
+Completed 7710/7800 unordered pairs (46260 MEC directional samples); calibrated votes=6558
+Completed 7740/7800 unordered pairs (46440 MEC directional samples); calibrated votes=6586
+Completed 7770/7800 unordered pairs (46620 MEC directional samples); calibrated votes=6613
+Completed 7800/7800 unordered pairs (46800 MEC directional samples); calibrated votes=6639
+Completed 7800 unordered pairs and 46800 MEC directional samples.
+Calibrated votes: 6639; excluded/invalid/tied pairs: 1161
+Audit: /home/colin/GUVP_pairwise_ranking/output/vlm_v9_1200_gpuonly_optimized/pair_audit.csv
+Votes: /home/colin/GUVP_pairwise_ranking/output/vlm_v9_1200_gpuonly_optimized/vlm_pairwise_votes.csv
+Peak CUDA memory allocated: 5.94 GiB
+Timing: /home/colin/GUVP_pairwise_ranking/output/vlm_v9_1200_gpuonly_optimized/timing.json

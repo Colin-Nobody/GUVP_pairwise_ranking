@@ -1,0 +1,22 @@
+{
+  "identity": {
+    "index_sha256": "930827f0c68d9966da2151552e9054eed8104464b4b349ca977d325ed1a4d765",
+    "metadata_sha256": "8c45f9ca46c0a134524c68b04bed723c2c8a287e6990fdaa5d375060a922fedf",
+    "files": 10000,
+    "bytes": 12957765632,
+    "shard_size": 250,
+    "branch": "backup-10k-prefix-cache-20261107"
+  },
+  "base_commit": "1452c4e7301ece84fc23d6498532177b1b32500e",
+  "head": "edc323bd74f2b2e3e87fb306a19aa5eb7c086d59",
+  "shards": [
+    {
+      "number": 0,
+      "file": "prefix_edge512_000.tar",
+      "sha256": "5db76b73e431264fc0cd440956cf0d862056b560984d4739a99a96f9ce77d18e",
+      "bytes": 327014400,
+      "files": 250,
+      "commit": "edc323bd74f2b2e3e87fb306a19aa5eb7c086d59"
+    }
+  ]
+}

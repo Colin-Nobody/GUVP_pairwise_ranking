@@ -1,0 +1,221 @@
+{
+  "scope": {
+    "cities": 142,
+    "images": 142000,
+    "images_per_city": 1000,
+    "cohort": "Qwen2.5 merged cohort restricted to city-country groups with exactly 1,000 rows; Qwen3 IDs matched one-to-one.",
+    "image_id_matches": 142000,
+    "source_sha256_matches": 142000,
+    "source_hash_method": "135,000 inherited IDs/hashes match the previously source-verified Qwen3 135-city table; 7,000 extension IDs/hashes match source UUID/SHA-256 records in the mounted Mapillary download audit SQLite."
+  },
+  "input_sha256": {
+    "qwen3_142city_image_predictions.csv": "aa623f4da536c7476bfef3f31b51e5626b2180a6f27cc72b2e3c7cb69b102874",
+    "qwen25_148city_merged_image_predictions.csv": "9335d9d00b1aaa9b024c2627f37423a6b40b3ddd60f49b94eeed9adfdf675732"
+  },
+  "score_handling": "Use the original unmodified model regression outputs; no clipping or rescaling. Values may fall outside 0–10.",
+  "city_rank_agreement": {
+    "mean_score_correlations": {
+      "pearson_r": 0.9542582953063529,
+      "spearman_rho": 0.9532723794036352,
+      "kendall_tau": 0.8185995405054439
+    },
+    "rank_correlations": {
+      "pearson_r": 0.9532723794036351,
+      "spearman_rho": 0.9532723794036352,
+      "kendall_tau": 0.8185995405054439
+    },
+    "rank_shift": {
+      "median_absolute": 7.0,
+      "mean_absolute": 9.32394366197183,
+      "maximum_absolute": 37,
+      "exact_same_rank_cities": 5
+    },
+    "fit": {
+      "slope": 1.035608959665877,
+      "intercept": 0.02473551216171721,
+      "r_squared": 0.9106088941609863
+    },
+    "highlight_rule": "Five largest positive and five most negative vertical OLS residuals across all 142 cities.",
+    "highlight_cities": [
+      {
+        "city": "Athens",
+        "country": "Greece",
+        "ols_vertical_residual": 0.6012328792285135,
+        "highlight_group": "Above fit: five largest residuals"
+      },
+      {
+        "city": "Florence",
+        "country": "Italy",
+        "ols_vertical_residual": -0.5305527211571954,
+        "highlight_group": "Below fit: five most negative residuals"
+      },
+      {
+        "city": "Glasgow",
+        "country": "United Kingdom",
+        "ols_vertical_residual": 0.5734400890076801,
+        "highlight_group": "Above fit: five largest residuals"
+      },
+      {
+        "city": "Kozani",
+        "country": "Greece",
+        "ols_vertical_residual": 0.5552469860517508,
+        "highlight_group": "Above fit: five largest residuals"
+      },
+      {
+        "city": "Lille",
+        "country": "France",
+        "ols_vertical_residual": -0.4638122770508142,
+        "highlight_group": "Below fit: five most negative residuals"
+      },
+      {
+        "city": "Perugia",
+        "country": "Italy",
+        "ols_vertical_residual": 0.6469188683305829,
+        "highlight_group": "Above fit: five largest residuals"
+      },
+      {
+        "city": "Prague",
+        "country": "Czechia",
+        "ols_vertical_residual": -0.756562387370189,
+        "highlight_group": "Below fit: five most negative residuals"
+      },
+      {
+        "city": "Stockholm",
+        "country": "Sweden",
+        "ols_vertical_residual": -0.6798109465251803,
+        "highlight_group": "Below fit: five most negative residuals"
+      },
+      {
+        "city": "Thessaloniki",
+        "country": "Greece",
+        "ols_vertical_residual": 0.5404406837178914,
+        "highlight_group": "Above fit: five largest residuals"
+      },
+      {
+        "city": "Vienna",
+        "country": "Austria",
+        "ols_vertical_residual": -0.5001697471109674,
+        "highlight_group": "Below fit: five most negative residuals"
+      }
+    ]
+  },
+  "ranking_trend_fits": {
+    "qwen25_vit": {
+      "slope_score_per_rank": -0.020066084937670207,
+      "intercept": 5.687759245958376,
+      "r_squared": 0.9779356069963104,
+      "highlight_rule": "Three largest absolute OLS vertical residuals among ranks 1–20 and three among ranks 123–142.",
+      "highlight_cities": [
+        {
+          "city": "Naples",
+          "country": "Italy",
+          "rank_qwen25": 1,
+          "mean_vp_qwen25": 6.364211777846018,
+          "fit_residual_vp": 0.6965186168253119,
+          "highlight_group": "Highest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "rank_qwen25": 2,
+          "mean_vp_qwen25": 6.192913538535436,
+          "fit_residual_vp": 0.5452864624523999,
+          "highlight_group": "Highest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Bucharest",
+          "country": "Romania",
+          "rank_qwen25": 3,
+          "mean_vp_qwen25": 5.976437932332358,
+          "fit_residual_vp": 0.3488769411869921,
+          "highlight_group": "Highest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Jelgava",
+          "country": "Latvia",
+          "rank_qwen25": 140,
+          "mean_vp_qwen25": 2.470714641332626,
+          "fit_residual_vp": -0.4077927133519208,
+          "highlight_group": "Lowest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Goes",
+          "country": "Netherlands",
+          "rank_qwen25": 141,
+          "mean_vp_qwen25": 2.4656984252929686,
+          "fit_residual_vp": -0.3927428444539083,
+          "highlight_group": "Lowest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Paide",
+          "country": "Estonia",
+          "rank_qwen25": 142,
+          "mean_vp_qwen25": 2.456815808137258,
+          "fit_residual_vp": -0.3815593766719485,
+          "highlight_group": "Lowest VP end: 3 largest residuals"
+        }
+      ]
+    },
+    "qwen3_vit": {
+      "slope_score_per_rank": -0.02139120100983546,
+      "intercept": 5.958686679600836,
+      "r_squared": 0.9436166467645393,
+      "highlight_rule": "Three largest absolute OLS vertical residuals among ranks 1–20 and three among ranks 123–142.",
+      "highlight_cities": [
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "rank_qwen3": 1,
+          "mean_vp_qwen3": 7.039405138333639,
+          "fit_residual_vp": 1.1021096597426387,
+          "highlight_group": "Highest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Naples",
+          "country": "Italy",
+          "rank_qwen3": 2,
+          "mean_vp_qwen3": 6.940440041065216,
+          "fit_residual_vp": 1.0245357634840504,
+          "highlight_group": "Highest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "rank_qwen3": 3,
+          "mean_vp_qwen3": 6.651784735600153,
+          "fit_residual_vp": 0.7572716590288238,
+          "highlight_group": "Highest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Goes",
+          "country": "Netherlands",
+          "rank_qwen3": 142,
+          "mean_vp_qwen3": 2.402684971809387,
+          "fit_residual_vp": -0.5184511643948135,
+          "highlight_group": "Lowest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Jelgava",
+          "country": "Latvia",
+          "rank_qwen3": 141,
+          "mean_vp_qwen3": 2.511823924382528,
+          "fit_residual_vp": -0.43070341283150837,
+          "highlight_group": "Lowest VP end: 3 largest residuals"
+        },
+        {
+          "city": "Paide",
+          "country": "Estonia",
+          "rank_qwen3": 140,
+          "mean_vp_qwen3": 2.5748747577667235,
+          "fit_residual_vp": -0.38904378045714827,
+          "highlight_group": "Lowest VP end: 3 largest residuals"
+        }
+      ]
+    }
+  },
+  "interpretation_limits": [
+    "Rank trend lines are descriptive because the x-axis rank is defined by the same city means plotted on the y-axis.",
+    "The agreement figure compares two model-derived predictors, not human ground truth.",
+    "The 142-city cohort includes the 10,000 images used to train each corresponding ViT; it is not an independent test set."
+  ]
+}

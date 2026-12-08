@@ -1,0 +1,96 @@
+{
+  "model": "DINOv3 ViT-B/16 LVD-1689M; final two transformer blocks fine-tuned; patch-mean MLP head",
+  "label": "V8 Qwen/TrueSkill-derived visual_pollution_score_0_10; model-derived labels, not human ground truth",
+  "training_images": 5000,
+  "source_checkpoint": "/home/colin/GUVP_pairwise_ranking/models/checkpoints/dinov3_vitb.safetensors",
+  "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "feature_cache_edge": 512,
+  "preprocessing": "EXIF transpose, RGB, aspect-preserving resize to selected long edge; dimensions rounded to nearest multiple of 16; Pillow bicubic; ImageNet mean/std",
+  "pooling": "mean of final normalized image patch tokens excluding CLS and four register tokens",
+  "optimizer": "AdamW",
+  "backbone_learning_rate": 1e-05,
+  "head_learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "dropout": 0.5,
+  "epochs": 8,
+  "epoch_selection_rule": "modal edge and backbone LR from 15 nested outer-fold selections; median refit epoch from baseline /home/colin/GUVP_pairwise_ranking/output/vit_vp_10k_v8/finetune_last2/inner_selected_configs.csv",
+  "seed_ensemble": [
+    42,
+    137,
+    2026
+  ],
+  "prediction_rule": "arithmetic mean of the three seed-model predictions",
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128",
+  "transformers_version": "5.15.1",
+  "label_provenance": {
+    "teacher": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "prompt": "V8",
+    "aggregation": "TrueSkill",
+    "archive_commit": "7fffb86b34efa8dd3516e3847160b815c932b5bb",
+    "scores_sha256": "65eae0e4cf81bfd0a663a2af132989368cafe3d4f646b7fe84753a84879e9219",
+    "image_count": 5000,
+    "image_manifest_sha256": "de92c3886c5b2102c49478caf4b333e951ea1032e24e4e1215b5745149e326a8",
+    "image_integrity_sha256": "3262ed61680a7aec4f536232d8735b89291de7baf023ba705f8330bfa9be212d",
+    "hpc_10k_manifest_sha256": "ba8676b1ad3ee684d3f66840f495809e63cbfadff1310c69823b59cda29320dd",
+    "images_decoded_and_hash_verified": 5000,
+    "image_identity_basis": "Exact UUID match to HPC 10K manifest and verification of original bytes against its SHA-256. The 5K archive records filenames and pairs.",
+    "city_counts": {
+      "Amsterdam": 250,
+      "Barcelona": 250,
+      "Berlin": 250,
+      "Brussels": 250,
+      "Budapest": 250,
+      "Copenhagen": 250,
+      "Edinburgh": 250,
+      "Helsinki": 250,
+      "Krakow": 250,
+      "Madrid": 250,
+      "Munich": 250,
+      "Oslo": 250,
+      "Paris": 250,
+      "Prague": 250,
+      "Rome": 250,
+      "Stockholm": 250,
+      "Tallinn": 250,
+      "Warsaw": 250,
+      "Zagreb": 250,
+      "Zurich": 250
+    },
+    "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+    "cache": {
+      "source": "/media/colin/白1/GUVP_storage/vit_prefix_qwen3_10k_edge512_20261116",
+      "provenance_sha256": "bec165666a854258cde044c0624cbb5f53797e4521941cdb2e03e2057285aac4",
+      "subset_index_sha256": "6d2ffdf0602b2ff63255b985b394dc25f3dfb6427eaaa2445ca5d80a20880131"
+    },
+    "baseline_selection_sha256": "be4539d6cf44e39d867ba702a3db9e005b9d52d08747d39ba028a1e06fad95aa",
+    "qwen_commit": "f93f5362f4cf806a6f717db2d86b1e4f53964e13"
+  },
+  "artifacts": [
+    {
+      "seed": 42,
+      "weights": "seed_42.safetensors",
+      "sha256": "64b78ad2d44b48d2fa26d74f647a5bd561d9a8883eae5404fa5c03dfc1bd8b10",
+      "bytes": 57107476,
+      "target_mean": 4.9954765308,
+      "target_std": 2.2036428913795225
+    },
+    {
+      "seed": 137,
+      "weights": "seed_137.safetensors",
+      "sha256": "a4874d472455bf4fd537121827cd2499f065ba5202c4bf83c8841b2bd0aa3ca6",
+      "bytes": 57107476,
+      "target_mean": 4.9954765308,
+      "target_std": 2.2036428913795225
+    },
+    {
+      "seed": 2026,
+      "weights": "seed_2026.safetensors",
+      "sha256": "5b0ed670770c94ae74c01a715cbfacb3cd9db583386f6e730b99ca91827c8de9",
+      "bytes": 57107476,
+      "target_mean": 4.9954765308,
+      "target_std": 2.2036428913795225
+    }
+  ],
+  "generalization_metrics": "This all-data fit is for deployment only."
+}

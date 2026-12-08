@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 149, in <module>
+    main()
+  File "/home/colin/GUVP_pairwise_ranking/vit_vp/verify_qwen3_10k.py", line 39, in main
+    manifest_hashes = pd.read_csv(OUT / 'image_manifest.csv', dtype={'image_id':str})[['image_id','image_sha256']]
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pandas/core/frame.py", line 4384, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6302, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/home/colin/miniconda3/envs/guvp-vit/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6355, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['image_sha256'] not in index"

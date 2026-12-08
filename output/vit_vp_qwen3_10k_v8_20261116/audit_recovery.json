@@ -1,0 +1,8 @@
+{
+  "image_audit_complete": true,
+  "verified_sha256_count": 10000,
+  "decoded_count": 10000,
+  "initial_error": "existing pip freeze internal ImportError after all image and label audit outputs were saved",
+  "recovery": "importlib.metadata dependency snapshot; no package changes",
+  "dependency_snapshot": "pip_freeze.txt"
+}

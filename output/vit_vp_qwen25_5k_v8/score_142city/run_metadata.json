@@ -1,0 +1,19 @@
+{
+  "cohort_sha256": "aa623f4da536c7476bfef3f31b51e5626b2180a6f27cc72b2e3c7cb69b102874",
+  "reference_sha256": "9335d9d00b1aaa9b024c2627f37423a6b40b3ddd60f49b94eeed9adfdf675732",
+  "training_manifest_sha256": "de92c3886c5b2102c49478caf4b333e951ea1032e24e4e1215b5745149e326a8",
+  "model_json_sha256": "c4b6ef62fe5dfaaf130b1419779e35dc1867102bbc9482b13e798e4831a5a5ed",
+  "image_count": 142000,
+  "limit": 0,
+  "model": "DINOv3 Qwen2.5 V8 5k 3-seed ensemble",
+  "weights": {
+    "42": "64b78ad2d44b48d2fa26d74f647a5bd561d9a8883eae5404fa5c03dfc1bd8b10",
+    "137": "a4874d472455bf4fd537121827cd2499f065ba5202c4bf83c8841b2bd0aa3ca6",
+    "2026": "5b0ed670770c94ae74c01a715cbfacb3cd9db583386f6e730b99ca91827c8de9"
+  },
+  "archive": "/media/colin/\u767d1/GUVP_archive",
+  "checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "edge": 512,
+  "batch_size": 8,
+  "training_overlap": 5000
+}

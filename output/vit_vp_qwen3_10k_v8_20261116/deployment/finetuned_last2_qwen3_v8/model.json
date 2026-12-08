@@ -1,0 +1,94 @@
+{
+  "model": "DINOv3 ViT-B/16 LVD-1689M; final two transformer blocks fine-tuned; patch-mean MLP head",
+  "label": "Qwen3-VL-8B NF4 V8 TrueSkill visual_pollution_score_0_10; higher means more pollution; not human ground truth",
+  "training_images": 10000,
+  "source_checkpoint": "/home/colin/GUVP_pairwise_ranking/models/checkpoints/dinov3_vitb.safetensors",
+  "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "feature_cache_edge": 512,
+  "preprocessing": "EXIF transpose, RGB, aspect-preserving resize to selected long edge; dimensions rounded to nearest multiple of 16; Pillow bicubic; ImageNet mean/std",
+  "pooling": "mean of final normalized image patch tokens excluding CLS and four register tokens",
+  "optimizer": "AdamW",
+  "backbone_learning_rate": 1e-05,
+  "head_learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "dropout": 0.5,
+  "epochs": 8,
+  "epoch_selection_rule": "Fixed Qwen2.5 10k baseline, not selected on Qwen3; no new Qwen3 OOF",
+  "seed_ensemble": [
+    42,
+    137,
+    2026
+  ],
+  "prediction_rule": "arithmetic mean of the three seed-model predictions",
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128",
+  "transformers_version": "5.15.1",
+  "label_provenance": {
+    "teacher": "Qwen3-VL-8B-Instruct NF4",
+    "prompt": "V8",
+    "result_commit": "cc06b315ba75e661c760814ca45ac1f6c428c83a",
+    "scores": "/home/colin/GUVP_pairwise_ranking/output/vit_vp_qwen3_10k_v8_20261116/sources/output/vlm_qwen3_10k_v8_pairbatch50_mec3/perception_scores.csv",
+    "scores_sha256": "350f2a98061e6d130dca10ad7e61e826917a9817fa3ea2d8a62756158023a186",
+    "source_manifest_sha256": "ba8676b1ad3ee684d3f66840f495809e63cbfadff1310c69823b59cda29320dd",
+    "image_manifest_sha256": "6ff14b2c54fbdc3f0cf68197ebe8113a903d5fe2759d9681fdf46bcb32d1ad07",
+    "image_integrity_sha256": "21948d2fd872ecef041768bc6e0f775ed2eafecfcb23bc241f303534085085d5",
+    "image_sha256_verified": 10000,
+    "full_image_decode_verified": 10000,
+    "join": "stable UUID after removing .jpg suffix; one-to-one; no row-index join",
+    "direction": "higher VP means more visually polluted; 10*(1-normalized TrueSkill mu)",
+    "label_scope": "relative global-comparison model-derived labels, not human truth",
+    "verified_published_checksums": {
+      "output/qwen_compare/result/comparison_summary.json": "22c7fa299e0fe644889f1470f755319bc8699e90768f54ec5fd20f0f3d1a17e6",
+      "output/qwen_compare/result/per_image_score_comparison.csv": "6d342fe69d77bf557858261cdd51bab786be6e59f3ffe9eea017853e0a49c7bb",
+      "output/vlm_qwen3_10k_v8_pairbatch50_mec3/perception_scores.csv": "350f2a98061e6d130dca10ad7e61e826917a9817fa3ea2d8a62756158023a186",
+      "output/vlm_qwen3_10k_v8_pairbatch50_mec3/ranking_summary.json": "06cb5eda36186a98f9242d8c1316adb411f1ffabd58dc57ccd497ce6a17c8564"
+    },
+    "large_audit_downloaded": false,
+    "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b"
+  },
+  "artifacts": [
+    {
+      "seed": 42,
+      "weights": "seed_42.safetensors",
+      "sha256": "36b40e5c33362f114de53d21924fbcdbcfaff9cee1d348b75d57f40cdb5e8bee",
+      "bytes": 57107476,
+      "target_mean": 4.8746797242,
+      "target_std": 2.326880553249819,
+      "reload_smoke": {
+        "before_save": 6.219981883435954,
+        "after_reload": 6.219981883435954,
+        "image": "/media/colin/白/GUVP_archive/oecd_europe_50city_10000/images/0074b996-5569-5e4c-a4c3-986c4e5309f1.jpg",
+        "absolute_difference": 0.0
+      }
+    },
+    {
+      "seed": 137,
+      "weights": "seed_137.safetensors",
+      "sha256": "b20d6239575555a0d3a3d8726657d3bcf1cee06977f88bf4f32ea79a9f083df3",
+      "bytes": 57107476,
+      "target_mean": 4.8746797242,
+      "target_std": 2.326880553249819,
+      "reload_smoke": {
+        "before_save": 6.043711127251556,
+        "after_reload": 6.043711127251556,
+        "image": "/media/colin/白/GUVP_archive/oecd_europe_50city_10000/images/0074b996-5569-5e4c-a4c3-986c4e5309f1.jpg",
+        "absolute_difference": 0.0
+      }
+    },
+    {
+      "seed": 2026,
+      "weights": "seed_2026.safetensors",
+      "sha256": "2e1c6bd6fc2eb113c2b668d0027290b3da2481df9d812d13d99dbd57831b23b1",
+      "bytes": 57107476,
+      "target_mean": 4.8746797242,
+      "target_std": 2.326880553249819,
+      "reload_smoke": {
+        "before_save": 6.13577588292311,
+        "after_reload": 6.13577588292311,
+        "image": "/media/colin/白/GUVP_archive/oecd_europe_50city_10000/images/0074b996-5569-5e4c-a4c3-986c4e5309f1.jpg",
+        "absolute_difference": 0.0
+      }
+    }
+  ],
+  "generalization_metrics": "No new Qwen3 OOF validation. Qwen2.5 baseline borrowed without tuning; all-data training fit is not generalization. Global pairwise label construction crosses city folds."
+}

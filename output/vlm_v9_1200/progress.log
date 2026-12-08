@@ -1,0 +1,1 @@
+Starting/resuming 7800 pairs; 0 complete; prompt=vp-definition-score-v9-draft-20261020; model=Qwen/Qwen2.5-VL-7B-Instruct; MEC k=3; MEC batch=1; temperature=1.0; BPC=true; score_direction=lower_is_cleaner

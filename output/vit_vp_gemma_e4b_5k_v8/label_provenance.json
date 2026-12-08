@@ -1,0 +1,42 @@
+{
+  "teacher": "google/gemma-4-E4B-it-qat-q4_0-gguf",
+  "prompt": "V8",
+  "aggregation": "TrueSkill",
+  "archive_commit": "7fffb86b34efa8dd3516e3847160b815c932b5bb",
+  "scores_sha256": "4742d7bd8608ad0cde04e13571380ab0403cc8017cb1b70ab5ef57f8f4867032",
+  "image_count": 5000,
+  "image_manifest_sha256": "0363f1158fe58d8195a4d0ad28606fc81f62ef4860f5e71b1b12fd42123307ff",
+  "image_integrity_sha256": "3262ed61680a7aec4f536232d8735b89291de7baf023ba705f8330bfa9be212d",
+  "hpc_10k_manifest_sha256": "ba8676b1ad3ee684d3f66840f495809e63cbfadff1310c69823b59cda29320dd",
+  "images_decoded_and_hash_verified": 5000,
+  "image_identity_basis": "Exact UUID match to HPC 10K manifest and verification of original bytes against its SHA-256. The 5K archive records filenames and pairs.",
+  "city_counts": {
+    "Amsterdam": 250,
+    "Barcelona": 250,
+    "Berlin": 250,
+    "Brussels": 250,
+    "Budapest": 250,
+    "Copenhagen": 250,
+    "Edinburgh": 250,
+    "Helsinki": 250,
+    "Krakow": 250,
+    "Madrid": 250,
+    "Munich": 250,
+    "Oslo": 250,
+    "Paris": 250,
+    "Prague": 250,
+    "Rome": 250,
+    "Stockholm": 250,
+    "Tallinn": 250,
+    "Warsaw": 250,
+    "Zagreb": 250,
+    "Zurich": 250
+  },
+  "source_checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "cache": {
+    "source": "/media/colin/\u767d1/GUVP_storage/vit_prefix_qwen3_10k_edge512_20261116",
+    "provenance_sha256": "bec165666a854258cde044c0624cbb5f53797e4521941cdb2e03e2057285aac4",
+    "subset_index_sha256": "6d2ffdf0602b2ff63255b985b394dc25f3dfb6427eaaa2445ca5d80a20880131"
+  },
+  "baseline_selection_sha256": "be4539d6cf44e39d867ba702a3db9e005b9d52d08747d39ba028a1e06fad95aa"
+}

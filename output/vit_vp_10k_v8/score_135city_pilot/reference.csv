@@ -1,0 +1,2 @@
+image_id,image_path,predicted_vp_score,model
+ff9e2632-bbd5-5b19-8a42-87d414b7579b,/media/colin/白/GUVP_archive/oecd_europe_50city_10000/images/ff9e2632-bbd5-5b19-8a42-87d414b7579b.jpg,2.800986904225828,DINOv3 ViT-B/16 LVD-1689M; final two transformer blocks fine-tuned; patch-mean MLP head

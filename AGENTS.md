@@ -35,3 +35,7 @@ Codex 的项目入口为 `AGENTS.md`；`CODEX_CONTEXT.md` 和完整计划通过�
 
 本说明按 OpenAI 官方文档的项目指令机制组织：
 https://developers.openai.com/codex/guides/agents-md
+
+## GUVP 论文工作区
+
+处理 GUVP 论文的 Overleaf 下载、独立改稿或定稿上传前，先读取 `Overleaf/AGENTS.md`。

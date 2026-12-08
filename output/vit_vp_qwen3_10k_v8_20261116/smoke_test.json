@@ -1,0 +1,16 @@
+{
+  "per_seed_real_image_predictions": [
+    6.219981883435954,
+    6.043711127251556,
+    6.13577588292311
+  ],
+  "ensemble_prediction": 6.133156297870207,
+  "all_seed_sha256_verified": true,
+  "old_deployment_unchanged": true,
+  "saved_and_reloaded_prediction_equal": true,
+  "images_verified_and_scored": 11000,
+  "elapsed_seconds": 372.2572652250019,
+  "peak_cuda_allocated_bytes": 1219372032,
+  "peak_cuda_reserved_bytes": 1474297856,
+  "direction": "higher means more visually polluted; outputs not clipped"
+}

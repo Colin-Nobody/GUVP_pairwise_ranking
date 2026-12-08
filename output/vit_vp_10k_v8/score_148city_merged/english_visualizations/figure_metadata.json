@@ -1,0 +1,9 @@
+{
+  "source": "/home/colin/GUVP_pairwise_ranking/output/vit_vp_10k_v8/score_148city_merged/city_rankings_148.csv",
+  "cities": 148,
+  "ranking": "1 = highest mean predicted VP",
+  "score": "arithmetic mean of raw three-seed predictions; no rescaling",
+  "categories": "Europe / United States / China",
+  "asterisk": "fewer than 1000 images",
+  "caution": "VLM-derived estimates; cross-region comparisons exploratory"
+}

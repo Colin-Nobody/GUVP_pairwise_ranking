@@ -1,0 +1,1 @@
+Existing guvp-vit pip freeze failed: pip internal get_runnable_pip ImportError. Dependency snapshot collected via importlib.metadata.distributions after image audit completed; no environment packages installed or changed. Original error retained in audit.log.

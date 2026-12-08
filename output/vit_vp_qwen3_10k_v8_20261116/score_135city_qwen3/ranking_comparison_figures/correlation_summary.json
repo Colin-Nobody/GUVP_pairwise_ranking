@@ -1,0 +1,302 @@
+{
+  "input_sha256": {
+    "qwen3_vit_image_predictions.csv": "ad33c6ee96826b5a1c7972ba4e79c4eebcd81d2d0550efbb9fe4cf59a170a8d8",
+    "qwen25_vit_image_predictions.csv": "b5a6be07a0fc854243680c888b7c545c4b67e66a2c895fded2064325cfa773e0",
+    "qwen25_qwen3_vlm_per_image_comparison.csv": "6d342fe69d77bf557858261cdd51bab786be6e59f3ffe9eea017853e0a49c7bb",
+    "vlm_image_manifest_10000.csv": "ba8676b1ad3ee684d3f66840f495809e63cbfadff1310c69823b59cda29320dd"
+  },
+  "scope_135_vit": {
+    "images": 135000,
+    "cities": 135,
+    "images_per_city": 1000,
+    "city_agreement_fit": {
+      "ols_slope": 1.0325543445140908,
+      "ols_intercept": 0.03485797530832002,
+      "r_squared": 0.9057793399545144,
+      "residual_definition": "observed Qwen3→ViT city mean minus OLS fitted value from Qwen2.5→ViT city mean",
+      "highlight_rule": "five largest positive and five most negative vertical residuals across all 135 cities",
+      "highlight_cities": [
+        {
+          "city": "Perugia",
+          "country": "Italy",
+          "residual": 0.6481251217536199,
+          "group": "above_fit"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "residual": 0.6100273836104231,
+          "group": "above_fit"
+        },
+        {
+          "city": "Glasgow",
+          "country": "United Kingdom",
+          "residual": 0.5803447412917224,
+          "group": "above_fit"
+        },
+        {
+          "city": "Kozani",
+          "country": "Greece",
+          "residual": 0.5561987720729937,
+          "group": "above_fit"
+        },
+        {
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "residual": 0.5472833064481488,
+          "group": "above_fit"
+        },
+        {
+          "city": "Prague",
+          "country": "Czechia",
+          "residual": -0.7500216022946189,
+          "group": "below_fit"
+        },
+        {
+          "city": "Stockholm",
+          "country": "Sweden",
+          "residual": -0.6768848303178583,
+          "group": "below_fit"
+        },
+        {
+          "city": "Florence",
+          "country": "Italy",
+          "residual": -0.5264176267563139,
+          "group": "below_fit"
+        },
+        {
+          "city": "Vienna",
+          "country": "Austria",
+          "residual": -0.49568265440940706,
+          "group": "below_fit"
+        },
+        {
+          "city": "Lille",
+          "country": "France",
+          "residual": -0.46127598068925524,
+          "group": "below_fit"
+        }
+      ]
+    },
+    "mean_score_correlations": {
+      "pearson_r": 0.9517244033618736,
+      "spearman_rho": 0.9511950053653304,
+      "kendall_tau": 0.8160309563294639
+    },
+    "rank_correlations": {
+      "pearson_r": 0.9511950053653302,
+      "spearman_rho": 0.9511950053653304,
+      "kendall_tau": 0.8160309563294639
+    },
+    "rank_displacement": {
+      "median_absolute": 7.0,
+      "mean_absolute": 9.022222222222222,
+      "max_absolute": 37,
+      "exact_same_rank_cities": 4
+    },
+    "ranking_trend_fits": {
+      "qwen25_vit": {
+        "n_cities": 135,
+        "n_images": 135000,
+        "slope_score_per_rank": -0.02097285797812161,
+        "intercept": 5.636356005621377,
+        "r_squared": 0.9745299875095433,
+        "direction": "rank 1 is highest VP; left to right VP decreases",
+        "highlight_rule": "top 3 absolute vertical residuals among ranks 1–20; bottom 3 among ranks 116–135",
+        "highlight_cities": [
+          {
+            "city": "Naples",
+            "rank_qwen25": 1,
+            "mean_vp_qwen25": 6.364211777846019,
+            "fit_residual_vp": 0.7488286302027634,
+            "highlight_group": "High VP: largest fit deviation"
+          },
+          {
+            "city": "Athens",
+            "rank_qwen25": 2,
+            "mean_vp_qwen25": 6.192913538535436,
+            "fit_residual_vp": 0.5985032488703013,
+            "highlight_group": "High VP: largest fit deviation"
+          },
+          {
+            "city": "Bucharest",
+            "rank_qwen25": 3,
+            "mean_vp_qwen25": 5.976437932332357,
+            "fit_residual_vp": 0.4030005006453443,
+            "highlight_group": "High VP: largest fit deviation"
+          },
+          {
+            "city": "Jelgava",
+            "rank_qwen25": 133,
+            "mean_vp_qwen25": 2.470714641332626,
+            "fit_residual_vp": -0.3762512531985771,
+            "highlight_group": "Low VP: largest fit deviation"
+          },
+          {
+            "city": "Goes",
+            "rank_qwen25": 134,
+            "mean_vp_qwen25": 2.4656984252929686,
+            "fit_residual_vp": -0.3602946112601133,
+            "highlight_group": "Low VP: largest fit deviation"
+          },
+          {
+            "city": "Paide",
+            "rank_qwen25": 135,
+            "mean_vp_qwen25": 2.456815808137258,
+            "fit_residual_vp": -0.3482043704377018,
+            "highlight_group": "Low VP: largest fit deviation"
+          }
+        ]
+      },
+      "qwen3_vit": {
+        "n_cities": 135,
+        "n_images": 135000,
+        "slope_score_per_rank": -0.0222645580679154,
+        "intercept": 5.89610994245033,
+        "r_squared": 0.9330495501183923,
+        "direction": "rank 1 is highest VP; left to right VP decreases",
+        "highlight_rule": "top 3 absolute vertical residuals among ranks 1–20; bottom 3 among ranks 116–135",
+        "highlight_cities": [
+          {
+            "city": "Athens",
+            "rank_qwen3": 1,
+            "mean_vp_qwen3": 7.039405138333638,
+            "fit_residual_vp": 1.1655597539512232,
+            "highlight_group": "High VP: largest fit deviation"
+          },
+          {
+            "city": "Naples",
+            "rank_qwen3": 2,
+            "mean_vp_qwen3": 6.940440041065216,
+            "fit_residual_vp": 1.0888592147507161,
+            "highlight_group": "High VP: largest fit deviation"
+          },
+          {
+            "city": "Sofia",
+            "rank_qwen3": 3,
+            "mean_vp_qwen3": 6.651784735600154,
+            "fit_residual_vp": 0.8224684673535698,
+            "highlight_group": "High VP: largest fit deviation"
+          },
+          {
+            "city": "Paide",
+            "rank_qwen3": 133,
+            "mean_vp_qwen3": 2.5748747577667235,
+            "fit_residual_vp": -0.36004896165085887,
+            "highlight_group": "Low VP: largest fit deviation"
+          },
+          {
+            "city": "Jelgava",
+            "rank_qwen3": 134,
+            "mean_vp_qwen3": 2.511823924382528,
+            "fit_residual_vp": -0.40083523696713863,
+            "highlight_group": "Low VP: largest fit deviation"
+          },
+          {
+            "city": "Goes",
+            "rank_qwen3": 135,
+            "mean_vp_qwen3": 2.402684971809387,
+            "fit_residual_vp": -0.48770963147236435,
+            "highlight_group": "Low VP: largest fit deviation"
+          }
+        ]
+      }
+    }
+  },
+  "scope_20_vlm": {
+    "images": 10000,
+    "cities": 20,
+    "images_per_city": 500,
+    "city_agreement_fit": {
+      "ols_slope": 0.8621358910603619,
+      "ols_intercept": 0.6192477972003774,
+      "r_squared": 0.6612564444656025,
+      "residual_definition": "observed Qwen3→ViT city mean minus OLS fitted value from Qwen2.5→ViT city mean",
+      "highlight_rule": "five largest positive and five most negative vertical residuals across all 135 cities",
+      "highlight_cities": [
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "residual": 0.38489973120027354,
+          "group": "above_fit"
+        },
+        {
+          "city": "Brussels",
+          "country": "Belgium",
+          "residual": 0.3178967585937942,
+          "group": "above_fit"
+        },
+        {
+          "city": "Zagreb",
+          "country": "Croatia",
+          "residual": 0.3023733291978692,
+          "group": "above_fit"
+        },
+        {
+          "city": "Tallinn",
+          "country": "Estonia",
+          "residual": 0.1535629994617267,
+          "group": "above_fit"
+        },
+        {
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "residual": 0.1255739933558031,
+          "group": "above_fit"
+        },
+        {
+          "city": "Stockholm",
+          "country": "Sweden",
+          "residual": -0.4419957203639071,
+          "group": "below_fit"
+        },
+        {
+          "city": "Prague",
+          "country": "Czechia",
+          "residual": -0.3382456251679056,
+          "group": "below_fit"
+        },
+        {
+          "city": "Munich",
+          "country": "Germany",
+          "residual": -0.26176498044644614,
+          "group": "below_fit"
+        },
+        {
+          "city": "Rome",
+          "country": "Italy",
+          "residual": -0.11547655834168946,
+          "group": "below_fit"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "residual": -0.10479253650054865,
+          "group": "below_fit"
+        }
+      ]
+    },
+    "mean_score_correlations": {
+      "pearson_r": 0.813176760898639,
+      "spearman_rho": 0.8330827067669173,
+      "kendall_tau": 0.631578947368421
+    },
+    "rank_correlations": {
+      "pearson_r": 0.8330827067669171,
+      "spearman_rho": 0.8330827067669173,
+      "kendall_tau": 0.631578947368421
+    },
+    "rank_displacement": {
+      "median_absolute": 3.0,
+      "mean_absolute": 2.7,
+      "max_absolute": 7,
+      "exact_same_rank_cities": 3
+    },
+    "score_direction": "higher normalized 0–10 score = more visually polluted under the V8 teacher ranking"
+  },
+  "caveats": [
+    "Descriptive agreement between model-derived predictions/labels, not validation against human ground truth.",
+    "The 135-city ViT cohort includes the 10,000 teacher-training images, so those predictions are not independent test data.",
+    "The 20-city VLM comparison is based on the shared V8 pairwise-ranking scores and 500 sampled images per city; model scores are separately normalized within each model run."
+  ]
+}

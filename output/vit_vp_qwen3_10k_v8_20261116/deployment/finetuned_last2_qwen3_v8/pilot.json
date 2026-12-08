@@ -1,0 +1,10 @@
+{
+  "n": 16,
+  "cuda_forward_backward": true,
+  "before_save_and_two_reloads": [
+    4.332792471413022,
+    4.332792471413022,
+    4.332792471413022
+  ],
+  "peak_cuda_allocated_bytes": 730064384
+}

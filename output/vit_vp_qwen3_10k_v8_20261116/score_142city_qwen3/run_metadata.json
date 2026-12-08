@@ -1,0 +1,29 @@
+{
+  "scope": "142 cities x 1,000 images; existing 135,000 Qwen3 predictions plus GPU-scored 7,000 extension images",
+  "image_count": 142000,
+  "extension_image_count": 7000,
+  "limit": 0,
+  "extension_cities": [
+    "Boston",
+    "Chicago",
+    "Los Angeles",
+    "New York",
+    "San Francisco",
+    "Seattle",
+    "Shanghai"
+  ],
+  "qwen25_cohort_sha256": "9335d9d00b1aaa9b024c2627f37423a6b40b3ddd60f49b94eeed9adfdf675732",
+  "qwen3_135k_sha256": "ad33c6ee96826b5a1c7972ba4e79c4eebcd81d2d0550efbb9fe4cf59a170a8d8",
+  "extension_download_audit_sha256": "e36c80eca1f93cbadc0f53842f4054af6da2902339a6380056f651c0798e9317",
+  "model_json_sha256": "e9f49e046df340e2f329e07eae24fafaeb6c53f2b927f10b7575f50f2d5f4ba4",
+  "weights": {
+    "42": "36b40e5c33362f114de53d21924fbcdbcfaff9cee1d348b75d57f40cdb5e8bee",
+    "137": "b20d6239575555a0d3a3d8726657d3bcf1cee06977f88bf4f32ea79a9f083df3",
+    "2026": "2e1c6bd6fc2eb113c2b668d0027290b3da2481df9d812d13d99dbd57831b23b1"
+  },
+  "checkpoint_sha256": "9a21ac3df0c63839d62612dda6f454d816c25611cc7a52966ed5a5a94921dc8b",
+  "edge": 512,
+  "batch_size": 8,
+  "model": "Qwen3 V8 10k label-supervised DINOv3 3-seed ensemble",
+  "labels": "Qwen3 V8 relative pairwise-derived labels; not human truth"
+}
