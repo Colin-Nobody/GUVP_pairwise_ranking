@@ -1,0 +1,101 @@
+﻿city,country_or_area_code,region,dataset,available_count,count_basis
+Kinshasa,CD,Africa,new,1667,nonempty files under images
+Abidjan,CI,Africa,new,1523,nonempty files under images
+Alexandria,EG,Africa,new,1261,nonempty files under images
+Cairo,EG,Africa,new,1615,nonempty files under images
+Addis Ababa,ET,Africa,new,2000,nonempty files under images
+Nairobi,KE,Africa,new,2000,nonempty files under images
+Bamako,ML,Africa,new,1399,nonempty files under images
+Ibadan,NG,Africa,new,1587,nonempty files under images
+Kano,NG,Africa,new,400,nonempty files under images
+Lagos,NG,Africa,new,2000,nonempty files under images
+Dar es Salaam,TZ,Africa,new,2000,nonempty files under images
+Cape Town,ZA,Africa,new,2000,nonempty files under images
+Johannesburg,ZA,Africa,new,2000,nonempty files under images
+Beijing,CN,East Asia,new,2000,nonempty files under images
+Chengdu,CN,East Asia,new,2000,nonempty files under images
+Chongqing,CN,East Asia,new,477,nonempty files under images
+Guangzhou,CN,East Asia,new,2000,nonempty files under images
+Jinan,CN,East Asia,new,403,nonempty files under images
+Kunming,CN,East Asia,new,342,nonempty files under images
+Nanjing,CN,East Asia,new,2000,nonempty files under images
+Ningbo,CN,East Asia,new,1062,nonempty files under images
+Shanghai,CN,East Asia,new,2000,nonempty files under images
+Shenyang,CN,East Asia,new,907,nonempty files under images
+Shenzhen,CN,East Asia,new,2000,nonempty files under images
+Suzhou,CN,East Asia,new,1575,nonempty files under images
+Taiyuan,CN,East Asia,new,795,nonempty files under images
+Tianjin,CN,East Asia,new,488,nonempty files under images
+Wuhan,CN,East Asia,new,754,nonempty files under images
+Wuxi,CN,East Asia,new,413,nonempty files under images
+Yantai,CN,East Asia,new,2000,nonempty files under images
+Zhengzhou,CN,East Asia,new,391,nonempty files under images
+Hong Kong,HK,East Asia,new,2000,nonempty files under images
+Tokyo,JP,East Asia,new,2000,nonempty files under images
+Seoul,KR,East Asia,new,1613,nonempty files under images
+Taipei,TW,East Asia,new,2000,nonempty files under images
+Vienna,AT,Europe,old,1000,expanded_1000 manifest records
+Brussels,BE,Europe,old,1000,expanded_1000 manifest records
+Sofia,BG,Europe,old,1000,expanded_1000 manifest records
+Zurich,CH,Europe,old,1000,expanded_1000 manifest records
+Prague,CZ,Europe,old,1000,expanded_1000 manifest records
+Berlin,DE,Europe,old,1000,expanded_1000 manifest records
+Hamburg,DE,Europe,old,1000,expanded_1000 manifest records
+Munich,DE,Europe,old,1000,expanded_1000 manifest records
+Copenhagen,DK,Europe,old,1000,expanded_1000 manifest records
+Tallinn,EE,Europe,old,1000,expanded_1000 manifest records
+Barcelona,ES,Europe,old,1000,expanded_1000 manifest records
+Madrid,ES,Europe,old,1000,expanded_1000 manifest records
+Seville,ES,Europe,old,1000,expanded_1000 manifest records
+Helsinki,FI,Europe,old,1000,expanded_1000 manifest records
+Lyon,FR,Europe,old,1000,expanded_1000 manifest records
+Marseille,FR,Europe,old,1000,expanded_1000 manifest records
+Paris,FR,Europe,old,1000,expanded_1000 manifest records
+Glasgow,GB,Europe,old,1000,expanded_1000 manifest records
+London,GB,Europe,new,2000,nonempty files under images
+Athens,GR,Europe,old,1000,expanded_1000 manifest records
+Thessaloniki,GR,Europe,old,1000,expanded_1000 manifest records
+Zagreb,HR,Europe,old,1000,expanded_1000 manifest records
+Budapest,HU,Europe,old,1000,expanded_1000 manifest records
+Dublin,IE,Europe,old,1000,expanded_1000 manifest records
+Milan,IT,Europe,old,1000,expanded_1000 manifest records
+Naples,IT,Europe,old,1000,expanded_1000 manifest records
+Rome,IT,Europe,old,1000,expanded_1000 manifest records
+Amsterdam,NL,Europe,old,1000,expanded_1000 manifest records
+Rotterdam,NL,Europe,old,1000,expanded_1000 manifest records
+Oslo,NO,Europe,old,1000,expanded_1000 manifest records
+Gdansk,PL,Europe,old,1000,expanded_1000 manifest records
+Warsaw,PL,Europe,old,1000,expanded_1000 manifest records
+Lisbon,PT,Europe,old,1000,expanded_1000 manifest records
+Porto,PT,Europe,old,1000,expanded_1000 manifest records
+Bucharest,RO,Europe,old,1000,expanded_1000 manifest records
+Stockholm,SE,Europe,old,1000,expanded_1000 manifest records
+Bratislava,SK,Europe,old,1000,expanded_1000 manifest records
+Santiago,CL,Latin America,new,2000,nonempty files under images
+Bogotá,CO,Latin America,new,2000,nonempty files under images
+Mexico City,MX,Latin America,new,2000,nonempty files under images
+Lima,PE,Latin America,new,2000,nonempty files under images
+Melbourne,AU,Oceania,new,2000,nonempty files under images
+Sydney,AU,Oceania,new,2000,nonempty files under images
+Kabul,AF,South Asia,new,601,nonempty files under images
+Chattogram,BD,South Asia,new,710,nonempty files under images
+Dhaka,BD,South Asia,new,2000,nonempty files under images
+Ahmedabad,IN,South Asia,new,2000,nonempty files under images
+Bengaluru,IN,South Asia,new,2000,nonempty files under images
+Chennai,IN,South Asia,new,1421,nonempty files under images
+Delhi,IN,South Asia,new,1171,nonempty files under images
+Hyderabad,IN,South Asia,new,2000,nonempty files under images
+Kolkata,IN,South Asia,new,564,nonempty files under images
+Mumbai,IN,South Asia,new,2000,nonempty files under images
+Faisalabad,PK,South Asia,new,536,nonempty files under images
+Karachi,PK,South Asia,new,1364,nonempty files under images
+Lahore,PK,South Asia,new,2000,nonempty files under images
+Peshawar,PK,South Asia,new,2000,nonempty files under images
+Jakarta,ID,Southeast Asia,new,2000,nonempty files under images
+Yangon,MM,Southeast Asia,new,2000,nonempty files under images
+Singapore,SG,Southeast Asia,new,2000,nonempty files under images
+Bangkok,TH,Southeast Asia,new,2000,nonempty files under images
+Hanoi,VN,Southeast Asia,new,2000,nonempty files under images
+Ho Chi Minh City,VN,Southeast Asia,new,2000,nonempty files under images
+Tehran,IR,West Asia and transcontinental,new,1437,nonempty files under images
+Istanbul,TR,West Asia and transcontinental,new,2000,nonempty files under images
