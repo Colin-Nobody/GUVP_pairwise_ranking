@@ -37,6 +37,8 @@ def prepare():
     assert any(r["city"] == "Tokyo" and r["dataset"] == "new" for r in cities)
     new_ids = {(r["city"], r["country_code"]): r["geoname_id"]
                for r in read(NEW / "cities_top.csv")}
+    # GeoNames lists Jiangsu Suzhou and Anhui Suzhou under the same name and country.
+    new_ids["Suzhou", "CN"] = "1886760"
     old_groups = defaultdict(list)
     for row in read(OLD / "images_manifest_expanded_1000.csv"):
         old_groups[row["city"]].append(row)
